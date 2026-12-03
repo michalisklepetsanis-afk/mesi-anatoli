@@ -193,7 +193,7 @@ function go(s,force){
   sel=null;const from=year,to=STEPS[s].y;step=s;resetUser();FOCUS=null;SPTS=[];TW=null;narrStepChanged();setHash();
   if(anim){cancelAnimationFrame(anim);anim=null}
   const fr=$("card");fr.scrollTop=0;
-  if(RM||from===to||Math.abs(to-from)>140||force){year=to;render();return}
+  if(document.hidden||RM||from===to||Math.abs(to-from)>140||force){year=to;render();return}
   renderCard();renderRail();
   const t0=performance.now(),dur=Math.min(1400,300+Math.abs(to-from)*12);
   const f=t=>{const p=Math.min(1,(t-t0)/dur);year=from+(to-from)*ease(p);if(p<1){anim=requestAnimationFrame(f);render()}else{anim=null;year=to;render()}};
@@ -374,19 +374,19 @@ function stepDone(tk){
   if(tk!==VO.token)return;
   setSub("");
   if(VO.cont&&step<STEPS.length-1){const nx=step+1;VO.auto=true;go(nx);VO.auto=false;
-    const wait=()=>{if(tk!==VO.token||!VO.on)return;if(anim){setTimeout(wait,120);return}setTimeout(()=>{if(tk===VO.token&&VO.on)startStep()},450)};wait();}
+    if(tk===VO.token&&VO.on&&!VO.paused)startStep();}
   else{VO.on=false;setVBtn();if(step>=STEPS.length-1&&VO.doc)$("vmsg").textContent="Τέλος του επεισοδίου."}
 }
-function startStep(){VO.sents=stepSents(step);VO.on=true;if(!USER.touched)setViewAnimated(()=>{FOCUS=eventFocus(step);SPTS=[]});speakFrom(0)}
+function startStep(){VO.sents=stepSents(step);VO.on=true;if("mediaSession" in navigator&&typeof MediaMetadata!=="undefined"){try{navigator.mediaSession.metadata=new MediaMetadata({title:document.title,artist:VO.rec?"Νέστορας · αφήγηση":"Αφήγηση browser",album:VO.level==="long"?"Αναλυτική αφήγηση":"Συνοπτική αφήγηση"})}catch(e){}}if(!USER.touched)setViewAnimated(()=>{FOCUS=eventFocus(step);SPTS=[]});speakFrom(0)}
 function playNarr(){if(!VO.rec&&!VO.voice)return;stop();
   if(VO.on&&VO.paused){if(VO.rec&&stepAudio(step)&&audio.src&&audio.currentTime>0){VO.paused=false;const tk=VO.token;audio.play().catch(()=>recFail(tk));setVBtn();return}speakFrom(VO.idx);return}
   if(VO.on&&!VO.paused){pauseNarr();return}
   startStep()}
 function pauseNarr(){VO.paused=true;if(VO.rec){try{audio.pause()}catch(e){}}else{VO.token++;if(synth)synth.cancel()}setVBtn()}
 function stopNarr(){VO.on=false;VO.paused=false;VO.token++;VO.idx=0;VO.boundary=0;haltOut();setSub("");if(FOCUS||SPTS.length)setViewAnimated(()=>{FOCUS=null;SPTS=[]});VO.sents=stepSents(step);updProgress();setVBtn()}
-function setVBtn(){const b=$("vplay");b.innerHTML=VO.on&&!VO.paused?'❚❚<span class="pl"> Παύση</span>':'▶<span class="pl"> '+(VO.on?"Συνέχεια":"Αφήγηση")+'</span>';b.setAttribute("aria-label",VO.on&&!VO.paused?"Παύση αφήγησης":"Έναρξη αφήγησης")}
+function setVBtn(){if("mediaSession" in navigator){try{navigator.mediaSession.playbackState=VO.on?(VO.paused?"paused":"playing"):"none"}catch(e){}}const b=$("vplay");b.innerHTML=VO.on&&!VO.paused?'❚❚<span class="pl"> Παύση</span>':'▶<span class="pl"> '+(VO.on?"Συνέχεια":"Αφήγηση")+'</span>';b.setAttribute("aria-label",VO.on&&!VO.paused?"Παύση αφήγησης":"Έναρξη αφήγησης")}
 function narrStepChanged(){if(VO.auto)return;const was=VO.on&&!VO.paused;VO.token++;haltOut();VO.on=false;VO.paused=false;VO.idx=0;setSub("");VO.sents=stepSents(step);updProgress();setVBtn();
-  if(was){VO.on=true;const tk=VO.token;const wait=()=>{if(tk!==VO.token)return;if(anim){setTimeout(wait,120);return}startStep()};setTimeout(wait,300)}}
+  if(was){VO.on=true;const tk=VO.token;setTimeout(()=>{if(tk===VO.token&&VO.on&&!VO.paused)startStep()},0)}}
 function docMode(on){
   VO.doc=on;$("docbtn").textContent=on?"Έξοδος ντοκιμαντέρ":"Λειτουργία Ντοκιμαντέρ";$("docbtn").setAttribute("aria-pressed",on);
   if(on){app.classList.add("present","doc");$("present").textContent="Έξοδος παρουσίασης";VO.cont=true;$("vcont").checked=true;VO.subs=true;$("vsubs").checked=true;
@@ -406,7 +406,16 @@ $("docbtn").onclick=()=>docMode(!VO.doc);
 $("vlevel").onchange=e=>{VO.level=e.target.value==="long"?"long":"short";const was=VO.on&&!VO.paused;VO.token++;haltOut();VO.idx=0;VO.boundary=0;VO.sents=stepSents(step);if(was){speakFrom(0)}else{VO.on=false;VO.paused=false;setSub("")}updProgress();setVBtn()};
 if(D.level==="long"){VO.level="long";$("vlevel").value="long"}
 fillVoices();if(synth){if("onvoiceschanged" in synth)synth.addEventListener("voiceschanged",fillVoices);setTimeout(fillVoices,800);setTimeout(fillVoices,2500)}
-window.addEventListener("beforeunload",haltOut);
+if("mediaSession" in navigator){
+   const handlers={play:()=>{if(!VO.on||VO.paused)playNarr()},pause:()=>{if(VO.on&&!VO.paused)pauseNarr()},stop:stopNarr,nexttrack:()=>{if(step<STEPS.length-1)go(step+1,true)},previoustrack:()=>{if(step>0)go(step-1,true)}};
+   Object.entries(handlers).forEach(([action,fn])=>{try{navigator.mediaSession.setActionHandler(action,fn)}catch(e){}});
+ }
+ document.addEventListener("visibilitychange",()=>{
+   if(anim){cancelAnimationFrame(anim);anim=null;year=STEPS[step].y}
+   if(TW)TW=null;
+   if(!document.hidden){render();if(VO.on&&VO.rec&&stepAudio(step)){const a=stepAudio(step);if(audio.src.endsWith(a.src)){let j=0;while(j+1<a.t.length-1&&a.t[j+1]<=audio.currentTime+0.05)j++;VO.idx=j;setSub(VO.sents[j]);sentFocus(j)}}updProgress()}
+ });
+ window.addEventListener("beforeunload",haltOut);
 
 /* ---------- χειροκίνητο ζουμ ---------- */
 $("zin").onclick=()=>setViewAnimated(()=>{USER.z=Math.min(10,USER.z*1.6);USER.touched=true});
