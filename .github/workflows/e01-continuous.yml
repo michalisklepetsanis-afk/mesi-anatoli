@@ -1,0 +1,40 @@
+name: Build continuous E01 audio
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Join existing MP3 files
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p=pathlib.Path('e01/audio')
+          t=json.loads((p/'timings.js').read_text().split('window.AUDIO_T=',1)[1].strip().rstrip(';'))
+          out={}
+          for level in ('short','long'):
+              ids=['intro']+sorted(k for k in t[level] if k!='intro')
+              assert len(ids)==38
+              assert all(k.startswith('b') for k in ids[1:])
+              out[level]={}
+              offset=0
+              with (p/(level+'-continuous.mp3')).open('wb') as f:
+                  for k in ids:
+                      data=(p/level/(k+'.mp3')).read_bytes()
+                      assert data
+                      out[level][k]=offset
+                      f.write(data)
+                      offset+=t[level][k][-1]
+              out[level]['duration']=offset
+          (p/'continuous.js').write_text('window.AUDIO_CONT='+json.dumps(out)+';')
+          PY
+      - name: Commit continuous audio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add e01/audio/short-continuous.mp3 e01/audio/long-continuous.mp3 e01/audio/continuous.js
+          git diff --cached --quiet || git commit -m "Build continuous E01 audio tracks"
+          git push
