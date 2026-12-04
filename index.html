@@ -3,56 +3,168 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ιστορία της Μέσης Ανατολής — Διαδραστικά επεισόδια</title>
+<title>Η ιστορία της Μέσης Ανατολής</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700;800&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
 <style>
-  :root { --bg:#14202e; --card:#1d2c3d; --ink:#f3ede0; --muted:#b9c2cc; --gold:#e3a008; }
-  * { box-sizing:border-box; }
-  body { margin:0; font-family:"Noto Sans", Arial, sans-serif; background:var(--bg); color:var(--ink); line-height:1.6; }
-  header { padding:56px 24px 32px; text-align:center; }
-  h1 { font-family:"Noto Serif", Georgia, serif; font-weight:600; font-size:clamp(28px,5vw,44px); margin:0 0 8px; }
-  header p { color:var(--muted); margin:0; }
-  main { max-width:880px; margin:0 auto; padding:0 24px 64px; }
-  .notice { border:1px solid var(--gold); border-radius:10px; padding:16px 20px; margin:0 0 32px; background:rgba(227,160,8,.08); }
-  .notice strong { color:var(--gold); }
-  h2 { font-family:"Noto Serif", Georgia, serif; font-weight:600; font-size:22px; margin:0 0 16px; }
-  ol { list-style:none; padding:0; margin:0; display:grid; gap:10px; }
-  li { background:var(--card); border-radius:8px; padding:12px 16px; display:flex; gap:14px; align-items:baseline; }
-  .n { color:var(--gold); font-weight:700; min-width:34px; }
-  .y { color:var(--muted); font-size:14px; min-width:96px; }
-  .s { color:var(--muted); font-size:13px; margin-left:auto; white-space:nowrap; }
-  footer { color:var(--muted); font-size:13px; text-align:center; padding:24px; }
-  @media (max-width:560px){ li{flex-wrap:wrap} .s{margin-left:0} }
+:root{--bg:#0d1117;--bg2:#161c25;--ink:#eef0f3;--mute:#9aa4b2;--gold:#e0a526}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:"Noto Sans",system-ui,sans-serif}
+a{color:inherit}
+header{position:absolute;top:0;left:0;right:0;z-index:5;display:flex;align-items:center;gap:28px;padding:18px 4vw;background:linear-gradient(#0d1117e6,#0d111700)}
+.logo{font:800 22px "Noto Serif",serif;letter-spacing:.3px;text-decoration:none;white-space:nowrap}
+.logo span{color:var(--gold)}
+nav{display:flex;gap:20px;font-size:15px;overflow-x:auto;scrollbar-width:none}
+nav a{text-decoration:none;color:var(--mute);white-space:nowrap;padding:6px 0}
+nav a:hover,nav a[aria-current]{color:var(--ink)}
+.hero{position:relative;height:min(86vh,760px);min-height:520px;overflow:hidden}
+.hero .bg{position:absolute;inset:0}
+.hero .bg svg{width:100%;height:100%;display:block}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0d1117 0%,#0d1117d9 32%,#0d111700 70%),linear-gradient(0deg,#0d1117 0%,#0d111700 35%)}
+.hero .in{position:absolute;z-index:2;left:4vw;bottom:15%;max-width:560px}
+.kick{font-size:13px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--gold)}
+.hero h1{font:800 clamp(34px,5.2vw,64px)/1.04 "Noto Serif",serif;margin:12px 0 14px}
+.hero p{font-size:17px;line-height:1.55;color:#d3d8df;margin:0 0 10px}
+.meta{font-size:14px;color:var(--mute);margin-bottom:22px!important}
+.btns{display:flex;gap:12px;flex-wrap:wrap}
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
+.btn.pri{background:var(--ink);color:#111}
+.btn.pri:hover{background:#fff}
+.btn.sec{background:#6b748066;color:var(--ink);backdrop-filter:blur(4px)}
+.btn.sec:hover{background:#6b7480aa}
+.btn:focus-visible,.pst:focus-visible,.rc:focus-visible,.chip:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
+.row{margin:0 0 34px}
+.row h2{font:700 21px "Noto Serif",serif;margin:0 4vw 4px;display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.row h2 small{font:400 14px "Noto Sans",sans-serif;color:var(--mute)}
+.row .bar{display:block;width:34px;height:4px;border-radius:2px;margin:0 4vw 10px}
+.strip{position:relative}
+.track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4vw 18px;scrollbar-width:none;scroll-padding:0 4vw}
+.track::-webkit-scrollbar{display:none}
+.arr{position:absolute;top:12px;bottom:18px;width:4vw;min-width:36px;border:0;background:#0d1117b3;color:#fff;font-size:30px;cursor:pointer;z-index:2;opacity:0;transition:opacity .2s}
+.strip:hover .arr{opacity:1}.arr.l{left:0}.arr.r{right:0}
+.arr:focus-visible{opacity:1;outline:3px solid var(--gold)}
+.pst{flex:0 0 auto;width:clamp(150px,15vw,200px);aspect-ratio:2/3;position:relative;border-radius:8px;overflow:hidden;scroll-snap-align:start;text-decoration:none;background:var(--bg2);transition:transform .25s,box-shadow .25s;box-shadow:0 6px 18px #0007}
+.pst:hover{transform:scale(1.06);box-shadow:0 14px 34px #000a;z-index:1}
+.pst .m{position:absolute;inset:0}.pst .m svg{width:100%;height:100%;display:block}
+.pst:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#0000 30%,#000000d9 82%)}
+.pst .num{position:absolute;z-index:2;top:6px;left:10px;font:800 54px/1 "Noto Serif",serif;color:#fff;opacity:.92;text-shadow:0 2px 10px #0009}
+.pst .tx{position:absolute;z-index:2;left:12px;right:12px;bottom:12px}
+.pst .yr{font-size:12.5px;font-weight:700;letter-spacing:.5px}
+.pst .tt{font:700 15.5px/1.25 "Noto Serif",serif;margin-top:4px}
+.pst .bd{position:absolute;z-index:2;top:10px;right:10px;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 7px;border-radius:4px}
+.pst.soon{filter:saturate(.35) brightness(.78)}
+.pst.soon .bd{background:#0009;color:#cfd5dc}
+.pst.new .bd{background:var(--gold);color:#111}
+.rc{flex:0 0 auto;width:clamp(220px,22vw,290px);aspect-ratio:16/9;position:relative;border-radius:8px;overflow:hidden;scroll-snap-align:start;text-decoration:none;box-shadow:0 6px 18px #0007;transition:transform .25s}
+.rc:hover{transform:scale(1.04)}
+.rc svg{width:100%;height:100%;display:block}
+.rc:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000c,#0000 60%)}
+.rc span{position:absolute;z-index:2;left:12px;bottom:10px;font:700 17px "Noto Serif",serif}
+.chips{display:flex;flex-wrap:wrap;gap:10px;padding:10px 4vw 0}
+.chip{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--bg2);border:1px solid #2b3442;font-size:14.5px;text-decoration:none;color:#dfe3e8}
+.chip b{display:block;font-size:11px;letter-spacing:1px;color:var(--mute);font-weight:700;text-transform:uppercase}
+.soonnote{margin:6px 4vw 0;font-size:13.5px;color:var(--mute)}
+footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font-size:13.5px;line-height:1.6}
+@media(max-width:640px){header{gap:14px;padding:14px 4vw}.logo{font-size:18px}nav{gap:14px;font-size:14px}
+ .hero{height:82vh;min-height:540px}.hero:after{background:linear-gradient(0deg,#0d1117 0%,#0d1117e6 45%,#0d111733 80%)}.hero .in{bottom:120px;right:4vw}.hero p{font-size:15.5px}.arr{display:none}}
+@media(prefers-reduced-motion:reduce){.pst,.rc{transition:none}.pst:hover,.rc:hover{transform:none}}
 </style>
 </head>
 <body>
 <header>
-  <h1>Η ιστορία της Μέσης Ανατολής</h1>
-  <p>Διαδραστικά επεισόδια με χάρτη, γραμμή χρόνου και αφήγηση</p>
+  <a class="logo" href="./">Μέση <span>Ανατολή</span></a>
+  <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#about">Πηγές</a></nav>
 </header>
+<section class="hero" aria-label="Προτεινόμενο επεισόδιο">
+  <div class="bg" id="herobg"></div>
+  <div class="in">
+    <div class="kick">Επεισόδιο 1 · Νέο</div>
+    <h1>Αραβία, ο Προφήτης, οι πρώτοι χαλίφες</h1>
+    <p>Δύο αυτοκρατορίες, η Αραβία ανάμεσά τους, και μια νέα κοινότητα που μέσα σε περίπου τριάντα χρόνια τις νίκησε και τις δύο.</p>
+    <p class="meta">≈300–661 · 37 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈46′</p>
+    <div class="btns"><a class="btn pri" href="e01/">▶ Συνοπτική</a><a class="btn sec" href="e01/?a=long">Αναλυτική</a></div>
+  </div>
+</section>
 <main>
-  <div class="notice"><strong>Υπό κατασκευή.</strong> Η σελίδα αυτή είναι προσωρινή, για τη δοκιμή του ιστότοπου. Τα επεισόδια θα προστίθενται σταδιακά.</div>
-  <h2>Επεισόδια (πρόταση)</h2>
-  <ol>
-    <li><span class="n">Ε1</span><span class="y">≈300–661</span><span><a href="e01/">Αραβία, ο Προφήτης, οι πρώτοι χαλίφες</a></span><span class="s">πιλότος</span></li>
-    <li><span class="n">Ε2</span><span class="y">661–945</span><span>Ομεϋάδες και Αββασίδες</span></li>
-    <li><span class="n">Ε3</span><span class="y">945–1258</span><span>Τούρκοι, Σταυροφόροι, Μογγόλοι</span></li>
-    <li><span class="n">Ε4</span><span class="y">1258–1402</span><span>Μαμελούκοι, Ιλχανίδες, πρώτοι Οθωμανοί</span></li>
-    <li><span class="n">Ε5</span><span class="y">1402–1520</span><span>Από την Άγκυρα στον Σελίμ Α΄</span></li>
-    <li><span class="n">Ε6</span><span class="y">1520–1683</span><span>Το οθωμανικό απόγειο· οι Σαφαβίδες</span></li>
-    <li><span class="n">Ε7</span><span class="y">1683–1798</span><span>Από τη Βιέννη στον Ναπολέοντα</span></li>
-    <li><span class="n">Ε8</span><span class="y">1798–1839</span><span>Ναπολέων, Μωχάμεντ Άλι, Μαχμούτ Β΄</span></li>
-    <li><span class="n">Ε9</span><span class="y">1839–1882</span><span>Τανζιμάτ, Σουέζ, κατοχή της Αιγύπτου</span></li>
-    <li><span class="n">Ε10</span><span class="y">1882–1914</span><span>Εθνικισμοί, Νεότουρκοι, Βαλκανικοί πόλεμοι</span></li>
-    <li><span class="n">Ε11</span><span class="y">1914–1923</span><span>Α΄ Παγκόσμιος Πόλεμος και η νέα διευθέτηση</span></li>
-    <li><span class="n">Ε12</span><span class="y">1923–1945</span><span>Το νέο κρατικό σύστημα</span></li>
-    <li><span class="n">Ε13</span><span class="y">1945–1958</span><span>Ανεξαρτησίες, 1948, επαναστάσεις αξιωματικών</span></li>
-    <li><span class="n">Ε14</span><span class="y">1958–1970</span><span>Ο «αραβικός ψυχρός πόλεμος» και το 1967</span></li>
-    <li><span class="n">Ε15</span><span class="y">1970–1979</span><span>Από το 1973 στο Καμπ Ντέιβιντ και το Ιράν</span></li>
-    <li><span class="n">Ε16</span><span class="y">1979–1991</span><span>Ισλαμική αναβίωση, Ιράν–Ιράκ, Κουβέιτ</span></li>
-    <li><span class="n">Ε17</span><span class="y">1991–2003</span><span>Μαδρίτη, Όσλο, 11η Σεπτεμβρίου</span></li>
-    <li><span class="n">Ε18</span><span class="y">2003–2014</span><span>Ιράκ, «Αραβική Άνοιξη», Συρία</span></li>
-  </ol>
+  <div id="ep"></div>
+  <section class="row" id="reg"><h2>Κατά τόπο <small>11 περιοχές · κάθε περιοχή σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
+    <div class="strip"><div class="track" id="regs"></div></div><p class="soonnote">Οι σελίδες περιοχών θα ανοίξουν όταν ολοκληρωθούν τα επεισόδια μιας φάσης.</p></section>
+  <section class="row" id="tag"><h2>Κατά θέμα <small>16 θεματικές διαδρομές</small></h2><span class="bar" style="background:#8b98a8"></span>
+    <div class="chips" id="tags"></div></section>
 </main>
-<footer>Προσωπικό εκπαιδευτικό έργο. Τα κείμενα είναι παράφραση από τις πηγές που θα αναφέρονται σε κάθε επεισόδιο.</footer>
+<footer id="about">
+  <b>Πηγές της σειράς:</b> Susser &amp; Atlas (2017) · Goldschmidt &amp; Davidson (2010) · Hourani (2010) · «From Tribes to Empires» (Tel Aviv University) · Χουρχούλης (Κάλλιπος) · Σταματόπουλος, <i>Έθνος και Αυτοκρατορία</i> (Κάλλιπος).<br>
+  Οι χάρτες των αφισών είναι σχηματικοί. Προσωπικό εκπαιδευτικό έργο.
+</footer>
+<script src="engine/geo.js"></script>
+<script>
+/* Κοινά για τα προσχέδια της αρχικής: λίστα επεισοδίων και σχεδίαση «αφίσας» από τον σχηματικό χάρτη. */
+const ERAS=[
+ {id:"p1",t:"Από τις φυλές στις αυτοκρατορίες",r:"≈300–1520",c:"#c9962b"},
+ {id:"p2",t:"Οθωμανοί και Σαφαβίδες",r:"1520–1798",c:"#b2453a"},
+ {id:"p3",t:"Ο μακρύς 19ος αιώνας",r:"1798–1923",c:"#4f63a8"},
+ {id:"p4",t:"Τα νέα κράτη",r:"1923–1970",c:"#2f8a7e"},
+ {id:"p5",t:"Από το 1970 στο 2014",r:"1970–2014",c:"#a8603a"}];
+const CT={mec:[39.83,21.42],med:[39.61,24.47],dam:[36.29,33.51],bag:[44.36,33.31],jer:[35.23,31.78],cai:[31.24,30.04],tab:[46.29,38.08],ank:[32.85,39.93],ist:[28.98,41.01],isf:[51.67,32.65],vie:[16.37,48.21],suz:[32.55,29.97],sal:[22.94,40.64],gal:[26.4,40.2],riy:[46.72,24.71],teh:[51.39,35.69],kuw:[47.98,29.37],kab:[69.2,34.53]};
+const EPS=[
+ {n:1,e:"p1",y:"≈300–661",t:"Αραβία, ο Προφήτης, οι πρώτοι χαλίφες",box:[30,58,37,11],p:["mec","med"],url:"e01/",ok:1,meta:"37 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈46′"},
+ {n:2,e:"p1",y:"661–945",t:"Ομεϋάδες και Αββασίδες",box:[26,62,41,19],p:["dam","bag"]},
+ {n:3,e:"p1",y:"945–1258",t:"Τούρκοι, Σταυροφόροι, Μογγόλοι",box:[24,60,43,23],p:["jer","bag"]},
+ {n:4,e:"p1",y:"1258–1402",t:"Μαμελούκοι, Ιλχανίδες, πρώτοι Οθωμανοί",box:[24,54,43,23],p:["cai","tab"]},
+ {n:5,e:"p1",y:"1402–1520",t:"Από την Άγκυρα στον Σελίμ Α΄",box:[22,46,45,28],p:["ank","ist"]},
+ {n:6,e:"p2",y:"1520–1683",t:"Το οθωμανικό απόγειο· οι Σαφαβίδες",box:[18,58,47,25],p:["ist","isf"]},
+ {n:7,e:"p2",y:"1683–1798",t:"Από τη Βιέννη στον Ναπολέοντα",box:[8,40,52,33],p:["vie","ist"]},
+ {n:8,e:"p3",y:"1798–1839",t:"Ναπολέων, Μωχάμεντ Άλι, Μαχμούτ Β΄",box:[20,40,44,25],p:["cai","ist"]},
+ {n:9,e:"p3",y:"1839–1882",t:"Τανζιμάτ, Σουέζ, κατοχή της Αιγύπτου",box:[22,40,44,26],p:["suz","ist"]},
+ {n:10,e:"p3",y:"1882–1914",t:"Εθνικισμοί, Νεότουρκοι, Βαλκανικοί πόλεμοι",box:[16,38,47,32],p:["sal","ist"]},
+ {n:11,e:"p3",y:"1914–1923",t:"Α΄ Παγκόσμιος Πόλεμος και η νέα διευθέτηση",box:[22,50,44,20],p:["gal","jer"]},
+ {n:12,e:"p4",y:"1923–1945",t:"Το νέο κρατικό σύστημα",box:[26,58,44,18],p:["ank","riy"]},
+ {n:13,e:"p4",y:"1945–1958",t:"Ανεξαρτησίες, 1948, επαναστάσεις αξιωματικών",box:[27,50,38,23],p:["jer","cai","bag"]},
+ {n:14,e:"p4",y:"1958–1970",t:"Ο «αραβικός ψυχρός πόλεμος» και το 1967",box:[28,44,36,25],p:["cai","dam","jer"]},
+ {n:15,e:"p5",y:"1970–1979",t:"Από το 1973 στο Καμπ Ντέιβιντ και το Ιράν",box:[27,56,40,23],p:["suz","teh"]},
+ {n:16,e:"p5",y:"1979–1991",t:"Ισλαμική αναβίωση, Ιράν–Ιράκ, Κουβέιτ",box:[37,58,40,25],p:["teh","bag","kuw"]},
+ {n:17,e:"p5",y:"1991–2003",t:"Μαδρίτη, Όσλο, 11η Σεπτεμβρίου",box:[28,72,41,21],p:["jer","kab"]},
+ {n:18,e:"p5",y:"2003–2014",t:"Ιράκ, «Αραβική Άνοιξη», Συρία",box:[27,50,38,23],p:["bag","dam","cai"]}];
+const REG=[["ana","Ανατολία / Τουρκία",[26,45,43,35]],["bal","Βαλκάνια",[13,30,47,36]],["egy","Αίγυπτος",[24,38,33,18]],["lev","Λεβάντε",[33,43,38,29]],["pal","Παλαιστίνη / Ισραήλ",[32,38,34,29]],["irq","Ιράκ",[38,49,38,28]],["irn","Ιράν",[43,64,40,24]],["ara","Αραβική Χερσόνησος",[34,60,31,11]],["mag","Βόρεια Αφρική",[-10,26,38,24]],["and","αλ-Άνδαλους",[-10,4,44,35]],["cas","Κεντρική Ασία",[55,75,44,31]]];
+const TAGS=[["Κούρδοι","Λαοί και κοινότητες"],["Αρμένιοι","Λαοί και κοινότητες"],["Εβραϊκές κοινότητες και σιωνισμός","Λαοί και κοινότητες"],["Χριστιανικές κοινότητες","Λαοί και κοινότητες"],["Σιίτες","Λαοί και κοινότητες"],["Δρούζοι και Αλαουίτες","Λαοί και κοινότητες"],["Βέρβεροι","Λαοί και κοινότητες"],["Το χαλιφάτο","Εξουσία και θεσμοί"],["Δούλοι-στρατιώτες","Εξουσία και θεσμοί"],["Μεταρρυθμίσεις και εκσυγχρονισμός","Εξουσία και θεσμοί"],["Αποικιοκρατία, προτεκτοράτα, εντολές","Εξουσία και θεσμοί"],["Σταυροφορίες","Μεγάλα θέματα"],["Εθνικισμοί","Μεγάλα θέματα"],["Πολιτικό Ισλάμ","Μεγάλα θέματα"],["Πετρέλαιο","Μεγάλα θέματα"],["Πρόσφυγες και μετακινήσεις πληθυσμών","Μεγάλα θέματα"]];
+const eraOf=id=>ERAS.find(e=>e.id===id);
+
+/* Σχεδιάζει χάρτη σε SVG για ένα πλαίσιο [l,r,t,b] και διαστάσεις W×H (κόβει ώστε να γεμίσει). */
+function mapSVG(box,W,H,o){
+  o=o||{};const[l0,r0,t0,b0]=box;const cx=(l0+r0)/2,cy=(t0+b0)/2;
+  let w=(r0-l0)*CO,h=t0-b0;if(w/h>W/H)w=h*W/H;else h=w*H/W;
+  const k=W/w,L=cx-w/2/CO,T=cy+h/2;
+  const pj=(lo,la)=>[((lo-L)*CO*k).toFixed(1),((T-la)*k).toFixed(1)];
+  const path=(pts,c=true)=>"M"+pts.map(p=>pj(p[0],p[1]).join(",")).join("L")+(c?"Z":"");
+  const id="g"+Math.random().toString(36).slice(2,8);
+  let s=`<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">`;
+  s+=`<defs><radialGradient id="${id}r"><stop offset="0" stop-color="${o.glow||"#fff"}" stop-opacity=".95"/><stop offset=".35" stop-color="${o.glow||"#fff"}" stop-opacity=".35"/><stop offset="1" stop-color="${o.glow||"#fff"}" stop-opacity="0"/></radialGradient>
+  <pattern id="${id}h" width="6" height="6" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><line x1="0" y1="0" x2="0" y2="6" stroke="${o.sea2||"#fff"}" stroke-opacity=".07" stroke-width="2"/></pattern></defs>`;
+  s+=`<rect width="${W}" height="${H}" fill="${o.land}"/>`;
+  s+=WATER.map(p=>`<path d="${path(p)}" fill="${o.sea}"/>`).join("");
+  s+=WATER.map(p=>`<path d="${path(p)}" fill="url(#${id}h)"/>`).join("");
+  s+=ISLES.map(p=>`<path d="${path(p)}" fill="${o.land}"/>`).join("");
+  s+=RIVERS.map(p=>`<path d="${path(p,false)}" fill="none" stroke="${o.sea}" stroke-width="${Math.max(1,k*.08).toFixed(1)}" stroke-linecap="round"/>`).join("");
+  (o.pts||[]).forEach(q=>{const[x,y]=pj(q[0],q[1]);const R=Math.min(W,H)*(o.gr||.24);
+    s+=`<circle cx="${x}" cy="${y}" r="${R}" fill="url(#${id}r)" style="mix-blend-mode:screen"/><circle cx="${x}" cy="${y}" r="${(Math.min(W,H)*.018).toFixed(1)}" fill="${o.dot||"#fff"}"/><circle cx="${x}" cy="${y}" r="${(Math.min(W,H)*.045).toFixed(1)}" fill="none" stroke="${o.dot||"#fff"}" stroke-width="1.5" opacity=".8"/>`});
+  return s+"</svg>";
+}
+</script>
+<script>
+const P_OPT=e=>({land:"#4d3f2a",sea:"#0f2238",glow:eraOf(e.e).c,dot:"#fff",pts:e.p.map(k=>CT[k])});
+document.getElementById("herobg").innerHTML=mapSVG([14,72,46,4],1600,800,{land:"#4a3b26",sea:"#0e2034",glow:"#e0a526",pts:[CT.mec,CT.med]});
+const ep=document.getElementById("ep");
+ep.innerHTML=ERAS.map(er=>{const list=EPS.filter(e=>e.e===er.id);
+ return`<section class="row"><h2>${er.t} <small>${er.r} · ${list.length} επεισόδια</small></h2><span class="bar" style="background:${er.c}"></span>
+ <div class="strip"><button class="arr l" aria-label="Προηγούμενα">‹</button><div class="track">${list.map(e=>`
+  <a class="pst ${e.ok?"new":"soon"}" href="${e.ok?e.url:"#"}" ${e.ok?"":'aria-disabled="true"'} aria-label="Επεισόδιο ${e.n}: ${e.t}, ${e.y}${e.ok?"":" (σύντομα)"}">
+   <div class="m">${mapSVG(e.box,400,600,P_OPT(e))}</div><span class="num">${e.n}</span><span class="bd">${e.ok?"ΝΕΟ":"ΣΥΝΤΟΜΑ"}</span>
+   <div class="tx"><div class="yr" style="color:${er.c}">${e.y}</div><div class="tt">${e.t}</div></div></a>`).join("")}</div><button class="arr r" aria-label="Επόμενα">›</button></div></section>`}).join("");
+document.getElementById("regs").innerHTML=REG.map(([c,n,b])=>`<a class="rc" href="#reg" aria-label="${n} (σύντομα)">${mapSVG(b,480,270,{land:"#3d4757",sea:"#0f2238",pts:[]})}<span>${n}</span></a>`).join("");
+document.getElementById("tags").innerHTML=TAGS.map(([t,g])=>`<a class="chip" href="#tag"><b>${g}</b>${t}</a>`).join("");
+document.querySelectorAll(".strip").forEach(s=>{const t=s.querySelector(".track");s.querySelectorAll(".arr").forEach(b=>b.onclick=()=>t.scrollBy({left:(b.classList.contains("l")?-1:1)*t.clientWidth*.85,behavior:"smooth"}))});
+document.querySelectorAll('[aria-disabled="true"]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
+</script>
 </body>
 </html>
