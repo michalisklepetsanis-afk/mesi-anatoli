@@ -27,6 +27,8 @@ nav a:hover,nav a[aria-current]{color:var(--ink)}
 .hero p{font-size:17px;line-height:1.55;color:#d3d8df;margin:0 0 10px}
 .meta{font-size:14px;color:var(--mute);margin-bottom:22px!important}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
+.hero .hint{font-size:13.5px;color:var(--mute);margin:14px 0 0!important;min-height:1em}
+.pst.sel{outline:3px solid var(--gold);outline-offset:3px;transform:scale(1.06)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
 .btn.pri{background:var(--ink);color:#111}
 .btn.pri:hover{background:#fff}
@@ -79,12 +81,13 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
 </header>
 <section class="hero" aria-label="Προτεινόμενο επεισόδιο">
   <div class="bg" id="herobg"></div>
-  <div class="in">
-    <div class="kick">Επεισόδιο 2 · Νέο</div>
-    <h1>Ομεϋάδες και Αββασίδες</h1>
-    <p>Από τη Δαμασκό στη Βαγδάτη: δύο δυναστείες, ένα χαλιφάτο από την Ιβηρία ως τα σύνορα της Κίνας, και η αργή αποκέντρωσή του.</p>
-    <p class="meta">661–945 · 35 γεγονότα · συνοπτική ≈14′ · αναλυτική ≈42′</p>
-    <div class="btns"><a class="btn pri" href="e02/">▶ Συνοπτική</a><a class="btn sec" href="e02/?a=long">Αναλυτική</a></div>
+  <div class="in" id="heroin" aria-live="polite">
+    <div class="kick" id="hkick"></div>
+    <h1 id="htitle"></h1>
+    <p id="htag"></p>
+    <p class="meta" id="hmeta"></p>
+    <div class="btns" id="hbtns"></div>
+    <p class="hint" id="hhint"></p>
   </div>
 </section>
 <main>
@@ -109,8 +112,8 @@ const ERAS=[
  {id:"p5",t:"Από το 1970 στο 2014",r:"1970–2014",c:"#a8603a"}];
 const CT={mec:[39.83,21.42],med:[39.61,24.47],dam:[36.29,33.51],bag:[44.36,33.31],jer:[35.23,31.78],cai:[31.24,30.04],tab:[46.29,38.08],ank:[32.85,39.93],ist:[28.98,41.01],isf:[51.67,32.65],vie:[16.37,48.21],suz:[32.55,29.97],sal:[22.94,40.64],gal:[26.4,40.2],riy:[46.72,24.71],teh:[51.39,35.69],kuw:[47.98,29.37],kab:[69.2,34.53]};
 const EPS=[
- {n:1,e:"p1",y:"≈300–661",t:"Αραβία, ο Προφήτης, οι πρώτοι χαλίφες",box:[30,58,37,11],p:["mec","med"],url:"e01/",ok:1,meta:"37 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈40′"},
- {n:2,e:"p1",y:"661–945",t:"Ομεϋάδες και Αββασίδες",box:[26,62,41,19],p:["dam","bag"],url:"e02/",ok:1,meta:"35 γεγονότα · συνοπτική ≈14′ · αναλυτική ≈42′"},
+ {n:1,e:"p1",y:"≈300–661",t:"Αραβία, ο Προφήτης, οι πρώτοι χαλίφες",tag:"Δύο αυτοκρατορίες, η Αραβία ανάμεσά τους, και μια νέα κοινότητα που μέσα σε περίπου τριάντα χρόνια τις νίκησε και τις δύο.",hbox:[14,72,46,4],box:[30,58,37,11],p:["mec","med"],url:"e01/",ok:1,meta:"37 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈40′"},
+ {n:2,e:"p1",y:"661–945",t:"Ομεϋάδες και Αββασίδες",tag:"Από τη Δαμασκό στη Βαγδάτη: δύο δυναστείες, ένα χαλιφάτο από την Ιβηρία ως τα σύνορα της Κίνας, και η αργή αποκέντρωσή του.",hbox:[12,76,48,8],box:[26,62,41,19],p:["dam","bag"],url:"e02/",ok:1,meta:"35 γεγονότα · συνοπτική ≈14′ · αναλυτική ≈42′"},
  {n:3,e:"p1",y:"945–1258",t:"Τούρκοι, Σταυροφόροι, Μογγόλοι",box:[24,60,43,23],p:["jer","bag"]},
  {n:4,e:"p1",y:"1258–1402",t:"Μαμελούκοι, Ιλχανίδες, πρώτοι Οθωμανοί",box:[24,54,43,23],p:["cai","tab"]},
  {n:5,e:"p1",y:"1402–1520",t:"Από την Άγκυρα στον Σελίμ Α΄",box:[22,46,45,28],p:["ank","ist"]},
@@ -154,19 +157,36 @@ function mapSVG(box,W,H,o){
 </script>
 <script>
 const P_OPT=e=>({land:"#4d3f2a",sea:"#0f2238",glow:eraOf(e.e).c,dot:"#fff",pts:e.p.map(k=>CT[k])});
-document.getElementById("herobg").innerHTML=mapSVG([12,76,48,8],1600,800,{land:"#4a3b26",sea:"#0e2034",glow:"#e0a526",pts:[CT.dam,CT.bag]});
 const NEWEST=Math.max(...EPS.filter(e=>e.ok).map(e=>e.n));
+let SEL=NEWEST;
+const $h=id=>document.getElementById(id);
+function heroBox(e){if(e.hbox)return e.hbox;const[l,r,t,b]=e.box,cx=(l+r)/2,cy=(t+b)/2,w=(r-l)*1.7,h=(t-b)*1.4;return[cx-w/2,cx+w/2,cy+h/2,cy-h/2]}
+function showHero(n,user){const e=EPS.find(x=>x.n===n);if(!e)return;SEL=n;const er=eraOf(e.e);
+ $h("herobg").innerHTML=mapSVG(heroBox(e),1600,800,{land:"#4a3b26",sea:"#0e2034",glow:er.c,pts:e.p.map(k=>CT[k])});
+ $h("hkick").textContent=`Επεισόδιο ${e.n}`+(e.n===NEWEST?" · Νέο":e.ok?"":" · Σύντομα");$h("hkick").style.color=er.c;
+ $h("htitle").textContent=e.t;
+ $h("htag").textContent=e.tag||`${er.t}, ${er.r}.`;
+ $h("hmeta").textContent=e.ok?`${e.y} · ${e.meta}`:`${e.y} · σε προετοιμασία`;
+ $h("hbtns").innerHTML=e.ok?`<a class="btn pri" href="${e.url}">▶ Συνοπτική</a><a class="btn sec" href="${e.url}?a=long">Αναλυτική</a>`:"";
+ $h("hhint").textContent=user?(e.ok?"Πάτησε ξανά την αφίσα ή το «▶ Συνοπτική» για να μπεις στο επεισόδιο.":"Το επεισόδιο δεν είναι ακόμη έτοιμο."):"Πάτησε μια αφίσα για να τη δεις εδώ.";
+ document.querySelectorAll(".pst").forEach(p=>{const on=+p.dataset.n===n;p.classList.toggle("sel",on&&user);p.setAttribute("aria-pressed",on&&user?"true":"false")});
+}
 const ep=document.getElementById("ep");
 ep.innerHTML=ERAS.map(er=>{const list=EPS.filter(e=>e.e===er.id);
  return`<section class="row"><h2>${er.t} <small>${er.r} · ${list.length} επεισόδια</small></h2><span class="bar" style="background:${er.c}"></span>
  <div class="strip"><button class="arr l" aria-label="Προηγούμενα">‹</button><div class="track">${list.map(e=>`
-  <a class="pst ${e.ok?(e.n===NEWEST?"new":"avail"):"soon"}" href="${e.ok?e.url:"#"}" ${e.ok?"":'aria-disabled="true"'} aria-label="Επεισόδιο ${e.n}: ${e.t}, ${e.y}${e.ok?"":" (σύντομα)"}">
+  <a class="pst ${e.ok?(e.n===NEWEST?"new":"avail"):"soon"}" data-n="${e.n}" href="${e.ok?e.url:"#"}" aria-label="Επεισόδιο ${e.n}: ${e.t}, ${e.y}${e.ok?"":" (σύντομα)"}">
    <div class="m">${mapSVG(e.box,400,600,P_OPT(e))}</div><span class="num">${e.n}</span><span class="bd">${e.ok?(e.n===NEWEST?"ΝΕΟ":"ΔΙΑΘΕΣΙΜΟ"):"ΣΥΝΤΟΜΑ"}</span>
    <div class="tx"><div class="yr" style="color:${er.c}">${e.y}</div><div class="tt">${e.t}</div></div></a>`).join("")}</div><button class="arr r" aria-label="Επόμενα">›</button></div></section>`}).join("");
 document.getElementById("regs").innerHTML=REG.map(([c,n,b])=>`<a class="rc" href="#reg" aria-label="${n} (σύντομα)">${mapSVG(b,480,270,{land:"#3d4757",sea:"#0f2238",pts:[]})}<span>${n}</span></a>`).join("");
 document.getElementById("tags").innerHTML=TAGS.map(([t,g])=>`<a class="chip" href="#tag"><b>${g}</b>${t}</a>`).join("");
 document.querySelectorAll(".strip").forEach(s=>{const t=s.querySelector(".track");s.querySelectorAll(".arr").forEach(b=>b.onclick=()=>t.scrollBy({left:(b.classList.contains("l")?-1:1)*t.clientWidth*.85,behavior:"smooth"}))});
 document.querySelectorAll('[aria-disabled="true"]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
+document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{const n=+p.dataset.n,e=EPS.find(x=>x.n===n);
+ if(SEL===n&&p.classList.contains("sel")&&e.ok)return; /* δεύτερο κλικ: μπαίνει στο επεισόδιο */
+ ev.preventDefault();showHero(n,true);
+ if($h("heroin").getBoundingClientRect().top<0||$h("heroin").getBoundingClientRect().bottom<120)window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}));
+showHero(NEWEST,false);
 </script>
 </body>
 </html>
