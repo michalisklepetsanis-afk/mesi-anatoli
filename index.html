@@ -44,7 +44,7 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .track{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;padding:12px 4vw 18px;scrollbar-width:none;scroll-padding:0 4vw}
 .track::-webkit-scrollbar{display:none}
 .arr{position:absolute;top:12px;bottom:18px;width:4vw;min-width:36px;border:0;background:#0d1117b3;color:#fff;font-size:30px;cursor:pointer;z-index:2;opacity:0;transition:opacity .2s}
-.strip:hover .arr{opacity:1}.arr.l{left:0}.arr.r{right:0}
+.arr{opacity:.85}.strip:hover .arr,.arr:hover{opacity:1}.arr.l{left:0}.arr.r{right:0}.arr[hidden]{display:none}
 .arr:focus-visible{opacity:1;outline:3px solid var(--gold)}
 .pst{flex:0 0 auto;width:clamp(150px,15vw,200px);aspect-ratio:2/3;position:relative;border-radius:8px;overflow:hidden;scroll-snap-align:start;text-decoration:none;background:var(--bg2);transition:transform .25s,box-shadow .25s;box-shadow:0 6px 18px #0007}
 .pst:hover{transform:scale(1.06);box-shadow:0 14px 34px #000a;z-index:1}
@@ -97,7 +97,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
 <main>
   <div id="ep"></div>
   <section class="row" id="reg"><h2>Κατά τόπο <small>11 περιοχές · κάθε περιοχή σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
-    <div class="strip"><div class="track" id="regs"></div></div></section>
+    <div class="strip"><button class="arr l" aria-label="Προηγούμενες περιοχές">‹</button><div class="track" id="regs"></div><button class="arr r" aria-label="Επόμενες περιοχές">›</button></div></section>
   <section class="row" id="tag"><h2>Κατά θέμα <small>16 θεματικές διαδρομές · κάθε θέμα σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
     <div class="chips" id="tags"></div></section>
   <section class="row" id="dyn"><h2>Κατά δυναστεία <small id="dynn">χαλιφάτα, δυναστείες και αυτοκρατορίες</small></h2><span class="bar" style="background:#8b98a8"></span>
@@ -189,7 +189,9 @@ const VX=window.VIDX||{reg:{},tag:{},slug:{},tags:[]};
 document.getElementById("regs").innerHTML=REG.map(([c,n,b])=>{const k=VX.reg[c]||0;return k?`<a class="rc" href="perioxes/${c}/" aria-label="${n}: ${k} γεγονότα">${mapSVG(b,480,270,{land:"#4d3f2a",sea:"#0f2238",pts:[]})}<span>${n} <small>${k}</small></span></a>`:`<a class="rc soon" href="#reg" aria-disabled="true" aria-label="${n} (σύντομα)">${mapSVG(b,480,270,{land:"#3d4757",sea:"#0f2238",pts:[]})}<span>${n} <small>σύντομα</small></span></a>`}).join("");
 document.getElementById("tags").innerHTML=TAGS.map(([t,g],i)=>{const c=VX.tags[i],k=c?VX.tag[c]||0:0;return k?`<a class="chip" href="themata/${VX.slug[c]}/"><b>${g} · ${k}</b>${t}</a>`:`<a class="chip soon" href="#tag" aria-disabled="true"><b>${g} · σύντομα</b>${t}</a>`}).join("");
 if(VX.dyn)document.getElementById("dynn").textContent=`${VX.dyn} χαλιφάτα, δυναστείες και αυτοκρατορίες`;
-document.querySelectorAll(".strip").forEach(s=>{const t=s.querySelector(".track");s.querySelectorAll(".arr").forEach(b=>b.onclick=()=>t.scrollBy({left:(b.classList.contains("l")?-1:1)*t.clientWidth*.85,behavior:"smooth"}))});
+document.querySelectorAll(".strip").forEach(s=>{const t=s.querySelector(".track");s.querySelectorAll(".arr").forEach(b=>b.onclick=()=>t.scrollBy({left:(b.classList.contains("l")?-1:1)*t.clientWidth*.85,behavior:"smooth"}));
+ const upd=()=>{const l=s.querySelector(".arr.l"),r=s.querySelector(".arr.r");if(!l||!r)return;l.hidden=t.scrollLeft<=4;r.hidden=t.scrollLeft+t.clientWidth>=t.scrollWidth-4};
+ t.addEventListener("scroll",upd,{passive:true});addEventListener("resize",upd);upd()});
 document.querySelectorAll('[aria-disabled="true"]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
 document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{const n=+p.dataset.n,e=EPS.find(x=>x.n===n);
  if(SEL===n&&p.classList.contains("sel")&&e.ok)return; /* δεύτερο κλικ: μπαίνει στο επεισόδιο */
