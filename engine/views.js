@@ -13,7 +13,8 @@ for(const id of C.eps){
 }
 let tagAT=null;if(C.kind==="tag"){const a=await get("../audio/timings.js");tagAT=a?run(a).AUDIO_T:null}
 
-const has=e=>C.kind==="reg"?e.reg.includes(C.code):(e.tags||[]).includes(C.code);
+const REFS=new Set(C.refs||[]);
+const has=(e,ep)=>C.kind==="reg"?e.reg.includes(C.code):C.kind==="dyn"?REFS.has(ep.id+"/"+e.id):(e.tags||[]).includes(C.code);
 const E=[],STEPS=[],NARR={short:{},long:{},reg:{}},RINTRO={};
 const AT={short:{},long:{},reg:{}};let anyAT=false;
 const last=eps[eps.length-1];
@@ -22,7 +23,7 @@ if(C.kind==="tag"){
   if(tagAT&&tagAT.reg&&tagAT.reg[C.slug]){AT.reg[C.slug]=tagAT.reg[C.slug];anyAT=true}
 }
 eps.forEach((ep,ci)=>{
-  const evs=ep.E.filter(has);if(!evs.length)return;
+  const evs=ep.E.filter(e=>has(e,ep));if(!evs.length)return;
   const A=ep._AT;
   if(C.kind==="reg"&&ep.RINTRO&&ep.RINTRO[C.code]){
     const rk=ep.id+":"+C.code;RINTRO[rk]=ep.RINTRO[C.code];NARR.reg[rk]=ep.NARR.reg[C.code]||[];
@@ -39,6 +40,7 @@ eps.forEach((ep,ci)=>{
 if(C.kind==="tag"&&E.length){
   STEPS.unshift({k:"in",ci:E[0].ch,y:E[0].y,id:"intro",au:{g:"reg",k:C.slug,src:"../audio/reg/r-"+C.slug+".mp3"}});
 }
+if(C.kind==="dyn"&&E.length){NARR.short.intro=[];NARR.long.intro=[];STEPS.unshift({k:"in",ci:E[0].ch,y:E[0].y,id:"intro"})}
 
 /* πόλεις: μία ανά id, με πρωτεύουσες και ονόματα από όλα τα επεισόδια */
 const byId={};
@@ -57,8 +59,8 @@ const CITIES=Object.values(byId).map(vs=>{
 const uniq=a=>{const s=new Set();return a.filter(x=>{const k=JSON.stringify(x);if(s.has(k))return false;s.add(k);return true})};
 const START=eps[0].START,END=last.END;
 window.EP={
-  num:0,id:C.kind==="reg"?"perioxes-"+C.code:"themata-"+C.slug,range:C.range||`${START}–${END}`,level:"short",
-  AGG:true,ROOT:R,CHLBL:"Επεισόδιο",INKICK:C.kind==="tag"?"Θέμα":"Περιοχή",
+  num:0,id:C.kind==="reg"?"perioxes-"+C.code:C.kind==="dyn"?"dynasteies-"+C.slug:"themata-"+C.slug,range:C.range||`${START}–${END}`,level:"short",
+  AGG:true,ROOT:R,CHLBL:"Επεισόδιο",INKICK:C.kind==="tag"?"Θέμα":C.kind==="dyn"?"Δυναστεία":"Περιοχή",
   EPNAME:Object.fromEntries(eps.map(ep=>[ep.id,"Ε"+ep.num])),
   START,END,TLROWS:eps.map(ep=>[ep.START,ep.END]),
   VIEWS:eps.flatMap(ep=>ep.VIEWS).sort((a,b)=>a.y-b.y),
@@ -70,7 +72,7 @@ window.EP={
   REGION_RX:uniq(eps.flatMap(ep=>ep.REGION_RX||[])),
   RLIST:last.RLIST,TAGDEF:last.TAGDEF,
   CH:eps.map(ep=>({n:"Ε"+ep.num,r:ep.range,t:ep.INTRO.t})),
-  INTRO:C.kind==="tag"?C.intro:{t:"",h:"",s:""},
+  INTRO:C.kind!=="reg"?C.intro:{t:"",h:"",s:""},
   RINTRO,E,NARR,STEPS0:STEPS
 };
 window.AUDIO_T=anyAT?AT:null;
