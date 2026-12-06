@@ -64,6 +64,10 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .rc svg{width:100%;height:100%;display:block}
 .rc:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#000c,#0000 60%)}
 .rc span{position:absolute;z-index:2;left:12px;bottom:10px;font:700 17px "Noto Serif",serif}
+.rc span small{font:600 12px "Noto Sans",sans-serif;color:var(--gold);margin-left:6px}
+.rc.soon{filter:saturate(.35) brightness(.78)}.rc.soon span small{color:#cfd5dc}
+.chip.soon{opacity:.55}
+.chip:not(.soon):hover{border-color:var(--gold)}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:10px 4vw 0}
 .chip{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--bg2);border:1px solid #2b3442;font-size:14.5px;text-decoration:none;color:#dfe3e8}
 .chip b{display:block;font-size:11px;letter-spacing:1px;color:var(--mute);font-weight:700;text-transform:uppercase}
@@ -77,7 +81,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
 <body>
 <header>
   <a class="logo" href="./">Μέση <span>Ανατολή</span></a>
-  <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#about">Πηγές</a></nav>
+  <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#dyn">Δυναστείες</a><a href="#about">Πηγές</a></nav>
 </header>
 <section class="hero" aria-label="Προτεινόμενο επεισόδιο">
   <div class="bg" id="herobg"></div>
@@ -93,15 +97,18 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
 <main>
   <div id="ep"></div>
   <section class="row" id="reg"><h2>Κατά τόπο <small>11 περιοχές · κάθε περιοχή σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
-    <div class="strip"><div class="track" id="regs"></div></div><p class="soonnote">Οι σελίδες περιοχών θα ανοίξουν όταν ολοκληρωθούν τα επεισόδια μιας φάσης.</p></section>
-  <section class="row" id="tag"><h2>Κατά θέμα <small>16 θεματικές διαδρομές</small></h2><span class="bar" style="background:#8b98a8"></span>
+    <div class="strip"><div class="track" id="regs"></div></div></section>
+  <section class="row" id="tag"><h2>Κατά θέμα <small>16 θεματικές διαδρομές · κάθε θέμα σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
     <div class="chips" id="tags"></div></section>
+  <section class="row" id="dyn"><h2>Κατά δυναστεία <small id="dynn">χαλιφάτα, δυναστείες και αυτοκρατορίες</small></h2><span class="bar" style="background:#8b98a8"></span>
+    <div class="chips"><a class="chip" href="dynasteies/"><b>Ευρετήριο</b>Όλες οι δυναστείες με χρονολογίες και γεγονότα →</a></div></section>
 </main>
 <footer id="about">
   <b>Πηγές της σειράς:</b> Susser &amp; Atlas (2017) · Goldschmidt &amp; Davidson (2010) · Hourani (2010) · «From Tribes to Empires» (Tel Aviv University) · Χουρχούλης (Κάλλιπος) · Σταματόπουλος, <i>Έθνος και Αυτοκρατορία</i> (Κάλλιπος).<br>
   Οι χάρτες των αφισών είναι σχηματικοί. Προσωπικό εκπαιδευτικό έργο.
 </footer>
 <script src="engine/geo.js"></script>
+<script src="views.js" onerror="window.VIDX=null"></script>
 <script>
 /* Κοινά για τα προσχέδια της αρχικής: λίστα επεισοδίων και σχεδίαση «αφίσας» από τον σχηματικό χάρτη. */
 const ERAS=[
@@ -113,7 +120,7 @@ const ERAS=[
 const CT={mec:[39.83,21.42],med:[39.61,24.47],dam:[36.29,33.51],bag:[44.36,33.31],jer:[35.23,31.78],cai:[31.24,30.04],tab:[46.29,38.08],ank:[32.85,39.93],ist:[28.98,41.01],isf:[51.67,32.65],vie:[16.37,48.21],suz:[32.55,29.97],sal:[22.94,40.64],gal:[26.4,40.2],riy:[46.72,24.71],teh:[51.39,35.69],kuw:[47.98,29.37],kab:[69.2,34.53]};
 const EPS=[
  {n:1,e:"p1",y:"≈300–661",t:"Αραβία, ο Προφήτης, οι πρώτοι χαλίφες",tag:"Δύο αυτοκρατορίες, η Αραβία ανάμεσά τους, και μια νέα κοινότητα που μέσα σε περίπου τριάντα χρόνια τις νίκησε και τις δύο.",hbox:[14,72,46,4],box:[30,58,37,11],p:["mec","med"],url:"e01/",ok:1,meta:"37 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈40′"},
- {n:2,e:"p1",y:"661–945",t:"Ομεϋάδες και Αββασίδες",tag:"Από τη Δαμασκό στη Βαγδάτη: δύο δυναστείες, ένα χαλιφάτο από την Ιβηρία ως τα σύνορα της Κίνας, και η αργή αποκέντρωσή του.",hbox:[12,76,48,8],box:[26,62,41,19],p:["dam","bag"],url:"e02/",ok:1,meta:"39 γεγονότα · συνοπτική ≈15′ · αναλυτική ≈46′"},
+ {n:2,e:"p1",y:"661–945",t:"Ομεϋάδες και Αββασίδες",tag:"Από τη Δαμασκό στη Βαγδάτη: δύο δυναστείες, ένα χαλιφάτο από την Ιβηρία ως τα σύνορα της Κίνας, και η αργή αποκέντρωσή του.",hbox:[12,76,48,8],box:[26,62,41,19],p:["dam","bag"],url:"e02/",ok:1,meta:"39 γεγονότα · συνοπτική ≈16′ · αναλυτική ≈46′"},
  {n:3,e:"p1",y:"945–1258",t:"Τούρκοι, Σταυροφόροι, Μογγόλοι",tag:"Οι Τούρκοι έρχονται από την Κεντρική Ασία, οι σταυροφόροι από τη Δύση, οι Μογγόλοι από τη στέπα: τρεις αιώνες που τελειώνουν με την καταστροφή της Βαγδάτης.",hbox:[-10,78,48,10],box:[24,60,43,23],p:["jer","bag"],url:"e03/",ok:1,meta:"36 γεγονότα · συνοπτική ≈14′ · αναλυτική ≈43′"},
  {n:4,e:"p1",y:"1258–1402",t:"Μαμελούκοι, Ιλχανίδες, πρώτοι Οθωμανοί",box:[24,54,43,23],p:["cai","tab"]},
  {n:5,e:"p1",y:"1402–1520",t:"Από την Άγκυρα στον Σελίμ Α΄",box:[22,46,45,28],p:["ank","ist"]},
@@ -178,8 +185,10 @@ ep.innerHTML=ERAS.map(er=>{const list=EPS.filter(e=>e.e===er.id);
   <a class="pst ${e.ok?(e.n===NEWEST?"new":"avail"):"soon"}" data-n="${e.n}" href="${e.ok?e.url:"#"}" aria-label="Επεισόδιο ${e.n}: ${e.t}, ${e.y}${e.ok?"":" (σύντομα)"}">
    <div class="m">${mapSVG(e.box,400,600,P_OPT(e))}</div><span class="num">${e.n}</span><span class="bd">${e.ok?(e.n===NEWEST?"ΝΕΟ":"ΔΙΑΘΕΣΙΜΟ"):"ΣΥΝΤΟΜΑ"}</span>
    <div class="tx"><div class="yr" style="color:${er.c}">${e.y}</div><div class="tt">${e.t}</div></div></a>`).join("")}</div><button class="arr r" aria-label="Επόμενα">›</button></div></section>`}).join("");
-document.getElementById("regs").innerHTML=REG.map(([c,n,b])=>`<a class="rc" href="#reg" aria-label="${n} (σύντομα)">${mapSVG(b,480,270,{land:"#3d4757",sea:"#0f2238",pts:[]})}<span>${n}</span></a>`).join("");
-document.getElementById("tags").innerHTML=TAGS.map(([t,g])=>`<a class="chip" href="#tag"><b>${g}</b>${t}</a>`).join("");
+const VX=window.VIDX||{reg:{},tag:{},slug:{},tags:[]};
+document.getElementById("regs").innerHTML=REG.map(([c,n,b])=>{const k=VX.reg[c]||0;return k?`<a class="rc" href="perioxes/${c}/" aria-label="${n}: ${k} γεγονότα">${mapSVG(b,480,270,{land:"#4d3f2a",sea:"#0f2238",pts:[]})}<span>${n} <small>${k}</small></span></a>`:`<a class="rc soon" href="#reg" aria-disabled="true" aria-label="${n} (σύντομα)">${mapSVG(b,480,270,{land:"#3d4757",sea:"#0f2238",pts:[]})}<span>${n} <small>σύντομα</small></span></a>`}).join("");
+document.getElementById("tags").innerHTML=TAGS.map(([t,g],i)=>{const c=VX.tags[i],k=c?VX.tag[c]||0:0;return k?`<a class="chip" href="themata/${VX.slug[c]}/"><b>${g} · ${k}</b>${t}</a>`:`<a class="chip soon" href="#tag" aria-disabled="true"><b>${g} · σύντομα</b>${t}</a>`}).join("");
+if(VX.dyn)document.getElementById("dynn").textContent=`${VX.dyn} χαλιφάτα, δυναστείες και αυτοκρατορίες`;
 document.querySelectorAll(".strip").forEach(s=>{const t=s.querySelector(".track");s.querySelectorAll(".arr").forEach(b=>b.onclick=()=>t.scrollBy({left:(b.classList.contains("l")?-1:1)*t.clientWidth*.85,behavior:"smooth"}))});
 document.querySelectorAll('[aria-disabled="true"]').forEach(a=>a.addEventListener("click",e=>e.preventDefault()));
 document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{const n=+p.dataset.n,e=EPS.find(x=>x.n===n);

@@ -165,6 +165,13 @@ details summary{cursor:pointer;font-weight:600;min-height:32px}
 .evl b{color:#5d5a52;font-weight:600;margin-right:4px}
 .chips.meta span.rg{background:#dfe9f3}
 .chips.meta span.tg{background:#f3e3c3}
+.chips.meta a{font-size:13px;border-radius:999px;padding:3px 10px;color:#1b1d22;text-decoration:none;min-height:26px;display:inline-flex;align-items:center}
+.chips.meta a.rg{background:#dfe9f3}
+.chips.meta a.tg{background:#f3e3c3}
+.chips.meta a.epl{background:#14202e;color:#fff}
+.chips.meta a:hover{text-decoration:underline;filter:brightness(.95)}
+.chips.meta a:focus-visible{outline:2px solid var(--gold);outline-offset:2px}
+.regs[hidden]{display:none}
 .ch>button.cur{outline:2px solid var(--gold);outline-offset:-2px}
 @media(max-width:900px){
  .regs{margin:0 0 10px}

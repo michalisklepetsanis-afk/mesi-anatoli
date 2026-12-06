@@ -10,6 +10,7 @@ const AT=window.AUDIO_T||null;
 let FILTER=[];           /* κενό = όλες */
 let STEPS=[];
 function buildSteps(){
+  if(D.STEPS0){STEPS=D.STEPS0.map(x=>({...x}));return}
   const out=[];
   if(!FILTER.length){out.push({k:"in",ci:0,y:START,id:"intro"})}
   else{
@@ -48,6 +49,7 @@ const cityVis=c=>(!c.from||year>=c.from)&&(!c.to||year<=c.to);
 const evOfCity=id=>E.map((e,i)=>i).filter(i=>{const e=E[i];return e.at===id||(e.ats||[]).includes(id)||(e.arrows||[]).some(a=>a.includes(id))});
 const regName=c=>(RLIST.find(r=>r[0]===c)||[c,c])[1];
 const tagName=c=>(TAGDEF.find(t=>t[0]===c)||[c,c])[1];
+const TSLUG={"ΚΟΥ":"kou","ΑΡΜ":"arm","ΕΒΡ":"evr","ΧΡΙ":"chri","ΣΙΙ":"sii","ΔΡΑ":"dra","ΒΕΡ":"ver","ΧΑΛ":"chal","ΔΟΥ":"dou","ΜΕΤ":"met","ΑΠΟ":"apo","ΣΤΑ":"sta","ΕΘΝ":"ethn","ΠΙΣ":"pis","ΠΕΤ":"pet","ΠΡΟ":"pro"};
 
 let FOCUS=null,SPTS=[],TW=null,lastB=null;
 const USER={z:1,dx:0,dy:0,touched:false};
@@ -123,24 +125,25 @@ function draw(){
 }
 
 /* ---------- κάρτα ---------- */
-function stepTitle(i){const s=STEPS[i];if(!s)return"";return s.k==="in"?"Εισαγωγή":s.k==="ri"?"Εισαγωγή: "+regName(s.r):E[s.i].t}
+function stepTitle(i){const s=STEPS[i];if(!s)return"";return s.k==="in"?"Εισαγωγή":s.k==="ri"?"Εισαγωγή: "+regName(s.r)+(s.epn?" · "+s.epn:""):E[s.i].t}
 const esc=t=>String(t).replace(/[<>&"]/g,c=>({"<":"&lt;",">":"&gt;","&":"&amp;",'"':"&quot;"}[c]));
 function evList(ids){return`<ul class="evl">${ids.map(i=>`<li><button data-go="${E[i].id}"><b>${E[i].d}</b> ${E[i].t}</button></li>`).join("")}</ul>`}
 function renderCard(){
   const card=$("card"),st=STEPS[step],c=CH[st.ci];
   const fl=FILTER.length?` · Φίλτρο: ${FILTER.map(regName).join(", ")}`:"";
-  const kick=`<div class="kick"><span>${st.k==="in"?"Επεισόδιο "+D.num:`Κεφάλαιο ${c.n} · ${c.r}`}${fl}</span><span>${step+1} / ${STEPS.length}</span></div>`;
+  const kick=`<div class="kick"><span>${st.k==="in"?(D.INKICK||"Επεισόδιο "+D.num):`${D.CHLBL||"Κεφάλαιο"} ${c.n} · ${c.r}`}${fl}</span><span>${step+1} / ${STEPS.length}</span></div>`;
   const nav=`<div class="cnav"><button class="nbtn" id="cprev" ${step===0?"disabled":""}>← ${step>0?esc(stepTitle(step-1)):"Αρχή"}</button><button class="nbtn fw" id="cnext" ${step===STEPS.length-1?"disabled":""}>${step<STEPS.length-1?esc(stepTitle(step+1)):"Τέλος"} →</button></div>`;
   if(sel){const ct=cityById[sel],yr=yrOf(year),ids=evOfCity(sel);
     card.innerHTML=`${kick}<h2>${ct.name(yr)}</h2><div class="when">${capOn(ct,yr)?"Πρωτεύουσα":"Πόλη / τόπος"}</div>${ct.html||""}${ids.length?`<h3 class="sm">Γεγονότα αυτού του επεισοδίου</h3>${evList(ids)}`:`<p>Δεν συνδέεται με γεγονός αυτού του επεισοδίου.</p>`}<div class="src">${D.SRC_POS}</div><div class="cnav"><button class="nbtn" id="back">← Επιστροφή στην αφήγηση</button></div>`;
     $("back").onclick=()=>{sel=null;render()};
   }else if(st.k==="in"){
-    card.innerHTML=`${kick}<h2>${INTRO.t}</h2><div class="when">${D.range} · Εισαγωγή επεισοδίου</div>${INTRO.h}<div class="qs"><h3>Ερωτήματα για συζήτηση</h3><ul>${INTRO.q.map(x=>`<li>${x}</li>`).join("")}</ul></div><div class="chips" aria-label="Βασικοί όροι">${INTRO.terms.map(t=>`<span>${t}</span>`).join("")}</div><div class="src">Πηγή: ${INTRO.s}</div>${nav}`;
+    card.innerHTML=`${kick}<h2>${INTRO.t}</h2><div class="when">${INTRO.when||D.range+" · Εισαγωγή επεισοδίου"}</div>${INTRO.h}${INTRO.q&&INTRO.q.length?`<div class="qs"><h3>Ερωτήματα για συζήτηση</h3><ul>${INTRO.q.map(x=>`<li>${x}</li>`).join("")}</ul></div>`:""}${INTRO.terms&&INTRO.terms.length?`<div class="chips" aria-label="Βασικοί όροι">${INTRO.terms.map(t=>`<span>${t}</span>`).join("")}</div>`:""}${INTRO.list?`<h3 class="sm">${INTRO.list}</h3>${evList(STEPS.filter(x=>x.k==="ev").map(x=>x.i))}`:""}<div class="src">Πηγή: ${INTRO.s}</div>${nav}`;
   }else if(st.k==="ri"){
-    const ri=RINTRO[st.r],ids=E.map((e,i)=>i).filter(i=>E[i].reg.includes(st.r));
-    card.innerHTML=`${kick}<h2>${ri[0]}</h2><div class="when">Εισαγωγή περιοχής · ${D.range}</div><p>${ri[1]}</p><h3 class="sm">Τα γεγονότα της περιοχής σε αυτό το επεισόδιο</h3>${evList(ids)}${nav}`;
+    const ri=RINTRO[st.rk||st.r],ids=E.map((e,i)=>i).filter(i=>E[i].reg.includes(st.r)&&(!st.ep||E[i].ep===st.ep));
+    card.innerHTML=`${kick}<h2>${ri[0]}</h2><div class="when">Εισαγωγή περιοχής · ${st.rng||D.range}</div><p>${ri[1]}</p><h3 class="sm">Τα γεγονότα της περιοχής σε αυτό το επεισόδιο</h3>${evList(ids)}${nav}`;
   }else{const e=E[st.i];
-    const chips=`<div class="chips meta">${e.reg.map(r=>`<span class="rg" title="Περιοχή">${regName(r)}</span>`).join("")}${(e.tags||[]).map(t=>`<span class="tg" title="Θεματική ετικέτα">${tagName(t)}</span>`).join("")}</div>`;
+    const hid=D.AGG?e.id:D.id+"-"+e.id,RT=D.ROOT||"../";
+    const chips=`<div class="chips meta">${e.reg.map(r=>`<a class="rg" href="${RT}perioxes/${r}/#${hid}" title="${esc(regName(r))}: όλα τα γεγονότα της περιοχής, σε όλα τα επεισόδια">${regName(r)}</a>`).join("")}${(e.tags||[]).map(t=>`<a class="tg" href="${RT}themata/${(TSLUG[t]||t)}/#${hid}" title="${esc(tagName(t))}: όλα τα γεγονότα του θέματος, σε όλα τα επεισόδια">${tagName(t)}</a>`).join("")}${D.AGG&&e.ep?`<a class="epl" href="${RT}${e.ep}/#${e.oid}" title="Άνοιγμα του γεγονότος μέσα στο επεισόδιό του">${D.EPNAME[e.ep]||e.ep} →</a>`:""}</div>`;
     card.innerHTML=`${kick}<h2>${e.t}</h2><div class="when">${e.d}</div>${chips}${e.ix?`<p class="note">${e.ix}</p>`:""}${e.h}<div class="src">Πηγή: ${e.s}</div>${nav}`;
   }
   card.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{stop();const id=b.dataset.go;let s=stepOfId(id);if(s<0){setFilter([]);s=stepOfId(id)}go(s)});
@@ -155,9 +158,9 @@ function renderRail(){
   if(on&&innerWidth<=900){const strip=$("chs");strip.scrollLeft=on.offsetLeft-strip.offsetLeft-12}
 }
 function buildRail(){
-  const lead=STEPS.filter(s=>s.k!=="ev").map(s=>({s:STEPS.indexOf(s),t:s.k==="in"?"Εισαγωγή επεισοδίου":"Εισαγωγή: "+regName(s.r)}));
+  const lead=STEPS.filter(s=>s.k!=="ev").map(s=>({s:STEPS.indexOf(s),t:s.k==="in"?(D.AGG?"Εισαγωγή":"Εισαγωγή επεισοδίου"):"Εισαγωγή: "+regName(s.r)}));
   const html=CH.map((c,ci)=>{const evs=STEPS.map((s,i)=>s.k==="ev"&&s.ci===ci?i:-1).filter(i=>i>=0);
-    const leads=ci===CH.findIndex((_,cj)=>STEPS.some(s=>s.k==="ev"&&s.ci===cj))?lead:[];
+    const leads=D.AGG?lead.filter(l=>STEPS[l.s].ci===ci):ci===CH.findIndex((_,cj)=>STEPS.some(s=>s.k==="ev"&&s.ci===cj))?lead:[];
     if(!evs.length&&!leads.length)return"";const first=leads.length?leads[0].s:evs[0];
     return`<li class="ch" data-ci="${ci}"><button data-s="${first}"><span class="rn">${c.n}</span><span><span class="ry">${c.r}</span><span class="rt">${c.t}</span></span></button><ul class="evs">${leads.map(l=>`<li><button data-s="${l.s}"><b>·</b>${l.t}</button></li>`).join("")}${evs.map(i=>{const e=E[STEPS[i].i];return`<li><button data-s="${i}"><b>${e.ld||e.d}</b>${e.t}</button></li>`}).join("")}</ul></li>`}).join("");
   $("chs").innerHTML=html;
@@ -165,6 +168,7 @@ function buildRail(){
 }
 /* ---------- κουμπιά περιοχών ---------- */
 function buildRegBar(){
+  if(D.AGG){$("regs").hidden=true;return}
   const has=new Set(E.flatMap(e=>e.reg));
   $("regs").innerHTML=`<button class="rbtn" data-r="" aria-pressed="${!FILTER.length}">Όλες</button>`+RLIST.map(([c,n])=>`<button class="rbtn" data-r="${c}" aria-pressed="${FILTER.includes(c)}" ${has.has(c)?"":`disabled title="Χωρίς γεγονότα σε αυτό το επεισόδιο"`}>${n}</button>`).join("");
   $("regs").querySelectorAll(".rbtn").forEach(b=>b.onclick=()=>{const r=b.dataset.r;
@@ -288,8 +292,9 @@ const synth=window.speechSynthesis||null;
 const audio=new Audio();audio.preload="auto";
 const N=D.NARR;
 const stepKey=i=>{const s=STEPS[i];return s?s.id:""};
-const stepSents=i=>{const s=STEPS[i];if(!s)return[];if(s.k==="ri")return N.reg[s.r]||[];return(N[VO.level][s.id])||[]};
+const stepSents=i=>{const s=STEPS[i];if(!s)return[];if(s.k==="ri")return N.reg[s.rk||s.r]||[];return(N[VO.level][s.id])||[]};
 const stepAudio=i=>{const s=STEPS[i];if(!s||!AT)return null;
+  if(s.au){const g=s.au.g==="lvl"?VO.level:s.au.g;const t=AT[g]&&AT[g][s.au.k];return t?{src:s.au.src.replace("{lvl}",VO.level),t}:null}
   if(s.k==="ri"){const t=AT.reg&&AT.reg[s.r];return t?{src:`audio/reg/r-${s.r}.mp3`,t}:null}
   const t=AT[VO.level]&&AT[VO.level][s.id];return t?{src:`audio/${VO.level}/${s.id}.mp3`,t}:null};
 const stepDur=i=>{const a=stepAudio(i);if(VO.rec&&a)return a.t[a.t.length-1];return stepSents(i).join(" ").length/CPS};
