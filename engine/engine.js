@@ -85,7 +85,7 @@ function draw(){
   proj=(lon,lat)=>[ox+(lon-B.l)*CO*k,oy+(B.t-lat)*k];
   const path=(pts,close=true)=>"M"+pts.map(p=>proj(p[0],p[1]).map(v=>v.toFixed(1)).join(",")).join("L")+(close?"Z":"");
   const fs=W<520?12:14,near=k>=14,yr=yrOf(year);
-  const hatchIds={axu:"var(--axu)",arab:"var(--arab)",isl:"var(--isl)",sas:"var(--sas)",byz:"var(--byz)",abb:"var(--abb)",fat:"var(--fat)",and:"var(--and)"};
+  const hatchIds={};ZONES.forEach(z=>{if(z.hatch)hatchIds[z.hatch]=`var(--${z.hatch})`});
   const zv=z=>yr>=z.f&&yr<=z.t;
   let s=`<defs>
   <mask id="lm"><rect width="${W}" height="${H}" fill="#fff"/>${WATER.map(w=>`<path d="${path(w)}" fill="#000"/>`).join("")}${ISLES.map(w=>`<path d="${path(w)}" fill="#fff"/>`).join("")}</mask>
