@@ -49,7 +49,7 @@ const cityVis=c=>(!c.from||year>=c.from)&&(!c.to||year<=c.to);
 const evOfCity=id=>E.map((e,i)=>i).filter(i=>{const e=E[i];return e.at===id||(e.ats||[]).includes(id)||(e.arrows||[]).some(a=>a.includes(id))});
 const regName=c=>(RLIST.find(r=>r[0]===c)||[c,c])[1];
 const tagName=c=>(TAGDEF.find(t=>t[0]===c)||[c,c])[1];
-const TSLUG={"ΚΟΥ":"kou","ΑΡΜ":"arm","ΕΒΡ":"evr","ΧΡΙ":"chri","ΣΙΙ":"sii","ΔΡΑ":"dra","ΒΕΡ":"ver","ΧΑΛ":"chal","ΔΟΥ":"dou","ΜΕΤ":"met","ΑΠΟ":"apo","ΣΤΑ":"sta","ΕΘΝ":"ethn","ΠΙΣ":"pis","ΠΕΤ":"pet","ΠΡΟ":"pro"};
+const TSLUG={"ΚΟΥ":"kou","ΑΡΜ":"arm","ΧΑΡ":"charitzites","ΣΟΥ":"soufi","ΟΥΑ":"ouachampites","ΕΒΡ":"evr","ΧΡΙ":"chri","ΣΙΙ":"sii","ΔΡΑ":"dra","ΒΕΡ":"ver","ΧΑΛ":"chal","ΔΟΥ":"dou","ΜΕΤ":"met","ΑΠΟ":"apo","ΣΤΑ":"sta","ΕΘΝ":"ethn","ΠΙΣ":"pis","ΠΕΤ":"pet","ΠΡΟ":"pro"};
 
 let FOCUS=null,SPTS=[],TW=null,lastB=null;
 const USER={z:1,dx:0,dy:0,touched:false};
