@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Σαφαβίδες · Κατά δυναστεία · Μέση Ανατολή</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@600;700&family=Noto+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../engine/style.css">
+</head>
+<body>
+<div class="app" id="app">
+  <nav class="rail" aria-label="Κεφάλαια">
+    <a class="home" href="../">← Κατά δυναστεία</a>
+    <h1 id="vtitle">Σαφαβίδες</h1>
+    <p class="sub">Κατά δυναστεία · 1501–1736 (Β) / 1732 (Δ)</p>
+    <div class="regs" id="regs" role="group" aria-label="Φίλτρο περιοχών"></div>
+    <ol class="chs" id="chs"></ol>
+  </nav>
+  <main class="stage" id="stage">
+    <div class="mapwrap" id="fig"><svg id="map" role="img" aria-label="Χάρτης της ευρύτερης Μέσης Ανατολής"></svg></div>
+    <div class="top">
+      <div class="pill"><span class="yr" id="yr"></span><span class="era" id="era"></span></div>
+      <div class="tools">
+        <button class="tbtn" id="legbtn" aria-expanded="false" aria-controls="legend">Υπόμνημα</button>
+        <button class="tbtn doc" id="docbtn" aria-pressed="false">Λειτουργία Ντοκιμαντέρ</button>
+        <button class="tbtn" id="present">Παρουσίαση</button>
+      </div>
+    </div>
+    <div class="zoomctl" role="group" aria-label="Ζουμ χάρτη">
+      <button class="zbtn" id="zin" aria-label="Ζουμ μέσα">＋</button>
+      <button class="zbtn" id="zout" aria-label="Ζουμ έξω">－</button>
+      <button class="zbtn" id="zreset" aria-label="Επαναφορά όψης">⟲</button>
+    </div>
+    <div class="legend" id="legend"></div>
+    <article class="card" id="card" aria-live="polite"></article>
+    <div class="subs" id="subs" hidden></div>
+    <div class="bar">
+      <div class="narr" role="group" aria-label="Φωνητική αφήγηση">
+        <button class="cbtn vplay" id="vplay">▶<span class="pl"> Αφήγηση</span></button>
+        <button class="cbtn" id="vstop" aria-label="Τερματισμός αφήγησης">■</button>
+        <button class="cbtn" id="vreplay" aria-label="Επανάληψη τρέχοντος βήματος">↺</button>
+        <div class="vprog" id="vprog" role="progressbar" aria-label="Πρόοδος αφήγησης" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="vbar"></div></div>
+        <span class="vtime" id="vtime">0:00 / 0:00</span>
+        <label><span class="pl">Αφήγηση</span> <select id="vlevel" aria-label="Επίπεδο αφήγησης"><option value="short" selected>Συνοπτική</option><option value="long">Αναλυτική</option></select></label>
+        <label><span class="pl">Φωνή</span> <select id="vvoice" aria-label="Φωνή"></select></label>
+        <label><span class="pl">Ταχύτητα</span> <select id="vrate" aria-label="Ταχύτητα"><option value="0.75">0,75×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label>
+        <label class="vvol"><span class="pl">Ένταση</span> <input type="range" id="vvol" min="0" max="1" step="0.05" value="1" aria-label="Ένταση"></label>
+        <label><input type="checkbox" id="vcont" checked> Συνεχής</label>
+        <label><input type="checkbox" id="vsubs" checked> Υπότιτλοι</label>
+        <span class="vrest" id="vrest"></span>
+        <span class="vmsg" id="vmsg" role="status"></span>
+      </div>
+      <div class="ctrl">
+        <button class="cbtn" id="prev" aria-label="Προηγούμενο βήμα">◀</button>
+        <button class="cbtn" id="next" aria-label="Επόμενο βήμα">▶</button>
+        <span class="hint">Πλήκτρα ← → για πλοήγηση</span>
+      </div>
+      <svg id="tl" class="tl" role="slider" tabindex="0" aria-label="Γραμμή χρόνου"></svg>
+    </div>
+  </main>
+</div>
+
+<div class="below">
+ <div class="in">
+  <section>
+    <h2>Πηγές</h2>
+    <p style="font-size:15px;margin:0 0 6px">Στις κάρτες οι πηγές σημειώνονται με γράμμα:</p>
+    <ul class="refs" style="list-style:none;padding-left:0">
+      <li><b>Β</b> · Goldschmidt, A., Jr. &amp; Davidson, L. (2010). <i>A Concise History of the Middle East</i> (9η έκδ.). Westview Press.</li>
+      <li><b>Γ</b> · Shefer-Mossensohn, M. <i>History of Arabs and Islam: From Tribes to Empires</i>. Tel Aviv University, διαδικτυακό μάθημα. Παραπομπή ανά μάθημα (π.χ. «Γ 1.3»).</li>
+      <li><b>Δ</b> · Hourani, A. (2010). <i>A History of the Arab Peoples</i>, με νέο επίμετρο του M. Ruthven. The Belknap Press of Harvard University Press (α΄ έκδ. 1991· επίμετρο © 2002). Παραπομπή ανά σελίδα.</li>
+      <li><b>ΣΤ</b> · Σταματόπουλος, Δ. (2025). <i>Έθνος και Αυτοκρατορία</i> [Προπτυχιακό εγχειρίδιο]. Κάλλιπος, Ανοικτές Ακαδημαϊκές Εκδόσεις. https://doi.org/10.57713/kallipos-1099</li>
+    </ul>
+    <p style="font-size:14px;color:var(--mute)">Οι πηγές Α (Susser &amp; Atlas, 2017) και Ε (Χουρχούλης, 2026) αφορούν τον 19ο και τον 20ό αιώνα και δεν χρησιμοποιούνται ακόμη στα επεισόδια που υπάρχουν.</p>
+    <p style="font-size:15px"><b>Κανόνας για τις διαφορές:</b> όπου οι πηγές διαφωνούν, η αφήγηση λέει την τιμή που δίνουν οι περισσότερες. Οι άλλες τιμές εμφανίζονται στην κάρτα, στην κίτρινη σημείωση.</p>
+  </section>
+  <section>
+    <h2>Τι δεν προέρχεται από τις πηγές</h2>
+    <ul style="font-size:15px">
+      <li>Η σελίδα συγκεντρώνει, με χρονολογική σειρά, τα γεγονότα που συνδέονται με τη δυναστεία, από όλα τα επεισόδια. Η επιλογή των γεγονότων και η ομαδοποίηση είναι δικές μας· οι χρονολογίες είναι των καρτών και των πηγών.</li><li>Η πρώτη κάρτα δεν έχει αφήγηση· η αφήγηση ξεκινά από το πρώτο γεγονός.</li>
+      <li>Οι κάρτες, η αφήγηση και ο ήχος είναι ίδια με των επεισοδίων. Το κουμπί «Ε… →» σε κάθε κάρτα ανοίγει το γεγονός μέσα στο επεισόδιό του.</li>
+      <li>Ο χάρτης είναι σχηματικός. Ακτογραμμές, ποτάμια και θέσεις πόλεων ακολουθούν σύγχρονες συντεταγμένες. Τα όρια των κρατών είναι <b>προσεγγιστικές ζώνες</b>, όπως στα επεισόδια.</li>
+      <li>Τα βέλη των κινήσεων και οι θέσεις για γεγονότα χωρίς τόπο στις πηγές είναι ενδεικτικά. Η κάρτα το σημειώνει.</li>
+    </ul>
+    <details>
+      <summary>Σχετικά με τον ήχο</summary>
+      <p style="font-size:15px">Η ηχογραφημένη αφήγηση γίνεται με τη συνθετική φωνή «Νέστορας» της Microsoft. Αν τα αρχεία ήχου δεν υπάρχουν ή δεν φορτώσουν, η σελίδα χρησιμοποιεί την ελληνική φωνή του browser. Τότε οι χρόνοι που εμφανίζονται είναι εκτιμήσεις (≈).</p>
+    </details>
+  </section>
+ </div>
+</div>
+
+<script src="../../engine/geo.js"></script>
+<script>window.VIEWCFG={"kind": "dyn", "slug": "safavides", "root": "../../", "eps": ["e01", "e02", "e03", "e04", "e05"], "range": "≈300–1520", "refs": ["e05/b26", "e05/b28", "e05/b31", "e05/b33"], "intro": {"t": "Σαφαβίδες", "h": "<p><b>1501–1736 (Β) / 1732 (Δ)</b> · Ιράν, μέρη του Ιράκ</p>", "s": "οι κάρτες των γεγονότων", "when": "Κατά δυναστεία · 4 γεγονότα", "list": "Τα γεγονότα", "sents": []}};</script>
+<script src="../../engine/views.js"></script>
+</body>
+</html>
