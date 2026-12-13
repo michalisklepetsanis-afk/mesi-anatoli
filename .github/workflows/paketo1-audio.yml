@@ -1,0 +1,45 @@
+name: Generate PAKETO1 narration (E06, E07, THEMATA)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paketo1-audio
+  cancel-in-progress: false
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install edge-tts
+      - name: E06 audio
+        run: python tools/make_audio.py e06
+      - name: E07 audio
+        run: python tools/make_audio.py e07
+      - name: THEMATA audio
+        run: python tools/make_audio.py themata
+      - name: Validate output
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for d in ['e06','e07','themata']:
+              p=pathlib.Path(d)
+              narr=json.loads((p/'narration.json').read_text())
+              for group, items in narr.items():
+                  for key in items:
+                      name=('r-'+key if group=='reg' else key)+'.mp3'
+                      assert (p/'audio'/group/name).stat().st_size>0, (d,name)
+              assert (p/'audio/timings.js').stat().st_size>0, d
+          print('ok')
+          PY
+      - name: Commit narration
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add e06/audio e07/audio themata/audio
+          git diff --cached --quiet || git commit -m "Generate PAKETO1 Nestoras narration (E06, E07, THEMATA)"
+          git push
