@@ -211,13 +211,19 @@ function stop(){if(timer){clearInterval(timer);timer=null}}
 const barH=()=>{const b=document.querySelector(".bar");return b?b.offsetHeight:150};
 const RH=46,TPAD=27;
 let tlGeo=null;
+/* σύμπτυξη γραμμών χρόνου (14/12/2026): δείχνει μόνο τη σειρά του τρέχοντος έτους */
+let TLC=(()=>{try{const v=localStorage.getItem("tlCompact");if(v!==null)return v==="1"}catch(e){}return TLROWS.length>4})();
+let TLV=null;
+const visR=r=>TLV?TLV.indexOf(r):r;
 function rowOf(y){for(let r=0;r<TLROWS.length;r++)if(y<TLROWS[r][1])return r;return TLROWS.length-1}
-function tlPos(y){const g=tlGeo;let r=rowOf(y);const[a,b]=TLROWS[r];let f=(y-a)/(b-a);f=Math.max(0,Math.min(1,f));return[g.x0+f*(g.x1-g.x0),g.top+r*RH+TPAD,r]}
-function tlYear(px,py){const g=tlGeo;let r=Math.floor((py-g.top)/RH);r=Math.max(0,Math.min(TLROWS.length-1,r));const[a,b]=TLROWS[r];let f=(px-g.x0)/(g.x1-g.x0);f=Math.max(0,Math.min(1,f));return Math.round(a+f*(b-a))}
+function tlPos(y){const g=tlGeo;let r=rowOf(y);const[a,b]=TLROWS[r];let f=(y-a)/(b-a);f=Math.max(0,Math.min(1,f));return[g.x0+f*(g.x1-g.x0),g.top+Math.max(0,visR(r))*RH+TPAD,r]}
+function tlYear(px,py){const g=tlGeo;let r=Math.floor((py-g.top)/RH);r=Math.max(0,Math.min((TLV?TLV.length:TLROWS.length)-1,r));if(TLV)r=TLV[r];const[a,b]=TLROWS[r];let f=(px-g.x0)/(g.x1-g.x0);f=Math.max(0,Math.min(1,f));return Math.round(a+f*(b-a))}
 const niceStep=(span,narrow)=>{const want=span/(narrow?4:8);return[1,2,5,10,20,25,50,100,200].find(v=>v>=want)||200};
 function drawTL(){
   const s=$("tl");const W=s.clientWidth;if(!W)return;
-  const rows=TLROWS.length,H=rows*RH+6;s.style.height=H+"px";
+  TLV=TLC&&TLROWS.length>1?[rowOf(Math.min(year,END))]:null;
+  const rows=TLV?1:TLROWS.length,H=rows*RH+6;s.style.height=H+"px";
+  {const b=$("tlbtn");if(b){b.hidden=TLROWS.length<2;b.textContent=TLC?"▴ Όλες οι γραμμές χρόνου":"▾ Σύμπτυξη γραμμών χρόνου";b.setAttribute("aria-pressed",TLC?"true":"false")}}
   tlGeo={rows,x0:30,x1:W-30,top:0};
   const yr=yrOf(year),ae=activeEv(),narrow=W<520;
   const o=[];
@@ -225,16 +231,17 @@ function drawTL(){
     o.push(`<path d="M${xa},${ya} L${xa+14},${ya} L${xb-14},${yb} L${xb},${yb}" fill="none" stroke="#3b4b5e" stroke-width="3" stroke-dasharray="6 5" stroke-linejoin="round" stroke-linecap="round"/>`,
       `<path d="M${xb-4},${yb-5} L${xb+3},${yb} L${xb-4},${yb+5}" fill="none" stroke="#6b7a8c" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>`)}
   TLROWS.forEach(([rs,re],r)=>{
+    if(TLV&&!TLV.includes(r))return;
     BANDS.forEach(b=>{const a=Math.max(b[0],rs),e=Math.min(b[1],re);if(e<=a)return;
-      const xa=tlGeo.x0+(a-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),xe=tlGeo.x0+(e-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),w=xe-xa,y=r*RH+TPAD-7;
+      const xa=tlGeo.x0+(a-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),xe=tlGeo.x0+(e-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),w=xe-xa,y=visR(r)*RH+TPAD-7;
       o.push(`<rect x="${xa}" y="${y}" width="${Math.max(1,w)}" height="14" fill="${b[3]}"><title>${b[2]}</title></rect>`);
       const lab=b[4];if(lab&&w>lab.length*6.4+10)o.push(`<text x="${xa+w/2}" y="${y+10.5}" font-size="11" font-weight="600" fill="#fff" text-anchor="middle" pointer-events="none">${lab}</text>`)});
     const stp=niceStep(re-rs,narrow);
-    for(let y=Math.ceil(rs/stp)*stp;y<re-stp*.4;y+=stp){const x=tlGeo.x0+(y-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),ty=r*RH+TPAD;o.push(`<text x="${x}" y="${ty+21}" font-size="11" fill="#a9b3c0" text-anchor="middle" pointer-events="none">${y}</text>`)}
-    {const ty=r*RH+TPAD;o.push(`<text x="${tlGeo.x1}" y="${ty+21}" font-size="11" font-weight="600" fill="#e9e2d0" text-anchor="middle" pointer-events="none">${re}</text>`)}
+    for(let y=Math.ceil(rs/stp)*stp;y<re-stp*.4;y+=stp){const x=tlGeo.x0+(y-rs)/(re-rs)*(tlGeo.x1-tlGeo.x0),ty=visR(r)*RH+TPAD;o.push(`<text x="${x}" y="${ty+21}" font-size="11" fill="#a9b3c0" text-anchor="middle" pointer-events="none">${y}</text>`)}
+    {const ty=visR(r)*RH+TPAD;o.push(`<text x="${tlGeo.x1}" y="${ty+21}" font-size="11" font-weight="600" fill="#e9e2d0" text-anchor="middle" pointer-events="none">${re}</text>`)}
   });
   const lv={};const inF=new Set(STEPS.filter(s=>s.k==="ev").map(s=>s.i));
-  E.forEach((e,i)=>{const[x,ty,r]=tlPos(e.y);lv[r]=lv[r]||[];let L=0;while(L<2&&lv[r][L]!==undefined&&Math.abs(x-lv[r][L])<11)L++;if(L===2)L=0;lv[r][L]=x;
+  E.forEach((e,i)=>{const[x,ty,r]=tlPos(e.y);if(TLV&&!TLV.includes(r))return;lv[r]=lv[r]||[];let L=0;while(L<2&&lv[r][L]!==undefined&&Math.abs(x-lv[r][L])<11)L++;if(L===2)L=0;lv[r][L]=x;
     const off=!inF.has(i),fill=i===ae?"var(--gold)":off?"#3b4b5e":e.y<=year?"#e9e2d0":"#6b7a8c",rr=i===ae?6.5:off?3.5:4.5,cy=ty-14-L*9;
     o.push(`<g class="pn" data-i="${i}"><circle cx="${x}" cy="${cy}" r="9" fill="transparent"/><circle cx="${x}" cy="${cy}" r="${rr}" fill="${fill}" stroke="#14202e" stroke-width="1.5"/><title>${e.d}: ${e.t}${off?" (εκτός φίλτρου)":""}</title></g>`)});
   {const[x,ty]=tlPos(Math.min(year,END));o.push(`<rect x="${x-5}" y="${ty-12}" width="10" height="24" rx="3" fill="var(--gold)" stroke="#14202e" stroke-width="2" pointer-events="none"/>`)}
@@ -254,13 +261,12 @@ function drawTL(){
  s.setAttribute("aria-valuemin",START);s.setAttribute("aria-valuemax",END);
 }
 
+if($("tlbtn"))$("tlbtn").onclick=()=>{TLC=!TLC;try{localStorage.setItem("tlCompact",TLC?"1":"0")}catch(e){}requestAnimationFrame(()=>{drawTL();draw()})};
 $("prev").onclick=()=>{stop();go(step-1)};
 $("next").onclick=()=>{stop();go(step+1)};
 $("legbtn").onclick=()=>{const l=$("legend"),o=l.classList.toggle("open");$("legbtn").setAttribute("aria-expanded",o)};
-$("present").onclick=()=>{const on=app.classList.toggle("present");$("present").textContent=on?"Έξοδος παρουσίασης":"Παρουσίαση";
-  try{if(on&&document.documentElement.requestFullscreen)document.documentElement.requestFullscreen().catch(()=>{});else if(!on&&document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}
-  requestAnimationFrame(()=>{drawTL();draw()})};
-document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&app.classList.contains("present")){app.classList.remove("present","doc");$("present").textContent="Παρουσίαση";if(VO.doc){VO.doc=false;$("docbtn").textContent="Λειτουργία Ντοκιμαντέρ";$("docbtn").setAttribute("aria-pressed","false")}requestAnimationFrame(()=>{drawTL();draw()})}});
+/* το κουμπί «Παρουσίαση» αφαιρέθηκε (14/12/2026): η «Λειτουργία Ντοκιμαντέρ» κάνει και την πλήρη οθόνη */
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&app.classList.contains("present")){app.classList.remove("present","doc");if(VO.doc){VO.doc=false;$("docbtn").textContent="Λειτουργία Ντοκιμαντέρ";$("docbtn").setAttribute("aria-pressed","false")}requestAnimationFrame(()=>{drawTL();draw()})}});
 document.addEventListener("keydown",e=>{const tg=e.target.tagName;if(tg==="INPUT"||tg==="SELECT"||tg==="TEXTAREA")return;
   if(e.key==="ArrowRight"||e.key==="PageDown"){e.preventDefault();stop();go(step+1)}else if(e.key==="ArrowLeft"||e.key==="PageUp"){e.preventDefault();stop();go(step-1)}});
 {const seen=new Set();$("legend").innerHTML=ZONES.filter(z=>{const k=z.lg||z.name;if(z.nolg||seen.has(k))return false;seen.add(k);return true}).map(z=>`<div><i style="background:${z.hatch?`repeating-linear-gradient(45deg,${z.c} 0 3px,transparent 3px 7px)`:z.c}"></i>${z.lg||z.name}</div>`).join("")+`<div><i style="background:#1b1d22;border-radius:50%"></i>Πόλη / τόπος</div><div><i style="background:var(--gold);border-radius:50%"></i>Τόπος του τρέχοντος γεγονότος</div><p style="margin:6px 0 0;color:#5d5a52">Όρια και ζώνες: σχηματικά, εκτός πηγής.</p>`}
@@ -390,10 +396,10 @@ function narrStepChanged(){if(VO.auto)return;const was=VO.on&&!VO.paused;VO.toke
   if(was){VO.on=true;const tk=VO.token;setTimeout(()=>{if(tk===VO.token&&VO.on&&!VO.paused)startStep()},0)}}
 function docMode(on){
   VO.doc=on;$("docbtn").textContent=on?"Έξοδος ντοκιμαντέρ":"Λειτουργία Ντοκιμαντέρ";$("docbtn").setAttribute("aria-pressed",on);
-  if(on){app.classList.add("present","doc");$("present").textContent="Έξοδος παρουσίασης";VO.cont=true;$("vcont").checked=true;VO.subs=true;$("vsubs").checked=true;
+  if(on){app.classList.add("present","doc");VO.cont=true;$("vcont").checked=true;VO.subs=true;$("vsubs").checked=true;
     try{if(document.documentElement.requestFullscreen&&!document.fullscreenElement)document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
     requestAnimationFrame(()=>{drawTL();draw();if(!VO.on)playNarr()})}
-  else{app.classList.remove("doc");stopNarr()}
+  else{app.classList.remove("present","doc");stopNarr();try{if(document.fullscreenElement)document.exitFullscreen().catch(()=>{})}catch(e){}requestAnimationFrame(()=>{drawTL();draw()})}
 }
 $("vplay").onclick=playNarr;
 $("vstop").onclick=stopNarr;
