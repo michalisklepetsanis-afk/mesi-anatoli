@@ -33,7 +33,9 @@ eps.forEach((ep,ci)=>{
   }
   evs.forEach(e=>{
     const id=ep.id+"-"+e.id;const ne={...e,id,oid:e.id,ep:ep.id,ch:ci};const i=E.push(ne)-1;
-    ["short","long"].forEach(l=>{NARR[l][id]=(ep.NARR[l]||{})[e.id]||[];if(A&&A[l]&&A[l][e.id]){AT[l][id]=A[l][e.id];anyAT=true}});
+    /* tr: η πρώτη πρόταση είναι φράση μετάβασης του επεισοδίου· εδώ παραλείπεται (κείμενο και χρόνοι ήχου) */
+    const sk=e.tr?1:0;
+    ["short","long"].forEach(l=>{NARR[l][id]=((ep.NARR[l]||{})[e.id]||[]).slice(sk);if(A&&A[l]&&A[l][e.id]){AT[l][id]=A[l][e.id].slice(sk);anyAT=true}});
     STEPS.push({k:"ev",i,ci,y:e.y,id,au:{g:"lvl",k:id,src:R+ep.id+"/audio/{lvl}/"+e.id+".mp3"}});
   });
 });
