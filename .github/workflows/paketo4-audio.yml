@@ -1,0 +1,61 @@
+name: Generate PAKETO4 narration (E15, E16, E17, E18, THEMATA)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: paketo4-audio
+  cancel-in-progress: false
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install edge-tts
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: E15 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e15 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e15/audio; git diff --cached --quiet || (git commit -m "Generate E15 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E16 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e16 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e16/audio; git diff --cached --quiet || (git commit -m "Generate E16 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E17 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e17 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e17/audio; git diff --cached --quiet || (git commit -m "Generate E17 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E18 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e18 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e18/audio; git diff --cached --quiet || (git commit -m "Generate E18 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: THEMATA audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py themata && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add themata/audio; git diff --cached --quiet || (git commit -m "Generate THEMATA Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: Validate output
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for d in ['e15','e16','e17','e18','themata']:
+              p=pathlib.Path(d)
+              narr=json.loads((p/'narration.json').read_text())
+              for group, items in narr.items():
+                  for key in items:
+                      name=('r-'+key if group=='reg' else key)+'.mp3'
+                      assert (p/'audio'/group/name).stat().st_size>0, (d,name)
+              assert (p/'audio/timings.js').stat().st_size>0, d
+          print('ok')
+          PY
