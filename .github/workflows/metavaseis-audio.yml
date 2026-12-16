@@ -1,0 +1,93 @@
+name: Generate METAVASEIS narration (E01–E11)
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: metavaseis-audio
+  cancel-in-progress: false
+jobs:
+  audio:
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install edge-tts
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      # Κάθε ενότητα: έως 5 προσπάθειες (συνεχίζει από όπου σταμάτησε) και commit αμέσως μετά,
+      # ώστε μια διακοπή της υπηρεσίας φωνής να μη χάνει όσα έχουν ήδη παραχθεί.
+      - name: E01 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e01 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e01/audio; git diff --cached --quiet || (git commit -m "Generate E01 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E02 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e02 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e02/audio; git diff --cached --quiet || (git commit -m "Generate E02 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E03 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e03 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e03/audio; git diff --cached --quiet || (git commit -m "Generate E03 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E04 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e04 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e04/audio; git diff --cached --quiet || (git commit -m "Generate E04 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E05 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e05 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e05/audio; git diff --cached --quiet || (git commit -m "Generate E05 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E06 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e06 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e06/audio; git diff --cached --quiet || (git commit -m "Generate E06 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E07 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e07 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e07/audio; git diff --cached --quiet || (git commit -m "Generate E07 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E08 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e08 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e08/audio; git diff --cached --quiet || (git commit -m "Generate E08 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E09 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e09 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e09/audio; git diff --cached --quiet || (git commit -m "Generate E09 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E10 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e10 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e10/audio; git diff --cached --quiet || (git commit -m "Generate E10 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: E11 audio
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py e11 && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add e11/audio; git diff --cached --quiet || (git commit -m "Generate E11 Nestoras narration" && git push)
+          test "$ok" = 1
+      - name: Validate output
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          for d in ['e%02d'%i for i in range(1,12)]:
+              p=pathlib.Path(d)
+              narr=json.loads((p/'narration.json').read_text())
+              for group, items in narr.items():
+                  for key in items:
+                      name=('r-'+key if group=='reg' else key)+'.mp3'
+                      assert (p/'audio'/group/name).stat().st_size>0, (d,name)
+              assert (p/'audio/timings.js').stat().st_size>0, d
+          print('ok')
+          PY
