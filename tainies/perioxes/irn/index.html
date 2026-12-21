@@ -114,7 +114,7 @@ async function load(){
   M=m;NARR=n;TIM={};for(const l in t){TIM[l]={};for(const k in t[l])TIM[l][k]=Array.isArray(t[l][k])?t[l][k]:t[l][k].t}
   $("sTitle").textContent=LAB()+" · "+M.title;
   $("sSub").textContent=M.years+" · "+M.chapters.map(c=>c.n+". "+c.t).join(" · ");
-  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0);$(l==="long"?"dLong":"dShort").textContent="≈"+Math.round(d/60)+"′"}
+  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0);const el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
 }
 function audDur(l,k){const a=TIM[l]&&TIM[l][k];return a?a[a.length-1]:0}
 function build(l){
