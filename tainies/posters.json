@@ -1,0 +1,65 @@
+{
+ "ana": {
+  "commons": "Kara-Keui (Galata) bridge, Constantinople, Turkey-LCCN2001699426.jpg",
+  "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
+  "creator": "Photoglob Co. · Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-ana.jpg"
+ },
+ "egy": {
+  "commons": "Sailboat on the Nile, Cairo, Egypt LCCN2003653101.jpg",
+  "caption": "Ιστιοφόρο στον Νείλο, Κάιρο, 1890",
+  "creator": "Photoglob Co. · Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-egy.jpg"
+ },
+ "lev": {
+  "commons": "General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)-LCCN2002724978.jpg",
+  "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
+  "creator": "Photoglob Co. · Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-lev.jpg"
+ },
+ "pal": {
+  "commons": "The Jaffa Gate, Jerusalem, Holy Land-LCCN2002724999.jpg",
+  "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900",
+  "creator": "Photoglob Co. · Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-pal.jpg"
+ },
+ "irq": {
+  "commons": "Baghdad. Looking down on houses in the heart of the old city of Haroun El-Rashid LCCN2007675857.jpg",
+  "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
+  "creator": "American Colony Photo Dept. · Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-irq.jpg"
+ },
+ "ara": {
+  "commons": "T E Lawrence and the Arab Revolt 1916 - 1918 Q58812.jpg",
+  "caption": "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917",
+  "creator": "Imperial War Museum",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-ara.jpg"
+ },
+ "irn": {
+  "commons": "Cheragh Bargh Street c. 1910.jpg",
+  "caption": "Η οδός Τσεράγκ Μπαργκ στην Τεχεράνη, περ. 1910",
+  "creator": "Φωτογραφία εποχής",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-irn.jpg"
+ },
+ "mag": {
+  "commons": "Alger LCCN2004674275.jpg",
+  "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
+  "creator": "Library of Congress",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-mag.jpg"
+ },
+ "bal": {
+  "commons": "Vue de Salonique (port de Salonique, Grèce) (vue relative à l'amerrissage d'un aéronef dans la rade) - btv1b69089028.jpg",
+  "caption": "Το λιμάνι της Θεσσαλονίκης, 1915",
+  "creator": "Agence Rol · BnF",
+  "license": "Κοινό κτήμα",
+  "file": "img/poster-bal.jpg"
+ }
+}

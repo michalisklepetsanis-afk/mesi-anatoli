@@ -1,0 +1,729 @@
+{
+ "ep": 11,
+ "title": "Α΄ Παγκόσμιος Πόλεμος και η νέα διευθέτηση",
+ "years": "1914–1923",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1914–1916",
+   "t": "Η αυτοκρατορία στον πόλεμο"
+  },
+  {
+   "n": "II",
+   "r": "1917–1919",
+   "t": "Κατακτήσεις, δεσμεύσεις, εξεγέρσεις"
+  },
+  {
+   "n": "III",
+   "r": "1920–1923",
+   "t": "Εντολές, Σέβρες και Λωζάνη"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "Οκτώβριος–Νοέμβριος 1914",
+   "t": "Οι Οθωμανοί μπαίνουν στον πόλεμο",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Geoben flaggenhissung.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Η οθωμανική σημαία υψώνεται στο «Γκέμπεν» (Γιαβούζ), 16 Αυγούστου 1914",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Geoben_flaggenhissung.jpg"
+   },
+   "more": [
+    {
+     "commons": "Enver pasha ww1.jpg",
+     "file": "img/b01_2.jpg",
+     "caption": "Ο Ενβέρ πασάς, 1914–1918",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Enver_pasha_ww1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "Νοέμβριος–Δεκέμβριος 1914",
+   "t": "Προτεκτοράτο στην Αίγυπτο, Κύπρος, Βασόρα",
+   "place": "Κάιρο, Κύπρος, Βασόρα",
+   "img": {
+    "commons": "BASRA, FROM THE SHAT-EL-ARAB. H.M.S. Espiegle in the foreground (1915).png",
+    "file": "img/b02.png",
+    "caption": "Η Βασόρα από τον Σατ αλ-Αράμπ, 1915",
+    "creator": "Έντυπο εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:BASRA,_FROM_THE_SHAT-EL-ARAB._H.M.S._Espiegle_in_the_foreground_(1915).png"
+   }
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "1915",
+   "t": "Σουέζ και Καλλίπολη",
+   "place": "Σουέζ και Καλλίπολη",
+   "img": {
+    "commons": "Anzac Cove and HMS Bacchante 25 April 1915.jpg",
+    "file": "img/b03.jpg",
+    "caption": "Ο όρμος Άνζακ, 25 Απριλίου 1915",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Anzac_Cove_and_HMS_Bacchante_25_April_1915.jpg"
+   },
+   "more": [
+    {
+     "commons": "Landing of Australian troops at ANZAC Cove, 25 April 1915 slnsw.jpg",
+     "file": "img/b03_2.jpg",
+     "caption": "Η απόβαση των Αυστραλών στον όρμο Άνζακ, 25 Απριλίου 1915",
+     "creator": "State Library of New South Wales",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Landing_of_Australian_troops_at_ANZAC_Cove,_25_April_1915_slnsw.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b03_1.mp4",
+      "caption": "Ο όρμος Άνζακ, 25 Απριλίου 1915",
+      "creator": "Φωτογραφία εποχής",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1915 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1915–1916",
+   "t": "Οι εκτοπίσεις και οι σφαγές των Αρμενίων",
+   "place": "Ανατολία και Συρία",
+   "img": {
+    "commons": "Henry Morgenthau, Ambassador to Turkey.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Ο Χένρι Μόργκενταου, πρέσβης των ΗΠΑ στην Κωνσταντινούπολη, περ. 1913–1916",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Ambassador_to_Turkey.jpg"
+   }
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "Ιούλιος 1915 – Ιανουάριος 1916",
+   "t": "Η αλληλογραφία Χουσεΐν–ΜακΜάον",
+   "place": "Μέκκα και Κάιρο",
+   "img": {
+    "commons": "Sharif Husayn.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο σερίφης Χουσεΐν της Μέκκας, 1916",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Sharif_Husayn.jpg"
+   },
+   "more": [
+    {
+     "commons": "Sharif Husayn cropped.JPG",
+     "file": "img/b05_2.jpg",
+     "caption": "Ο σερίφης Χουσεΐν, Δεκέμβριος 1916",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sharif_Husayn_cropped.JPG"
+    }
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "Μάιος 1916",
+   "t": "Η συμφωνία Σάικς–Πικό",
+   "place": "Λονδίνο και Παρίσι",
+   "img": {
+    "commons": "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Ο χάρτης της συμφωνίας Σάικς–Πικό, υπογεγραμμένος, 8 Μαΐου 1916",
+    "creator": "The National Archives (UK)",
+    "kind": "χάρτης",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+   }
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "5 Ιουνίου 1916",
+   "t": "Η Αραβική Επανάσταση",
+   "place": "Χετζάζ",
+   "img": {
+    "commons": "T E Lawrence and the Arab Revolt 1916 - 1918 Q58812.jpg",
+    "file": "img/b07.jpg",
+    "caption": "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917",
+    "creator": "Imperial War Museum",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:T_E_Lawrence_and_the_Arab_Revolt_1916_-_1918_Q58812.jpg"
+   },
+   "more": [
+    {
+     "commons": "T E Lawrence and the Arab Revolt 1916 - 1918 Q58901.jpg",
+     "file": "img/b07_2.jpg",
+     "caption": "Αραβική Επανάσταση, Μάρτιος 1917",
+     "creator": "Imperial War Museum",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:T_E_Lawrence_and_the_Arab_Revolt_1916_-_1918_Q58901.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b07_1.mp4",
+      "caption": "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917",
+      "creator": "Imperial War Museum",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "Νοέμβριος 1915 – Απρίλιος 1916",
+   "t": "Κουτ αλ-Αμάρα",
+   "place": "Κουτ αλ-Αμάρα, Ιράκ",
+   "img": {
+    "commons": "Siege of Kut-el-amara Seen From the Air, 1919. British Maurice-farman Aeroplane Approaching, Attacked by Enemy Fokker Art.IWMART6349.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Η πολιορκία του Κουτ από αέρος (πίνακας, 1919)",
+    "creator": "Imperial War Museum",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Kut-el-amara_Seen_From_the_Air,_1919._British_Maurice-farman_Aeroplane_Approaching,_Attacked_by_Enemy_Fokker_Art.IWMART6349.jpg"
+   }
+  },
+  {
+   "id": "b09",
+   "ch": 1,
+   "d": "Μάρτιος–Δεκέμβριος 1917",
+   "t": "Η Βαγδάτη και η Ιερουσαλήμ",
+   "place": "Βαγδάτη και Ιερουσαλήμ",
+   "img": {
+    "commons": "Entry of Field Marshall Allenby, Jerusalem, December 11th, 1917. British troops entering Jaffa Gate LOC matpc.02225.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Βρετανικά στρατεύματα στην Πύλη της Γιάφας, Ιερουσαλήμ, 11 Δεκεμβρίου 1917",
+    "creator": "American Colony Photo Dept. · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Entry_of_Field_Marshall_Allenby,_Jerusalem,_December_11th,_1917._British_troops_entering_Jaffa_Gate_LOC_matpc.02225.jpg"
+   },
+   "more": [
+    {
+     "commons": "Allenby Enters Jerusalem by Jaffa Gate.jpg",
+     "file": "img/b09_2.jpg",
+     "caption": "Ο Άλενμπι μπαίνει στην Ιερουσαλήμ από την Πύλη της Γιάφας, 11 Δεκεμβρίου 1917",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Allenby_Enters_Jerusalem_by_Jaffa_Gate.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b09_1.mp4",
+      "caption": "Βρετανικά στρατεύματα στην Πύλη της Γιάφας, Ιερουσαλήμ, 11 Δεκεμβρίου 1917",
+      "creator": "American Colony Photo Dept. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b10",
+   "ch": 1,
+   "d": "2 Νοεμβρίου 1917",
+   "t": "Η Διακήρυξη Μπάλφουρ",
+   "place": "Λονδίνο",
+   "img": {
+    "commons": "Balfour declaration unmarked.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Η Διακήρυξη Μπάλφουρ, 2 Νοεμβρίου 1917",
+    "creator": "Έγγραφο",
+    "kind": "έγγραφο",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg"
+   }
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "Σεπτέμβριος–Οκτώβριος 1918",
+   "t": "Δαμασκός, Μούδρος, το τέλος του πολέμου",
+   "place": "Δαμασκός και Μούδρος",
+   "img": {
+    "commons": "4ALHinDamascus.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Αυστραλοί ιππείς στη Δαμασκό, Οκτώβριος 1918",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:4ALHinDamascus.jpg"
+   },
+   "more": [
+    {
+     "commons": "Australian Light Horse at Damascus Art.IWMART1561.jpg",
+     "file": "img/b11_2.jpg",
+     "caption": "Αυστραλοί ιππείς στη Δαμασκό, 2 Οκτωβρίου 1918 (πίνακας)",
+     "creator": "Imperial War Museum",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Australian_Light_Horse_at_Damascus_Art.IWMART1561.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b11_1.mp4",
+      "caption": "Αυστραλοί ιππείς στη Δαμασκό, Οκτώβριος 1918",
+      "creator": "Φωτογραφία εποχής",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1918 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "1919",
+   "t": "Η Διάσκεψη του Παρισιού και η Επιτροπή Κινγκ–Κρέιν",
+   "place": "Παρίσι",
+   "img": {
+    "commons": "Feisal party at Paris Peace Conference 1919111-SC-52371.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Η αντιπροσωπεία του Φεϊσάλ στη Διάσκεψη του Παρισιού, 1919",
+    "creator": "U.S. Army Signal Corps",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Feisal_party_at_Paris_Peace_Conference_1919111-SC-52371.jpg"
+   },
+   "more": [
+    {
+     "commons": "Faisal I of Iraq at Versailles Conference in 1919 (cropped).jpg",
+     "file": "img/b12_2.jpg",
+     "caption": "Ο Φεϊσάλ στο Παρίσι, 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Faisal_I_of_Iraq_at_Versailles_Conference_in_1919_(cropped).jpg"
+    }
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Μάρτιος 1919",
+   "t": "Η αιγυπτιακή επανάσταση του 1919",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Cairo-Demonstrations1919.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Γυναίκες διαδηλώτριες στο Κάιρο, Μάρτιος 1919",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Cairo-Demonstrations1919.jpg"
+   },
+   "more": [
+    {
+     "commons": "Demonstration in Egypt in 1919 (Crescent, the Cross and Star of David).jpg",
+     "file": "img/b13_2.jpg",
+     "caption": "Διαδήλωση στην Αίγυπτο, Μάρτιος 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Demonstration_in_Egypt_in_1919_(Crescent,_the_Cross_and_Star_of_David).jpg"
+    }
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "Μάιος–Σεπτέμβριος 1919",
+   "t": "Η Σμύρνη και ο Μουσταφά Κεμάλ",
+   "place": "Σμύρνη και Ανατολία",
+   "img": {
+    "commons": "Greek landing in Smyrna, 15th May 1919.jpg",
+    "file": "img/b14.jpg",
+    "caption": "Η απόβαση του ελληνικού στρατού στη Σμύρνη, 15 Μαΐου 1919",
+    "creator": "Imperial War Museum",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Greek_landing_in_Smyrna,_15th_May_1919.jpg"
+   },
+   "more": [
+    {
+     "commons": "Mustafa Kemal Ataturk 1919 Sivas Congress.jpg",
+     "file": "img/b14_2.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ στο Συνέδριο της Σεβάστειας, 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_Ataturk_1919_Sivas_Congress.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b14_1.mp4",
+      "caption": "Η απόβαση του ελληνικού στρατού στη Σμύρνη, 15 Μαΐου 1919",
+      "creator": "Imperial War Museum",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1919 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1919",
+   "t": "Η αγγλοπερσική συμφωνία",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "AhmadShahQajar2.jpg",
+    "file": "img/b15.jpg",
+    "caption": "Ο Αχμάντ Σαχ Κατζάρ, περ. 1916",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:AhmadShahQajar2.jpg"
+   }
+  },
+  {
+   "id": "b16",
+   "ch": 2,
+   "d": "Απρίλιος 1920",
+   "t": "Σαν Ρέμο: οι εντολές",
+   "place": "Σαν Ρέμο",
+   "img": {
+    "commons": "San Remo Conference 1920.JPG",
+    "file": "img/b16.jpg",
+    "caption": "Η Διάσκεψη του Σαν Ρέμο, 25 Απριλίου 1920",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:San_Remo_Conference_1920.JPG"
+   },
+   "more": [
+    {
+     "commons": "San Remo - la conférence des 4 Nations - btv1b9033610h.jpg",
+     "file": "img/b16_2.jpg",
+     "caption": "Σαν Ρέμο: η διάσκεψη των τεσσάρων, 1920",
+     "creator": "Agence Rol · BnF",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:San_Remo_-_la_conférence_des_4_Nations_-_btv1b9033610h.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 2,
+   "d": "Ιούλιος–Σεπτέμβριος 1920",
+   "t": "Η έξωση του Φεϊσάλ και ο Μεγάλος Λίβανος",
+   "place": "Δαμασκός και Βηρυτός",
+   "img": {
+    "commons": "Proclamation of the state of Greater Lebanon.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Η ανακήρυξη του Μεγάλου Λιβάνου, 1 Σεπτεμβρίου 1920",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Proclamation_of_the_state_of_Greater_Lebanon.jpg"
+   }
+  },
+  {
+   "id": "b18",
+   "ch": 2,
+   "d": "Αύγουστος 1920",
+   "t": "Η Συνθήκη των Σεβρών",
+   "place": "Σεβρ",
+   "img": {
+    "commons": "Venizelos signing the Treaty of Sevres.jpeg",
+    "file": "img/b18.jpeg",
+    "caption": "Ο Βενιζέλος υπογράφει τη Συνθήκη των Σεβρών, Αύγουστος 1920",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Venizelos_signing_the_Treaty_of_Sevres.jpeg"
+   },
+   "more": [
+    {
+     "commons": "Greece in the Treaty of Sèvres.jpg",
+     "file": "img/b18_2.jpg",
+     "caption": "Η Ελλάδα στη Συνθήκη των Σεβρών, χάρτης 1920",
+     "creator": "Χάρτης εποχής",
+     "kind": "χάρτης",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Greece_in_the_Treaty_of_Sèvres.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 2,
+   "d": "Ιούνιος–Οκτώβριος 1920",
+   "t": "Η εξέγερση στο Ιράκ",
+   "place": "Ιράκ",
+   "img": {
+    "commons": "Baghdad. Looking down on houses in the heart of the old city of Haroun El-Rashid LCCN2007675857.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
+    "creator": "American Colony Photo Dept. · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Baghdad._Looking_down_on_houses_in_the_heart_of_the_old_city_of_Haroun_El-Rashid_LCCN2007675857.jpg"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e11_b19_1.mp4",
+      "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
+      "creator": "American Colony Photo Dept. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1920–1934 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b20",
+   "ch": 2,
+   "d": "Απρίλιος 1920 – Μάιος 1921",
+   "t": "Ταραχές στην Παλαιστίνη",
+   "place": "Ιερουσαλήμ και Γιάφα",
+   "img": {
+    "commons": "The new era in Palestine. The arrival of Sir Herbert Samuel, H.B.M. high commissioner, etc. Sir Herbert Samuel, the high commissioner. LOC matpc.02287.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Η άφιξη του ύπατου αρμοστή Χέρμπερτ Σάμιουελ, 1920",
+    "creator": "American Colony Photo Dept. · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:The_new_era_in_Palestine._The_arrival_of_Sir_Herbert_Samuel,_H.B.M._high_commissioner,_etc._Sir_Herbert_Samuel,_the_high_commissioner._LOC_matpc.02287.jpg"
+   },
+   "more": [
+    {
+     "commons": "The new era in Palestine. The arrival of Sir Herbert Samuel, H.B.M. high commissioner, etc. Sir Herbert Samuel, greeting the grand mufti. LOC matpc.02288.jpg",
+     "file": "img/b20_2.jpg",
+     "caption": "Ο Σάμιουελ χαιρετά τον μουφτή της Ιερουσαλήμ, 1920",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_new_era_in_Palestine._The_arrival_of_Sir_Herbert_Samuel,_H.B.M._high_commissioner,_etc._Sir_Herbert_Samuel,_greeting_the_grand_mufti._LOC_matpc.02288.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "Μάρτιος–Αύγουστος 1921",
+   "t": "Φεϊσάλ βασιλιάς του Ιράκ, Αμπντάλα στην Υπεριορδανία",
+   "place": "Βαγδάτη και Αμμάν",
+   "img": {
+    "commons": "Coronation of Prince Faisal as King of Iraq, 1921.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Η στέψη του Φεϊσάλ ως βασιλιά του Ιράκ, 23 Αυγούστου 1921",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Coronation_of_Prince_Faisal_as_King_of_Iraq,_1921.jpg"
+   }
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "21 Φεβρουαρίου 1921",
+   "t": "Το πραξικόπημα του Ρεζά Χαν",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "RezaShahSardarSepah.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Ο Ρεζά Χαν, 1921",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:RezaShahSardarSepah.jpg"
+   },
+   "more": [
+    {
+     "commons": "Sardâr Sepah (Reza Khan Sardar Sepah, futur Shah d'Iran Reza Shah Palavi), 1er ministre de Perse (CNews) - btv1b53120902d.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Ο Ρεζά Χαν ως πρωθυπουργός, 1923",
+     "creator": "BnF",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sardâr_Sepah_(Reza_Khan_Sardar_Sepah,_futur_Shah_d'Iran_Reza_Shah_Palavi),_1er_ministre_de_Perse_(CNews)_-_btv1b53120902d.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "1921–1926",
+   "t": "Ο Αμπντ αλ-Καρίμ στο Ριφ",
+   "place": "Ριφ, Μαρόκο",
+   "img": {
+    "commons": "Abd el-Krim, portrait.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο Αμπντ αλ-Καρίμ, περ. 1921",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim,_portrait.jpg"
+   },
+   "more": [
+    {
+     "commons": "Abd el-Krim TIME 1925.jpg",
+     "file": "img/b23_2.jpg",
+     "caption": "Ο Αμπντ αλ-Καρίμ, εξώφυλλο TIME, 17 Αυγούστου 1925",
+     "creator": "TIME",
+     "kind": "εικονογράφηση",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim_TIME_1925.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "28 Φεβρουαρίου 1922",
+   "t": "Η μονομερής ανεξαρτησία της Αιγύπτου",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Fuad I of Egypt.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Ο Φουάντ Α΄ της Αιγύπτου",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Fuad_I_of_Egypt.jpg"
+   }
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "Ιούλιος 1922",
+   "t": "Η Κοινωνία των Εθνών επικυρώνει τις εντολές",
+   "place": "Γενεύη"
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "Αύγουστος–Νοέμβριος 1922",
+   "t": "Σμύρνη και κατάργηση του σουλτανάτου",
+   "place": "Σμύρνη και Κωνσταντινούπολη",
+   "img": {
+    "commons": "VI Mehmet Vahidettin.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο σουλτάνος Μεχμέτ ΣΤ΄ Βαχιντεντίν",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:VI_Mehmet_Vahidettin.jpg"
+   }
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "Ιούλιος 1923",
+   "t": "Η Συνθήκη της Λωζάνης και η ανταλλαγή πληθυσμών",
+   "place": "Λωζάνη",
+   "img": {
+    "commons": "Conférence de Lausanne sur les affaires du Proche-Orient, délégation turque 1923.jpg",
+    "file": "img/b27.jpg",
+    "caption": "Η τουρκική αντιπροσωπεία στη Διάσκεψη της Λωζάνης, 1923",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Conférence_de_Lausanne_sur_les_affaires_du_Proche-Orient,_délégation_turque_1923.jpg"
+   },
+   "more": [
+    {
+     "commons": "Portrait de groupe de délégués aux négociations précédant la signature du traité de paix (traité de Lausanne) 1923.jpg",
+     "file": "img/b27_2.jpg",
+     "caption": "Αντιπρόσωποι στη Λωζάνη, 1923",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Portrait_de_groupe_de_délégués_aux_négociations_précédant_la_signature_du_traité_de_paix_(traité_de_Lausanne)_1923.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "Οκτώβριος 1923",
+   "t": "Η Τουρκική Δημοκρατία· Ουάφντ και αιγυπτιακό σύνταγμα",
+   "place": "Άγκυρα και Κάιρο",
+   "img": {
+    "commons": "Müşir Gazi Mustafa Kemal Paşa, Ankara, 4 Aralık 1921.png",
+    "file": "img/b28.png",
+    "caption": "Ο Μουσταφά Κεμάλ στην Άγκυρα, 4 Δεκεμβρίου 1921",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Müşir_Gazi_Mustafa_Kemal_Paşa,_Ankara,_4_Aralık_1921.png"
+   },
+   "more": [
+    {
+     "commons": "Saad Zaghloul - Al-Alam, V 3, P 136.jpg",
+     "file": "img/b28_2.jpg",
+     "caption": "Ο Σαάντ Ζαγκλούλ, πριν το 1927",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Saad_Zaghloul_-_Al-Alam,_V_3,_P_136.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "1923–1924",
+   "t": "Επίλογος: το τέλος του χαλιφάτου",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Portrait Caliph Abdulmecid II.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Ο Αμπντουλμετζίτ Β΄, ο τελευταίος χαλίφης, 1923",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Portrait_Caliph_Abdulmecid_II.jpg"
+   }
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ]
+}

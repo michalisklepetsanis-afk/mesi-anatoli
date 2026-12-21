@@ -1,0 +1,857 @@
+{
+ "ep": 10,
+ "title": "Εθνικισμοί, Νεότουρκοι, Βαλκανικοί πόλεμοι",
+ "years": "1882–1914",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1882–1895",
+   "t": "Βρετανική Αίγυπτος, Μαχντί και Αμπντουλχαμίτ"
+  },
+  {
+   "n": "II",
+   "r": "1896–1907",
+   "t": "Ανταγωνισμοί και νέα κινήματα"
+  },
+  {
+   "n": "III",
+   "r": "1908–1914",
+   "t": "Νεότουρκοι και πόλεμοι"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "1881–1903",
+   "t": "Πογκρόμ, Πίνσκερ, η πρώτη αλιγιά",
+   "place": "Ρισόν λε-Τσιόν, Παλαιστίνη",
+   "img": {
+    "commons": "Rishon LeZion1 (before 1899).jpg",
+    "file": "img/b01.jpg",
+    "caption": "Δρόμος στο Ρισόν λε-Τσιόν, πριν το 1899",
+    "creator": "Από βιβλίο του 1899",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Rishon_LeZion1_(before_1899).jpg"
+   },
+   "more": [
+    {
+     "commons": "Rishon LeZion2 (before 1899).jpg",
+     "file": "img/b01_2.jpg",
+     "caption": "Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Rishon_LeZion2_(before_1899).jpg"
+    },
+    {
+     "commons": "The Jaffa Gate, Jerusalem, Holy Land-LCCN2002724999.jpg",
+     "file": "img/b01_3.jpg",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Jaffa_Gate,_Jerusalem,_Holy_Land-LCCN2002724999.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b01.mp4",
+      "caption": "Δρόμος στο Ρισόν λε-Τσιόν, πριν το 1899",
+      "creator": "Από βιβλίο του 1899",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από φωτογραφία του 1899 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1883–1907",
+   "t": "Ο Κρόμερ στην Αίγυπτο",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "LordCromer.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο λόρδος Κρόμερ, περ. 1895",
+    "creator": "Ανώνυμη φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:LordCromer.jpg"
+   },
+   "more": [
+    {
+     "commons": "Vieux Caire, vue générale LCCN2017657137.jpg",
+     "file": "img/b02_2.jpg",
+     "caption": "Το παλιό Κάιρο, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Vieux_Caire,_vue_générale_LCCN2017657137.jpg"
+    },
+    {
+     "commons": "Egypt. Cairo. On the Nile shore near Boulac, with Dahableh making sail LCCN2017656993.jpg",
+     "file": "img/b02_3.jpg",
+     "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Egypt._Cairo._On_the_Nile_shore_near_Boulac,_with_Dahableh_making_sail_LCCN2017656993.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b02_1.mp4",
+      "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "1881–1885",
+   "t": "Ο Μαχντί στο Σουδάν",
+   "place": "Σουδάν",
+   "img": {
+    "commons": "Die Kubba in Omm Ferman, das Grabmal des Mahdi.png",
+    "file": "img/b03.png",
+    "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν, 1896",
+    "creator": "R. Talbot Kelly",
+    "kind": "σχέδιο",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Die_Kubba_in_Omm_Ferman,_das_Grabmal_des_Mahdi.png"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b03_1.mp4",
+      "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν, 1896",
+      "creator": "R. Talbot Kelly",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από σχέδιο του 1896 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1885",
+   "t": "Βουλγαρία και Ανατολική Ρωμυλία",
+   "place": "Βουλγαρία",
+   "img": {
+    "commons": "Telegram-unificationBG.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Τηλεγράφημα για την ένωση της Βουλγαρίας με την Ανατολική Ρωμυλία, 1885",
+    "creator": "Έγγραφο εποχής",
+    "kind": "έγγραφο",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Telegram-unificationBG.jpg"
+   }
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "1888",
+   "t": "Η Σύμβαση της Κωνσταντινούπολης για το Σουέζ",
+   "place": "Διώρυγα του Σουέζ",
+   "img": {
+    "commons": "Canal de Suez, entrée au Lac Timsah LCCN2017656986.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Η διώρυγα του Σουέζ στη λίμνη Τιμσάχ, 1890",
+    "creator": "Photoglob Co. · Library of Congress",
+    "kind": "photochrom",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Canal_de_Suez,_entrée_au_Lac_Timsah_LCCN2017656986.jpg"
+   },
+   "more": [
+    {
+     "commons": "Port Said, entrée du port LCCN2017656971.jpg",
+     "file": "img/b05_2.jpg",
+     "caption": "Η είσοδος του λιμανιού του Πορτ Σάιντ, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Port_Said,_entrée_du_port_LCCN2017656971.jpg"
+    },
+    {
+     "commons": "Port Said, le port LCCN2017656967.jpg",
+     "file": "img/b05_3.jpg",
+     "caption": "Το λιμάνι του Πορτ Σάιντ, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Port_Said,_le_port_LCCN2017656967.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b05.mp4",
+      "caption": "Η διώρυγα του Σουέζ στη λίμνη Τιμσάχ, 1890",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "1890–1892",
+   "t": "Το κίνημα του καπνού",
+   "place": "Ιράν",
+   "img": {
+    "commons": "Tobacco Protest Fatwa issued by Mirza Mohammed Hassan Husseini Shirazi - 1890.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Η φετβά του Σιραζί για τον καπνό, 1890",
+    "creator": "Έγγραφο εποχής",
+    "kind": "έγγραφο",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Tobacco_Protest_Fatwa_issued_by_Mirza_Mohammed_Hassan_Husseini_Shirazi_-_1890.jpg"
+   },
+   "more": [
+    {
+     "commons": "Antoin-Sevruguin-Sipahsalar-Moschee-in-Teheran-im-Bau-mit-Arbeitern-Museum-Rietberg-2023.00010.73.jpg",
+     "file": "img/b06_2.jpg",
+     "caption": "Το τέμενος Σεπαχσαλάρ στην Τεχεράνη υπό κατασκευή",
+     "creator": "Antoin Sevruguin · Museum Rietberg",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Antoin-Sevruguin-Sipahsalar-Moschee-in-Teheran-im-Bau-mit-Arbeitern-Museum-Rietberg-2023.00010.73.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "δεκαετία 1890",
+   "t": "Οι σφαγές των Αρμενίων επί Αμπντουλχαμίτ",
+   "place": "Ανατολία"
+  },
+  {
+   "id": "b08",
+   "ch": 1,
+   "d": "1896–1897",
+   "t": "Χερτσλ και το Συνέδριο της Βασιλείας",
+   "place": "Βασιλεία",
+   "img": {
+    "commons": "THEODOR HERZL AT THE FIRST ZIONIST CONGRESS IN BASEL ON 25.8.1897. תאודור הרצל בקונגרס הציוני הראשון - 1897.8.25.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Ο Χερτσλ στο Α΄ Σιωνιστικό Συνέδριο της Βασιλείας, 1897",
+    "creator": "Government Press Office, Ισραήλ",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:THEODOR_HERZL_AT_THE_FIRST_ZIONIST_CONGRESS_IN_BASEL_ON_25.8.1897._תאודור_הרצל_בקונגרס_הציוני_הראשון_-_1897.8.25.jpg"
+   },
+   "more": [
+    {
+     "commons": "Winery in Rishon LeZion1 (before 1899).jpg",
+     "file": "img/b08_2.jpg",
+     "caption": "Το οινοποιείο του Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Winery_in_Rishon_LeZion1_(before_1899).jpg"
+    },
+    {
+     "commons": "Rehovot3 (before 1899).jpg",
+     "file": "img/b08_3.jpg",
+     "caption": "Ρεχοβότ, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Rehovot3_(before_1899).jpg"
+    }
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 1,
+   "d": "1897–1898",
+   "t": "Ο ελληνοτουρκικός πόλεμος και η αυτονομία της Κρήτης",
+   "place": "Θεσσαλία και Κρήτη",
+   "img": {
+    "commons": "The Graeco-Turkish War - General view of the disposition of the Greek troops at the fight of Villa Vista (Battle of Velestino).jpg",
+    "file": "img/b09.jpg",
+    "caption": "Η μάχη του Βελεστίνου, Απρίλιος 1897",
+    "creator": "Εικονογράφηση εποχής",
+    "kind": "εικονογράφηση",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Graeco-Turkish_War_-_General_view_of_the_disposition_of_the_Greek_troops_at_the_fight_of_Villa_Vista_(Battle_of_Velestino).jpg"
+   },
+   "more": [
+    {
+     "commons": "Greek irregulars, 1897.jpg",
+     "file": "img/b09_2.jpg",
+     "caption": "Έλληνες άτακτοι, 1897",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Greek_irregulars,_1897.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 1,
+   "d": "1898–1899",
+   "t": "Ομντουρμάν, Φασόντα και το αγγλοαιγυπτιακό Σουδάν",
+   "place": "Ομντουρμάν και Φασόντα",
+   "img": {
+    "commons": "Plan of Omdurman and Khartum.png",
+    "file": "img/b10.png",
+    "caption": "Σχέδιο του Ομντουρμάν και του Χαρτούμ, 1898",
+    "creator": "B. V. Darbishire, σε βιβλίο του 1899",
+    "kind": "χάρτης",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Plan_of_Omdurman_and_Khartum.png"
+   }
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "1896–1903",
+   "t": "Ο κάιζερ, η Δαμασκός και ο σιδηρόδρομος της Βαγδάτης",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "Wilhelm II debarking Haifa 1898.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Ο Γουλιέλμος Β΄ αποβιβάζεται στη Χάιφα, 1898",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_II_debarking_Haifa_1898.jpg"
+   },
+   "more": [
+    {
+     "commons": "General view and Minaret of the Bride, Damascus, Holy Land, (i.e. Syria)-LCCN2002724978.jpg",
+     "file": "img/b11_2.jpg",
+     "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:General_view_and_Minaret_of_the_Bride,_Damascus,_Holy_Land,_(i.e._Syria)-LCCN2002724978.jpg"
+    },
+    {
+     "commons": "The street called straight, Damascus, Holy Land, (i.e. Syria)-LCCN2002724979.jpg",
+     "file": "img/b11_3.jpg",
+     "caption": "Η «Ευθεία Οδός» στη Δαμασκό, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_street_called_straight,_Damascus,_Holy_Land,_(i.e._Syria)-LCCN2002724979.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b11_1.mp4",
+      "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "1899–1913",
+   "t": "Κουβέιτ και Κόλπος: οι βρετανικές συνθήκες",
+   "place": "Κουβέιτ",
+   "img": {
+    "commons": "Mubarak Al-Sabah of Kuwait.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Ο Μουμπάρακ αλ-Σαμπάχ, 1903",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Mubarak_Al-Sabah_of_Kuwait.jpg"
+   }
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "1901–1908",
+   "t": "Το πετρέλαιο του Ιράν",
+   "place": "Ιράν"
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1902",
+   "t": "Ο Ιμπν Σαούντ ξαναπαίρνει το Ριάντ",
+   "place": "Ριάντ",
+   "img": {
+    "commons": "Abdulaziz ibn Muhammad Al Saud with Mubarak Al-Sabah in Kuwait, 1910.jpg",
+    "file": "img/b14.jpg",
+    "caption": "Ο Ιμπν Σαούντ με τον Μουμπάρακ αλ-Σαμπάχ στο Κουβέιτ, 1910",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdulaziz_ibn_Muhammad_Al_Saud_with_Mubarak_Al-Sabah_in_Kuwait,_1910.jpg"
+   }
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1904",
+   "t": "Η Εγκάρδια Συνεννόηση",
+   "place": "Λονδίνο και Παρίσι",
+   "img": {
+    "commons": "Germany GB France.gif",
+    "file": "img/b15.gif",
+    "caption": "Γελοιογραφία για τη Βρετανία, τη Γαλλία και τη Γερμανία, περ. 1904",
+    "creator": "Bernard Partridge",
+    "kind": "γελοιογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Germany_GB_France.gif"
+   }
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "1905–1906",
+   "t": "Η κρίση του Μαρόκου και το Αλχεθίρας",
+   "place": "Ταγγέρη",
+   "img": {
+    "commons": "Wilhelm II in Tangier.jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο κάιζερ στην Ταγγέρη, 1905",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_II_in_Tangier.jpg"
+   }
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "1880–1914",
+   "t": "Ισλαμική μεταρρύθμιση: Αφγάνι, Αμπντούχ, Ρίντα",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Muhammad Abduh.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Ο Μωχάμεντ Αμπντούχ, πριν το 1905",
+    "creator": "Ανώνυμη φωτογραφία",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Muhammad_Abduh.jpg"
+   },
+   "more": [
+    {
+     "commons": "Kairo, les tombeaux des Califes LCCN2017657141.jpg",
+     "file": "img/b17_2.jpg",
+     "caption": "Οι τάφοι των χαλιφών στο Κάιρο, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Kairo,_les_tombeaux_des_Califes_LCCN2017657141.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "1906–1907",
+   "t": "Ντινσάουεϊ και τα πρώτα αιγυπτιακά κόμματα",
+   "place": "Ντινσάουεϊ, Αίγυπτος",
+   "img": {
+    "commons": "Dunshuwai trial prisoners 1906.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Οι κατηγορούμενοι της δίκης του Ντινσάουεϊ, 1906",
+    "creator": "Άγνωστος φωτογράφος",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Dunshuwai_trial_prisoners_1906.jpg"
+   },
+   "more": [
+    {
+     "commons": "Heliopolis, Sakkieh LCCN2017656959.jpg",
+     "file": "img/b18_2.jpg",
+     "caption": "Μαγγανοπήγαδο (σακίγια) στην Ηλιούπολη, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Heliopolis,_Sakkieh_LCCN2017656959.jpg"
+    },
+    {
+     "commons": "Egypt. Cairo. The pyramids and fellahs LCCN2017656992.jpg",
+     "file": "img/b18_3.jpg",
+     "caption": "Φελάχοι και πυραμίδες, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Egypt._Cairo._The_pyramids_and_fellahs_LCCN2017656992.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 1,
+   "d": "1906–1911",
+   "t": "Η Συνταγματική Επανάσταση στο Ιράν",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "First Majlis MPs.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Βουλευτές της πρώτης Μετζλίς (χρονολογία λήψης αδιευκρίνιστη)",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:First_Majlis_MPs.jpg"
+   },
+   "more": [
+    {
+     "commons": "Cheragh Bargh Street c. 1910.jpg",
+     "file": "img/b19_2.jpg",
+     "caption": "Η οδός Τσεράγκ Μπαργκ στην Τεχεράνη, περ. 1910",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Cheragh_Bargh_Street_c._1910.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 1,
+   "d": "1907",
+   "t": "Η αγγλορωσική συμφωνία",
+   "place": "Ιράν",
+   "img": {
+    "commons": "The Russo-British Pact in 1907.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Οι ζώνες της αγγλορωσικής συμφωνίας του 1907, χάρτης του 1912",
+    "creator": "Χάρτης εποχής",
+    "kind": "χάρτης",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Russo-British_Pact_in_1907.jpg"
+   }
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "23 Ιουλίου 1908",
+   "t": "Η επανάσταση των Νεοτούρκων",
+   "place": "Θεσσαλονίκη",
+   "img": {
+    "commons": "حريت عدالت مساوات اخوت.jpg",
+    "file": "img/b21.jpg",
+    "caption": "«Ελευθερία, Δικαιοσύνη, Ισότητα, Αδελφότητα»: αφίσα του 1908",
+    "creator": "Αφίσα εποχής",
+    "kind": "αφίσα",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:حريت_عدالت_مساوات_اخوت.jpg"
+   }
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "1908",
+   "t": "Βοσνία, Βουλγαρία και ο σιδηρόδρομος της Χετζάζ",
+   "place": "Βαλκάνια και Χετζάζ",
+   "img": {
+    "commons": "Inside a wagon of the Hejaz train.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Μέσα σε βαγόνι του σιδηροδρόμου της Χετζάζ, 1908",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Inside_a_wagon_of_the_Hejaz_train.jpg"
+   },
+   "more": [
+    {
+     "commons": "Ottoman Delegation on their way to Damascus.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Οθωμανική αντιπροσωπεία καθ’ οδόν προς τη Δαμασκό, 1908",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ottoman_Delegation_on_their_way_to_Damascus.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "Απρίλιος 1909",
+   "t": "Η αντεπανάσταση και η καθαίρεση του Αμπντουλχαμίτ",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Abdul Hamid II 1908.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο Αμπντουλχαμίτ Β΄, 1908",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdul_Hamid_II_1908.jpg"
+   },
+   "more": [
+    {
+     "commons": "Kara-Keui (Galata) bridge, Constantinople, Turkey-LCCN2001699426.jpg",
+     "file": "img/b23_2.jpg",
+     "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Kara-Keui_(Galata)_bridge,_Constantinople,_Turkey-LCCN2001699426.jpg"
+    },
+    {
+     "commons": "The Golden Horn, Constantinople, Turkey-LCCN2001699446.jpg",
+     "file": "img/b23_3.jpg",
+     "caption": "Ο Κεράτιος Κόλπος, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Golden_Horn,_Constantinople,_Turkey-LCCN2001699446.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b23_1.mp4",
+      "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "1908–1914",
+   "t": "Τουρκικός και αραβικός εθνικισμός",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Ziya Gökalp-1.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Ο Ζιγιά Γκιοκάλπ, πριν το 1924",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Ziya_Gökalp-1.jpg"
+   },
+   "more": [
+    {
+     "commons": "A street at Stamboul with fountain, Constantinople, Turkey-LCCN2001699425.jpg",
+     "file": "img/b24_2.jpg",
+     "caption": "Δρόμος με κρήνη στην Κωνσταντινούπολη, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:A_street_at_Stamboul_with_fountain,_Constantinople,_Turkey-LCCN2001699425.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "1910",
+   "t": "Η δολοφονία του Μπούτρος Γάλι",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "H.E. Boutros Pasha, Minister of Foreign Affairs.png",
+    "file": "img/b25.png",
+    "caption": "Ο Μπούτρος Γάλι, 1906",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:H.E._Boutros_Pasha,_Minister_of_Foreign_Affairs.png"
+   },
+   "more": [
+    {
+     "commons": "Sailboat on the Nile, Cairo, Egypt LCCN2003653101.jpg",
+     "file": "img/b25_2.jpg",
+     "caption": "Ιστιοφόρο στον Νείλο, Κάιρο, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sailboat_on_the_Nile,_Cairo,_Egypt_LCCN2003653101.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "1911–1912",
+   "t": "Η Ιταλία στη Λιβύη",
+   "place": "Τρίπολη, Λιβύη",
+   "img": {
+    "commons": "Italian landing at Tripoli.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ιταλική απόβαση στην Τρίπολη, Οκτώβριος 1911",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Italian_landing_at_Tripoli.jpg"
+   },
+   "more": [
+    {
+     "commons": "Landing Mules at Tripoli - Camera Craft Mar 1912.jpg",
+     "file": "img/b26_2.jpg",
+     "caption": "Εκφόρτωση μουλαριών στην Τρίπολη, 1912",
+     "creator": "Camera Craft, Μάρτιος 1912",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Landing_Mules_at_Tripoli_-_Camera_Craft_Mar_1912.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "1912",
+   "t": "Το Μαρόκο γαλλικό προτεκτοράτο",
+   "place": "Φεζ, Μαρόκο",
+   "img": {
+    "commons": "Fez en Revolte.jpg",
+    "file": "img/b27.jpg",
+    "caption": "«Η Φεζ σε εξέγερση», Le Journal, 19 Απριλίου 1912",
+    "creator": "Le Journal",
+    "kind": "εφημερίδα",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Fez_en_Revolte.jpg"
+   }
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "1912–1913",
+   "t": "Οι Βαλκανικοί Πόλεμοι",
+   "place": "Βαλκάνια",
+   "img": {
+    "commons": "Turkish volunteers join the army in the Balkan Wars, 1912.jpg",
+    "file": "img/b28.jpg",
+    "caption": "Τούρκοι εθελοντές στους Βαλκανικούς Πολέμους, Δεκέμβριος 1912",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Turkish_volunteers_join_the_army_in_the_Balkan_Wars,_1912.jpg"
+   },
+   "more": [
+    {
+     "commons": "Mobilization for the First Balkan War, Belgrade 1912.jpg",
+     "file": "img/b28_2.jpg",
+     "caption": "Επιστράτευση για τον Α΄ Βαλκανικό Πόλεμο, Βελιγράδι 1912",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mobilization_for_the_First_Balkan_War,_Belgrade_1912.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "Ιανουάριος–Ιούνιος 1913",
+   "t": "Το πραξικόπημα του Ενβέρ και το Αραβικό Συνέδριο του Παρισιού",
+   "place": "Κωνσταντινούπολη και Παρίσι",
+   "img": {
+    "commons": "Enver Bey (portrait) - btv1b69232854.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Ο Ενβέρ, 1913",
+    "creator": "Bibliothèque nationale de France",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Enver_Bey_(portrait)_-_btv1b69232854.jpg"
+   }
+  },
+  {
+   "id": "b30",
+   "ch": 2,
+   "d": "1913–1914",
+   "t": "Η γερμανική στρατιωτική αποστολή",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Gen. Liman von Sanders LCCN2014700404.jpg",
+    "file": "img/b30.jpg",
+    "caption": "Ο στρατηγός Λίμαν φον Σάντερς",
+    "creator": "Bain News Service · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Gen._Liman_von_Sanders_LCCN2014700404.jpg"
+   },
+   "more": [
+    {
+     "commons": "Bosphorus (i.e., Bosporus), view from Kuleli, Constantinople, Turkey-LCCN2001699444.jpg",
+     "file": "img/b30_2.jpg",
+     "caption": "Ο Βόσπορος: Κανδιλλί και Ρούμελι Χισάρ, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Bosphorus_(i.e.,_Bosporus),_view_from_Kuleli,_Constantinople,_Turkey-LCCN2001699444.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "ch": 2,
+   "d": "1914",
+   "t": "Επίλογος: η διπλή κοινωνία του 1914",
+   "place": "Αλεξάνδρεια",
+   "img": {
+    "commons": "Alexandrie, le canal Mahmoudieh LCCN2017657129.jpg",
+    "file": "img/b31.jpg",
+    "caption": "Το κανάλι Μαχμουντίγια στην Αλεξάνδρεια, 1890",
+    "creator": "Photoglob Co. · Library of Congress",
+    "kind": "photochrom",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Alexandrie,_le_canal_Mahmoudieh_LCCN2017657129.jpg"
+   },
+   "more": [
+    {
+     "commons": "Alexandrie, cimetière Arabe et Colonne de Pompée LCCN2017657131.jpg",
+     "file": "img/b31_2.jpg",
+     "caption": "Αλεξάνδρεια: αραβικό νεκροταφείο και Στήλη του Πομπηίου, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Alexandrie,_cimetière_Arabe_et_Colonne_de_Pompée_LCCN2017657131.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e10_b31.mp4",
+      "caption": "Το κανάλι Μαχμουντίγια στην Αλεξάνδρεια, 1890",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  }
+ ],
+ "quotes_after": {
+  "b08": {
+   "text": "«Ο σιωνισμός επιδιώκει να δημιουργήσει για τον εβραϊκό λαό μια εστία στην Παλαιστίνη, εξασφαλισμένη από το δημόσιο δίκαιο.»",
+   "src": "Πρόγραμμα της Βασιλείας, Α΄ Σιωνιστικό Συνέδριο, 1897 · δική μας μετάφραση από τα γερμανικά"
+  },
+  "b21": {
+   "text": "«Ελευθερία, Δικαιοσύνη, Ισότητα, Αδελφότητα»",
+   "src": "Σύνθημα της επανάστασης του 1908, από αφίσα της εποχής"
+  }
+ },
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ]
+}

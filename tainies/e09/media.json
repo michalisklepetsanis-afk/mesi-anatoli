@@ -1,0 +1,771 @@
+{
+ "ep": 9,
+ "title": "Τανζιμάτ, Σουέζ, κατοχή της Αιγύπτου",
+ "years": "1839–1882",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1839–1855",
+   "t": "Η εποχή του Τανζιμάτ"
+  },
+  {
+   "n": "II",
+   "r": "1856–1868",
+   "t": "Ισότητα, γη και αίμα"
+  },
+  {
+   "n": "III",
+   "r": "1869–1882",
+   "t": "Χρέη και κατακτήσεις"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "3 Νοεμβρίου 1839",
+   "t": "Το διάταγμα του Γκιουλχανέ",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Abdulmejid portrait.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Ο σουλτάνος Αμπντουλμετζίτ, 1846",
+    "creator": "Πορτρέτο εποχής",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdulmejid_portrait.jpg"
+   }
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1840–1841",
+   "t": "Η Σύμβαση του Λονδίνου: η Αίγυπτος κληρονομική",
+   "place": "Αλεξάνδρεια",
+   "img": {
+    "commons": "Mehmet Alí, pachá de Egipto, por David Wilkie.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο Μωχάμεντ Άλι, 1841",
+    "creator": "David Wilkie",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Mehmet_Alí,_pachá_de_Egipto,_por_David_Wilkie.jpg"
+   },
+   "more": [
+    {
+     "commons": "Henri-daniel-plattel-portrait-of-ibrahim-pasha-1840.png",
+     "file": "img/b02_2.png",
+     "caption": "Ο Ιμπραήμ πασάς, 1840",
+     "creator": "Henri-Daniel Plattel",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Henri-daniel-plattel-portrait-of-ibrahim-pasha-1840.png"
+    }
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "1840–1858",
+   "t": "Το Τανζιμάτ στην πράξη",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Abdulmejid fullframe.jpg",
+    "file": "img/b03.jpg",
+    "caption": "Ο Αμπντουλμετζίτ, δεκαετία 1850",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdulmejid_fullframe.jpg"
+   }
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "δεκαετία 1840",
+   "t": "Όρος Λίβανος: Δρούζοι και Μαρωνίτες",
+   "place": "Όρος Λίβανος",
+   "img": {
+    "commons": "View of rooftops of Beirut, looking towards body of water) - Bonfils LCCN2003690024.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Οι στέγες της Βηρυτού και ο κόλπος, 1867",
+    "creator": "Félix Bonfils · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_rooftops_of_Beirut,_looking_towards_body_of_water)_-_Bonfils_LCCN2003690024.jpg"
+   },
+   "more": [
+    {
+     "commons": "Aerial panoramic view of Beirut) - Bonfils LCCN2004668095.jpg",
+     "file": "img/b04_2.jpg",
+     "caption": "Πανόραμα της Βηρυτού, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b04_2.mp4",
+      "caption": "Οι στέγες της Βηρυτού και ο κόλπος, 1867",
+      "creator": "Félix Bonfils · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "1848–1851",
+   "t": "Νασιρεντίν Σαχ και ο Μπαμπ",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Nasser al-Din Shah Louvre MAO776-Edit.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Νασιρεντίν Σαχ, 1857",
+    "creator": "Πορτρέτο εποχής · Λούβρο",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasser_al-Din_Shah_Louvre_MAO776-Edit.jpg"
+   }
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "Ιούνιος 1848",
+   "t": "Η επανάσταση στις Ηγεμονίες",
+   "place": "Βουκουρέστι",
+   "img": {
+    "commons": "Verkündigung der walachischen Constitution am 27. Juni 1848.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Η διακήρυξη του συντάγματος της Βλαχίας, 27 Ιουνίου 1848",
+    "creator": "Απεικόνιση εποχής",
+    "kind": "εικονογράφηση",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Verkündigung_der_walachischen_Constitution_am_27._Juni_1848.jpg"
+   },
+   "more": [
+    {
+     "commons": "Costache Petrescu - Grupul de manifestanti pentru revolutie la 1848.jpg",
+     "file": "img/b06_2.jpg",
+     "caption": "Διαδηλωτές της επανάστασης του 1848",
+     "creator": "Costache Petrescu",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Costache_Petrescu_-_Grupul_de_manifestanti_pentru_revolutie_la_1848.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "1853–1856",
+   "t": "Ο Κριμαϊκός Πόλεμος",
+   "place": "Κριμαία",
+   "img": {
+    "commons": "Balaklava harbour, the cattle pier LCCN2001696137.jpg",
+    "file": "img/b07.jpg",
+    "caption": "Το λιμάνι της Μπαλακλάβα, 1855",
+    "creator": "Roger Fenton · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Balaklava_harbour,_the_cattle_pier_LCCN2001696137.jpg"
+   },
+   "more": [
+    {
+     "commons": "Landing place, railway stores, Balaklava, looking up the harbour LCCN2001697262.jpg",
+     "file": "img/b07_2.jpg",
+     "caption": "Μπαλακλάβα: η αποβάθρα και οι αποθήκες, 1855",
+     "creator": "Roger Fenton · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Landing_place,_railway_stores,_Balaklava,_looking_up_the_harbour_LCCN2001697262.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b07_2.mp4",
+      "caption": "Το λιμάνι της Μπαλακλάβα, 1855",
+      "creator": "Roger Fenton · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1855 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "1854",
+   "t": "Η παραχώρηση για το Σουέζ",
+   "place": "Σουέζ",
+   "img": {
+    "commons": "Atelier Nadar - Ferdinand de Lesseps (1805-1894), Ingenieur und Diplomat; Erbauer des Suez-Kanals (Zeno Fotografie).jpg",
+    "file": "img/b08.jpg",
+    "caption": "Ο Φερντινάν ντε Λεσέψ, περ. 1869",
+    "creator": "Atelier Nadar",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Ferdinand_de_Lesseps_(1805-1894),_Ingenieur_und_Diplomat;_Erbauer_des_Suez-Kanals_(Zeno_Fotografie).jpg"
+   }
+  },
+  {
+   "id": "b09",
+   "ch": 1,
+   "d": "Φεβρουάριος–Μάρτιος 1856",
+   "t": "Χάττ-ι Χουμαγιούν και Συνθήκη των Παρισίων",
+   "place": "Κωνσταντινούπολη και Παρίσι",
+   "img": {
+    "commons": "Edouard Dubufe Congrès de Paris.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Το Συνέδριο των Παρισίων, 1856",
+    "creator": "Édouard Dubufe",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Edouard_Dubufe_Congrès_de_Paris.jpg"
+   }
+  },
+  {
+   "id": "b10",
+   "ch": 1,
+   "d": "1857–1861",
+   "t": "Τύνιδα: διακήρυξη και σύνταγμα",
+   "place": "Τύνιδα",
+   "img": {
+    "commons": "Sargent - Tunis, January 1880, 1989-11-1.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Τύνιδα, Ιανουάριος 1880 (σχέδιο)",
+    "creator": "John Singer Sargent",
+    "kind": "σχέδιο",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Sargent_-_Tunis,_January_1880,_1989-11-1.jpg"
+   }
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "1858",
+   "t": "Ο νόμος για τη γη",
+   "place": "Κωνσταντινούπολη"
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "1859–1866",
+   "t": "Η ένωση των Ηγεμονιών",
+   "place": "Βουκουρέστι",
+   "img": {
+    "commons": "Alexandru Ioan Cuza.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Ο Αλεξάνδρου Ιωάν Κούζα, περ. 1860",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Alexandru_Ioan_Cuza.jpg"
+   }
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Ιούνιος–Ιούλιος 1860",
+   "t": "Ο εμφύλιος στον Λίβανο και οι σφαγές της Δαμασκού",
+   "place": "Λίβανος και Δαμασκός",
+   "img": {
+    "commons": "Damascus. General view. Tomb of Saladin - Bonfils. LCCN92513478.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Η Δαμασκός, περ. 1870",
+    "creator": "Félix Bonfils · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Damascus._General_view._Tomb_of_Saladin_-_Bonfils._LCCN92513478.jpg"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b13_1.mp4",
+      "caption": "Η Δαμασκός, περ. 1870",
+      "creator": "Félix Bonfils · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1870 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1861",
+   "t": "Η αυτόνομη διοίκηση του Όρους Λιβάνου",
+   "place": "Όρος Λίβανος",
+   "img": {
+    "commons": "View of Beirut, looking towards body of water) - Bonfils LCCN2004668094.jpg",
+    "file": "img/b14.jpg",
+    "caption": "Η Βηρυτός, 1867",
+    "creator": "Félix Bonfils · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:View_of_Beirut,_looking_towards_body_of_water)_-_Bonfils_LCCN2004668094.jpg"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b14_1.mp4",
+      "caption": "Η Βηρυτός, 1867",
+      "creator": "Félix Bonfils · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1861–1865",
+   "t": "Ο αμερικανικός εμφύλιος και ο πυρετός του βαμβακιού",
+   "place": "Αλεξάνδρεια",
+   "img": {
+    "commons": "Alexandria of Egypt- General View, Left Part, No. 1 (SM stf547a).png",
+    "file": "img/b15.png",
+    "caption": "Η Αλεξάνδρεια, περ. 1860–1870",
+    "creator": "Wilhelm Hammerschmidt",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα (PDM)",
+    "url": "https://commons.wikimedia.org/wiki/File:Alexandria_of_Egypt-_General_View,_Left_Part,_No._1_(SM_stf547a).png"
+   },
+   "more": [
+    {
+     "commons": "Alexandria of Egypt- General View, Right Part, No. 1a (SM stf547b).png",
+     "file": "img/b15_2.png",
+     "caption": "Η Αλεξάνδρεια και το λιμάνι, περ. 1860–1870",
+     "creator": "Wilhelm Hammerschmidt",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα (PDM)",
+     "url": "https://commons.wikimedia.org/wiki/File:Alexandria_of_Egypt-_General_View,_Right_Part,_No._1a_(SM_stf547b).png"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b15_2.mp4",
+      "caption": "Η Αλεξάνδρεια, περ. 1860–1870",
+      "creator": "Wilhelm Hammerschmidt",
+      "license": "Κοινό κτήμα (PDM)",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1860–1870 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "1863–1879",
+   "t": "Ο χεδίβης Ισμαήλ",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Isma'il Pasha paint.png",
+    "file": "img/b16.png",
+    "caption": "Ο χεδίβης Ισμαήλ",
+    "creator": "Πορτρέτο εποχής (1860–1890)",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Isma'il_Pasha_paint.png"
+   }
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "1863",
+   "t": "Αλγερία: το «αραβικό βασίλειο» και η γη",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "Alger LCCN2004674275.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
+    "creator": "Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Alger_LCCN2004674275.jpg"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b17_1.mp4",
+      "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
+      "creator": "Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "1864",
+   "t": "Ο νόμος των βιλαετιών· η εξέγερση στην Τυνησία",
+   "place": "Κωνσταντινούπολη και Τυνησία"
+  },
+  {
+   "id": "b19",
+   "ch": 1,
+   "d": "1865–1876",
+   "t": "Οι Νεοοθωμανοί",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Namik-kemal.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Ο Ναμίκ Κεμάλ",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Namik-kemal.jpg"
+   }
+  },
+  {
+   "id": "b20",
+   "ch": 1,
+   "d": "1866",
+   "t": "Το Συριακό Προτεσταντικό Κολέγιο και η εξέγερση της Κρήτης",
+   "place": "Βηρυτός και Κρήτη",
+   "img": {
+    "commons": "Aerial panoramic view of Beirut) - Bonfils LCCN2004668095.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Πανόραμα της Βηρυτού, 1867",
+    "creator": "Félix Bonfils · Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg"
+   }
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "1869",
+   "t": "Η διώρυγα του Σουέζ",
+   "place": "Σουέζ",
+   "img": {
+    "commons": "Inauguration et ouverture à la navigation du Canal de Suez, 17 novembre 1869, ND314.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Αναμνηστικό μετάλλιο των εγκαινίων της διώρυγας του Σουέζ, 17 Νοεμβρίου 1869",
+    "creator": "Μετάλλιο εποχής",
+    "kind": "μετάλλιο",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Inauguration_et_ouverture_à_la_navigation_du_Canal_de_Suez,_17_novembre_1869,_ND314.jpg"
+   }
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "1869",
+   "t": "Τυνησία: η διεθνής οικονομική επιτροπή",
+   "place": "Τύνιδα",
+   "img": {
+    "commons": "Kheireddine Pacha high.JPG",
+    "file": "img/b22.jpg",
+    "caption": "Ο Χαΐρ αλ-Ντιν, 1852",
+    "creator": "Πορτρέτο εποχής",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Kheireddine_Pacha_high.JPG"
+   },
+   "more": [
+    {
+     "commons": "Sargent - Tunis, January 1880, 1989-11-1.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Τύνιδα, Ιανουάριος 1880 (σχέδιο)",
+     "creator": "John Singer Sargent",
+     "kind": "σχέδιο",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sargent_-_Tunis,_January_1880,_1989-11-1.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "28 Φεβρουαρίου 1870",
+   "t": "Η Βουλγαρική Εξαρχία",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "BASA 1318K-1-5908 Antim-I.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο έξαρχος Άνθιμος Α΄, πριν το 1888",
+    "creator": "Φωτογραφία εποχής · BASA",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:BASA_1318K-1-5908_Antim-I.jpg"
+   }
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "1871",
+   "t": "Η εξέγερση της Αλγερίας",
+   "place": "Αλγερία",
+   "img": {
+    "commons": "Alger - La Grande Mosqueé LCCN2004674268.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Το Μεγάλο Τέμενος του Αλγερίου, 19ος αι.",
+    "creator": "Library of Congress",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Alger_-_La_Grande_Mosqueé_LCCN2004674268.jpg"
+   },
+   "more": [
+    {
+     "commons": "Alger) Rue arabe LCCN2004674277.jpg",
+     "file": "img/b24_2.jpg",
+     "caption": "Αραβικός δρόμος στο Αλγέρι, 19ος αι.",
+     "creator": "Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Alger)_Rue_arabe_LCCN2004674277.jpg"
+    }
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b24_1.mp4",
+      "caption": "Το Μεγάλο Τέμενος του Αλγερίου, 19ος αι.",
+      "creator": "Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "1873",
+   "t": "Η παραχώρηση Ρόιτερ",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Naser al-Din Shah Qajar, close up, with slight smile by Nadar.jpg",
+    "file": "img/b25.jpg",
+    "caption": "Ο Νασιρεντίν Σαχ στην Ευρώπη",
+    "creator": "Nadar",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Naser_al-Din_Shah_Qajar,_close_up,_with_slight_smile_by_Nadar.jpg"
+   }
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "1875–1876",
+   "t": "Χρεοκοπία: η Ιστανμπούλ, το Κάιρο και οι μετοχές του Σουέζ",
+   "place": "Κάιρο και Κωνσταντινούπολη",
+   "img": {
+    "commons": "Benjamin Disraeli, Vanity Fair, 1869-01-30.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο Ντισραέλι (γελοιογραφία, 1869)",
+    "creator": "Vanity Fair",
+    "kind": "εικονογράφηση",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli,_Vanity_Fair,_1869-01-30.jpg"
+   }
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "1876",
+   "t": "Το Σύνταγμα και ο Αμπντουλχαμίτ Β΄",
+   "place": "Κωνσταντινούπολη",
+   "img": {
+    "commons": "Midhat pasha.jpg",
+    "file": "img/b27.jpg",
+    "caption": "Ο Μιντχάτ πασάς",
+    "creator": "Πορτρέτο (έκδ. 1903)",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Midhat_pasha.jpg"
+   }
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "1877–1878",
+   "t": "Ο ρωσοτουρκικός πόλεμος, ο Άγιος Στέφανος και το Βερολίνο",
+   "place": "Βαλκάνια, Άγιος Στέφανος, Βερολίνο",
+   "img": {
+    "commons": "Congress of Berlin, 13 July 1878, by Anton von Werner.jpg",
+    "file": "img/b28.jpg",
+    "caption": "Το Συνέδριο του Βερολίνου, 13 Ιουλίου 1878",
+    "creator": "Anton von Werner",
+    "kind": "ζωγραφική",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Congress_of_Berlin,_13_July_1878,_by_Anton_von_Werner.jpg"
+   },
+   "more": [
+    {
+     "commons": "Plevna 1877.jpg",
+     "file": "img/b28_2.jpg",
+     "caption": "Η Πλέβνα, 1877",
+     "creator": "Απεικόνιση εποχής",
+     "kind": "εικονογράφηση",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Plevna_1877.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "1877–1878",
+   "t": "Η αναστολή του συντάγματος· η Κύπρος στη Βρετανία",
+   "place": "Κωνσταντινούπολη και Κύπρος",
+   "img": {
+    "commons": "Kyrenia, Cyprus. Photograph by John Thomson, 1878. Wellcome L0056809.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Η Κερύνεια, 1878",
+    "creator": "John Thomson · Wellcome Collection",
+    "kind": "φωτογραφία",
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Kyrenia,_Cyprus._Photograph_by_John_Thomson,_1878._Wellcome_L0056809.jpg"
+   },
+   "more": [
+    {
+     "commons": "Famagusta, Cyprus. Photograph by John Thomson, 1878. Wellcome L0056801.jpg",
+     "file": "img/b29_2.jpg",
+     "caption": "Η Αμμόχωστος, 1878",
+     "creator": "John Thomson · Wellcome Collection",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Famagusta,_Cyprus._Photograph_by_John_Thomson,_1878._Wellcome_L0056801.jpg"
+    }
+   ]
+  },
+  {
+   "id": "b30",
+   "ch": 2,
+   "d": "1879",
+   "t": "Ο Ισμαήλ καθαιρείται",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Tewfik Pasha Vanity Fair 20 January 1883.jpg",
+    "file": "img/b30.jpg",
+    "caption": "Ο χεδίβης Τεουφίκ (γελοιογραφία, 1883)",
+    "creator": "Vanity Fair",
+    "kind": "εικονογράφηση",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Tewfik_Pasha_Vanity_Fair_20_January_1883.jpg"
+   },
+   "more": [
+    {
+     "commons": "Isma'il Pasha paint.png",
+     "file": "img/b30_2.png",
+     "caption": "Ο χεδίβης Ισμαήλ",
+     "creator": "Πορτρέτο εποχής (1860–1890)",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Isma'il_Pasha_paint.png"
+    }
+   ]
+  },
+  {
+   "id": "b31",
+   "ch": 2,
+   "d": "1830–1880",
+   "t": "Νέες ιδέες: Ταχτάουι, Μπουστάνι, Χαΐρ αλ-Ντιν, Αφγάνι",
+   "place": "Κάιρο, Βηρυτός, Τύνιδα",
+   "img": {
+    "commons": "Butrus al-Bustani - Al-Alam, V2, P 41.jpg",
+    "file": "img/b31.jpg",
+    "caption": "Ο Μπούτρος αλ-Μπουστάνι, πριν το 1883",
+    "creator": "Φωτογραφία εποχής",
+    "kind": "φωτογραφία",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Butrus_al-Bustani_-_Al-Alam,_V2,_P_41.jpg"
+   },
+   "more": [
+    {
+     "commons": "Kheireddine Pacha high.JPG",
+     "file": "img/b31_2.jpg",
+     "caption": "Ο Χαΐρ αλ-Ντιν, 1852",
+     "creator": "Πορτρέτο εποχής",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Kheireddine_Pacha_high.JPG"
+    }
+   ]
+  },
+  {
+   "id": "b32",
+   "ch": 2,
+   "d": "1881",
+   "t": "Οι Γάλλοι στην Τυνησία· η Διοίκηση του Δημοσίου Χρέους",
+   "place": "Τύνιδα",
+   "img": {
+    "commons": "Arcade met liggende figuren in de souk van Tunis, RP-F-F01091-I.jpg",
+    "file": "img/b32.jpg",
+    "caption": "Στο σουκ της Τύνιδας, περ. 1880–1900",
+    "creator": "Rijksmuseum",
+    "kind": "φωτογραφία",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Arcade_met_liggende_figuren_in_de_souk_van_Tunis,_RP-F-F01091-I.jpg"
+   },
+   "video": {
+    "clips": [
+     {
+      "file": "video/e09_b32_2.mp4",
+      "caption": "Στο σουκ της Τύνιδας, περ. 1880–1900",
+      "creator": "Rijksmuseum",
+      "license": "CC0",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1880–1900 · όχι αρχειακό φιλμ"
+     }
+    ]
+   }
+  },
+  {
+   "id": "b33",
+   "ch": 2,
+   "d": "1881–1882",
+   "t": "Ο Ουράμπι και η βρετανική κατοχή της Αιγύπτου",
+   "place": "Κάιρο και Αλεξάνδρεια",
+   "img": {
+    "commons": "Ahmed Orabi 1882.png",
+    "file": "img/b33.png",
+    "caption": "Ο Αχμάντ Ουράμπι, 1882",
+    "creator": "Απεικόνιση εποχής",
+    "kind": "εικονογράφηση",
+    "license": "Κοινό κτήμα",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmed_Orabi_1882.png"
+   },
+   "more": [
+    {
+     "commons": "Les batteries de Ras el Tin demantelees.jpg",
+     "file": "img/b33_2.jpg",
+     "caption": "Οι πυροβολαρχίες του Ρας ελ-Τιν μετά τον βομβαρδισμό, 1 Αυγούστου 1882",
+     "creator": "Luigi Fiorillo",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Les_batteries_de_Ras_el_Tin_demantelees.jpg"
+    },
+    {
+     "commons": "Attarine Mosque Street after bombardment.jpg",
+     "file": "img/b33_3.jpg",
+     "caption": "Η Αλεξάνδρεια μετά τον βομβαρδισμό, 1882",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Attarine_Mosque_Street_after_bombardment.jpg"
+    }
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ]
+}
