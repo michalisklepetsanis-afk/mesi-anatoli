@@ -1,0 +1,2211 @@
+{
+ "title": "Αφρική",
+ "sub": "Η Αφρική και οι άλλοι, από το δουλεμπόριο ως το 2015",
+ "years": "15ος αι.–2015",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Μια ήπειρος μεγαλύτερη απ' όσο νομίζουμε",
+   "r": ""
+  },
+  {
+   "n": "Ι",
+   "t": "Από το δουλεμπόριο στην ανεξαρτησία",
+   "r": "15ος αι.–1994"
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Πεδίο μάχης των υπερδυνάμεων",
+   "r": "1960–1990"
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Επιτέλους ελεύθερη;",
+   "r": "1990–2005"
+  },
+  {
+   "n": "IV",
+   "t": "Βγαίνοντας από το περιθώριο",
+   "r": "2000–2015"
+  },
+  {
+   "n": "V",
+   "t": "Η Αφρική, η Ελλάδα και το μέλλον",
+   "r": "2015 και μετά"
+  }
+ ],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "σήμερα",
+   "t": "Το πραγματικό μέγεθος",
+   "place": "Όλη η ήπειρος",
+   "pages": "15, 19–21, 29",
+   "regs": [],
+   "cc": [],
+   "pts": [],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mercator 1569 world map composite.jpg",
+     "file": "img/s01_1.jpg",
+     "caption": "Ο παγκόσμιος χάρτης του Μερκάτορα, 1569",
+     "creator": "Gerardus Mercator",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτη",
+     "url": "https://commons.wikimedia.org/wiki/File:Mercator_1569_world_map_composite.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "προϊστορία–15ος αι.",
+   "t": "Γιατί όχι το αντίστροφο;",
+   "place": "Όλη η ήπειρος",
+   "pages": "21–23",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Βόρειο Ακρωτήριο",
+     20.0,
+     -34.8
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Africa satellite orthographic.jpg",
+     "file": "img/s02_1.jpg",
+     "caption": "Η Αφρική από δορυφόρο",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "δορυφορική εικόνα",
+     "url": "https://commons.wikimedia.org/wiki/File:Africa_satellite_orthographic.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 1,
+   "d": "15ος–19ος αι.",
+   "t": "Τα πλοία του Ατλαντικού",
+   "place": "Κονγκό, Αγκόλα, Ακτή του Χρυσού, Σενεγάλη, Σιέρα Λεόνε",
+   "pages": "22–24",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    24,
+    180,
+    288
+   ],
+   "pts": [
+    [
+     "Μπάνζα Κόνγκο",
+     14.24,
+     -6.27
+    ],
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ],
+    [
+     "Ελμίνα",
+     -1.35,
+     5.08
+    ],
+    [
+     "Σαιν-Λουί",
+     -16.49,
+     16.03
+    ],
+    [
+     "Φρίταουν",
+     -13.23,
+     8.48
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Elmina 1806.jpg",
+     "file": "img/s03_1.jpg",
+     "caption": "Το κάστρο του Αγίου Γεωργίου στην Ελμίνα, 1806",
+     "creator": "George Webster / John Hill",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Elmina_1806.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "video/s03_elmina.mp4",
+     "caption": "Το κάστρο του Αγίου Γεωργίου στην Ελμίνα, 1806",
+     "creator": "George Webster / John Hill",
+     "license": "Κοινό κτήμα",
+     "src": 0,
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από χαρακτικό του 1806 · όχι αρχειακό φιλμ"
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "Νοε. 1884–Φεβ. 1885",
+   "t": "Το τραπέζι του Βερολίνου",
+   "place": "Βερολίνο",
+   "pages": "24–25, 31",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [
+    {
+     "commons": "Berlin Conference, 1884–85.jpg",
+     "file": "img/s04_1.jpg",
+     "caption": "Η «τούρτα» της Αφρικής, γελοιογραφία στο L'Illustration, 03/01/1885",
+     "creator": "Ανώνυμος",
+     "license": "CC0",
+     "kind": "γελοιογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Berlin_Conference,_1884–85.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "1847, 1896",
+   "t": "Αντουά και Λιβερία",
+   "place": "Αντουά και Μονρόβια",
+   "pages": "24–25, 85",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    231,
+    430
+   ],
+   "pts": [
+    [
+     "Αντουά",
+     38.9,
+     14.16
+    ],
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ],
+    [
+     "Μονρόβια",
+     -10.8,
+     6.3
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [
+    {
+     "commons": "Menelik II in coronation garb, Emperor of Ethiopia.jpg",
+     "file": "img/s05_1.jpg",
+     "caption": "Ο αυτοκράτορας Μενελίκ Β΄ με τη στολή της στέψης",
+     "creator": "Άγνωστος φωτογράφος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Menelik_II_in_coronation_garb,_Emperor_of_Ethiopia.jpg"
+    },
+    {
+     "commons": "HEARD(1898) 51 Monrovia, Eliza Turner Memorial A.M.E. Chapel.jpg",
+     "file": "img/s05_2.jpg",
+     "caption": "Μονρόβια: το παρεκκλήσι Eliza Turner, έκδ. 1898",
+     "creator": "William H. Heard",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:HEARD(1898)_51_Monrovia,_Eliza_Turner_Memorial_A.M.E._Chapel.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1850–1900",
+   "t": "Κινίνο και τουφέκια",
+   "place": "Σόκοτο, Κάνο, Μπουγκάντα",
+   "pages": "25",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    566,
+    800
+   ],
+   "pts": [
+    [
+     "Σόκοτο",
+     5.24,
+     13.06
+    ],
+    [
+     "Κάνο",
+     8.52,
+     12.0
+    ],
+    [
+     "Καμπάλα",
+     32.58,
+     0.35
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [],
+   "clips": [
+    {
+     "file": "video/s06_kano.mp4",
+     "caption": "Το Κάνο γύρω στο 1900: καραβάνι στην πύλη των τειχών",
+     "creator": "Google Veo (Flow)",
+     "license": "αναπαράσταση ΤΝ",
+     "note": "Αναπαράσταση με ΤΝ (Google Veo) από περιγραφή κειμένου · όχι αρχειακό φιλμ"
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1895–1959",
+   "t": "Τρεις τρόποι να κυβερνάς",
+   "place": "Ντακάρ, Λάγος, Λουάντα",
+   "pages": "25–27",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    686,
+    566,
+    24
+   ],
+   "pts": [
+    [
+     "Σαιν-Λουί",
+     -16.49,
+     16.03
+    ],
+    [
+     "Ντακάρ",
+     -17.45,
+     14.69
+    ],
+    [
+     "Λάγος",
+     3.38,
+     6.52
+    ],
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [
+    {
+     "commons": "Sénégal Saint-Louis - Arrivée du courrier du fleuve - Edmond Fortier - btv1b10123818m.jpg",
+     "file": "img/s07_1.jpg",
+     "caption": "Σαιν-Λουί της Σενεγάλης: φτάνει το ποταμόπλοιο του ταχυδρομείου, 1906",
+     "creator": "Edmond Fortier · BnF",
+     "license": "Κοινό κτήμα",
+     "kind": "καρτ ποστάλ",
+     "url": "https://commons.wikimedia.org/wiki/File:Sénégal_Saint-Louis_-_Arrivée_du_courrier_du_fleuve_-_Edmond_Fortier_-_btv1b10123818m.jpg"
+    },
+    {
+     "commons": "Dakar, Sénégal (West Africa), c. 1905 (7785642022).jpg",
+     "file": "img/s07_2.jpg",
+     "caption": "Ντακάρ, η πλατεία της αγοράς, περ. 1905",
+     "creator": "Καρτ ποστάλ · σάρωση John Atherton",
+     "license": "CC BY-SA 2.0",
+     "kind": "καρτ ποστάλ",
+     "url": "https://commons.wikimedia.org/wiki/File:Dakar,_Sénégal_(West_Africa),_c._1905_(7785642022).jpg"
+    },
+    {
+     "commons": "Frederick John Dealtry Lugard, Vanity Fair, 1895-12-19.jpg",
+     "file": "img/s07_3.jpg",
+     "caption": "Ο Φρέντερικ Λούγκαρντ, Vanity Fair, 19/12/1895",
+     "creator": "Leslie Ward",
+     "license": "Κοινό κτήμα",
+     "kind": "γελοιογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Frederick_John_Dealtry_Lugard,_Vanity_Fair,_1895-12-19.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "video/s07_saintlouis.mp4",
+     "caption": "Σαιν-Λουί της Σενεγάλης: φτάνει το ποταμόπλοιο του ταχυδρομείου, 1906",
+     "creator": "Edmond Fortier · BnF",
+     "license": "Κοινό κτήμα",
+     "src": 0,
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από καρτ ποστάλ του 1906 · όχι αρχειακό φιλμ"
+    },
+    {
+     "file": "video/s07b_dakar.mp4",
+     "caption": "Ντακάρ, η πλατεία της αγοράς, περ. 1905",
+     "creator": "Καρτ ποστάλ · σάρωση John Atherton",
+     "license": "CC BY-SA 2.0",
+     "src": 1,
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από καρτ ποστάλ, περ. 1905 · όχι αρχειακό φιλμ"
+    }
+   ]
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1884–1908",
+   "t": "Το Κονγκό του Λεοπόλδου",
+   "place": "Ελεύθερο Κράτος του Κονγκό και Βρυξέλλες",
+   "pages": "27–28",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    180
+   ],
+   "pts": [
+    [
+     "Λεοπόλντβιλ",
+     15.3,
+     -4.32
+    ],
+    [
+     "Βρυξέλλες",
+     4.35,
+     50.85
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [
+    {
+     "commons": "Punch congo rubber cartoon.jpg",
+     "file": "img/s08_1.jpg",
+     "caption": "«Στις σπείρες του καουτσούκ», γελοιογραφία του Punch για τον Λεοπόλδο Β΄, 28/11/1906",
+     "creator": "Edward Linley Sambourne",
+     "license": "Κοινό κτήμα",
+     "kind": "γελοιογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Punch_congo_rubber_cartoon.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1904–1919",
+   "t": "Οι Χερέρο και οι εντολές",
+   "place": "Γερμανική Νοτιοδυτική Αφρική, Τόγκο, Ταγκανίκα",
+   "pages": "27, 43",
+   "regs": [
+    "not"
+   ],
+   "cc": [
+    516,
+    768,
+    834
+   ],
+   "pts": [
+    [
+     "Βίντχουκ",
+     17.08,
+     -22.56
+    ],
+    [
+     "Λομέ",
+     1.22,
+     6.13
+    ],
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.8
+    ]
+   ],
+   "map": {
+    "k": "c1914"
+   },
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 1,
+   "d": "1945–1966",
+   "t": "«Αναζητήστε πρώτα το πολιτικό βασίλειο»",
+   "place": "Τρίπολη και Άκρα",
+   "pages": "29–31, 41–42",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    434,
+    288
+   ],
+   "pts": [
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ],
+    [
+     "Άκρα",
+     -0.19,
+     5.6
+    ]
+   ],
+   "map": {
+    "k": "ind",
+    "y": 1957
+   },
+   "imgs": [
+    {
+     "commons": "President John F. Kennedy Meets with the President of the Republic of Ghana, Osagyefo Dr. Kwame Nkrumah (JFKWHP-AR6409-B).jpg",
+     "file": "img/s10_1.jpg",
+     "caption": "Ο Κβάμε Νκρούμα με τον Τζον Κένεντι, Λευκός Οίκος, 08/03/1961",
+     "creator": "Abbie Rowe · JFK Library",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_Meets_with_the_President_of_the_Republic_of_Ghana,_Osagyefo_Dr._Kwame_Nkrumah_(JFKWHP-AR6409-B).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 1,
+   "d": "1960–1964",
+   "t": "1960, το «έτος της Αφρικής»",
+   "place": "Όλη η ήπειρος · Αντίς Αμπέμπα",
+   "pages": "30–32, 85",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ]
+   ],
+   "map": {
+    "k": "anim",
+    "y0": 1950,
+    "y1": 1964
+   },
+   "imgs": [
+    {
+     "commons": "Selassie and Nasser, 1963.jpg",
+     "file": "img/s11_1.jpg",
+     "caption": "Ο Χαϊλέ Σελασιέ και ο Νάσερ, 1963",
+     "creator": "Άγνωστος φωτογράφος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Selassie_and_Nasser,_1963.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 1,
+   "d": "1952–1980",
+   "t": "Έποικοι: Κένυα και Ροδεσία",
+   "place": "Κένυα και Ροδεσία",
+   "pages": "26, 36–37",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    404,
+    716
+   ],
+   "pts": [
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ],
+    [
+     "Σόλσμπερι (Χαράρε)",
+     31.05,
+     -17.83
+    ]
+   ],
+   "map": {
+    "k": "ind",
+    "y": 1965
+   },
+   "imgs": [
+    {
+     "commons": "KAR Mau Mau.jpg",
+     "file": "img/s12_1.jpg",
+     "caption": "Στρατιώτες των King's African Rifles σε περιπολία, Κένυα, 1952–1956",
+     "creator": "Ministry of Defence (UK)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:KAR_Mau_Mau.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 1,
+   "d": "1961–1975",
+   "t": "Η τελευταία αυτοκρατορία",
+   "place": "Αγκόλα, Γουινέα-Μπισάου, Μοζαμβίκη, Λισαβόνα",
+   "pages": "27, 30, 57, 68",
+   "regs": [
+    "not"
+   ],
+   "cc": [
+    24,
+    624,
+    508
+   ],
+   "pts": [
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ],
+    [
+     "Μπισάου",
+     -15.6,
+     11.86
+    ],
+    [
+     "Μαπούτο",
+     32.57,
+     -25.97
+    ],
+    [
+     "Λισαβόνα",
+     -9.14,
+     38.72
+    ]
+   ],
+   "map": {
+    "k": "ind",
+    "y": 1974
+   },
+   "imgs": [
+    {
+     "commons": "Samora Moises Machel DF-SC-88-01383.jpg",
+     "file": "img/s13_1.jpg",
+     "caption": "Ο Σαμόρα Μασέλ, πρόεδρος της Μοζαμβίκης, 21/09/1985",
+     "creator": "James Simpson · US DoD",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Samora_Moises_Machel_DF-SC-88-01383.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "video/s13_lisbon.mp4",
+     "caption": "Λισαβόνα, 25 Απριλίου 1974: η Επανάσταση των Γαρυφάλλων",
+     "creator": "Google Veo (Flow)",
+     "license": "αναπαράσταση ΤΝ",
+     "note": "Αναπαράσταση με ΤΝ (Google Veo) από περιγραφή κειμένου · όχι αρχειακό φιλμ"
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 1,
+   "d": "1652–1994",
+   "t": "Νότια Αφρική: από την Ένωση στον Μαντέλα",
+   "place": "Κέιπ Τάουν, Τρανσβάαλ, Πρετόρια",
+   "pages": "24, 35–36",
+   "regs": [
+    "not"
+   ],
+   "cc": [
+    710
+   ],
+   "pts": [
+    [
+     "Κέιπ Τάουν",
+     18.42,
+     -33.92
+    ],
+    [
+     "Πρετόρια",
+     28.19,
+     -25.75
+    ],
+    [
+     "Γιοχάνεσμπουργκ",
+     28.05,
+     -26.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mandela voting in 1994.jpg",
+     "file": "img/s14_1.jpg",
+     "caption": "Ο Νέλσον Μαντέλα ψηφίζει, Απρίλιος 1994",
+     "creator": "Paul Weinberg",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mandela_voting_in_1994.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 1,
+   "d": "1960–1991",
+   "t": "Σύνορα σε αμφισβήτηση",
+   "place": "Ογκαντέν, Δυτική Σαχάρα, Λωρίδα του Αουζού",
+   "pages": "32–34, 50",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    706,
+    231,
+    732,
+    148,
+    434
+   ],
+   "pts": [
+    [
+     "Μογκαντίσου",
+     45.34,
+     2.05
+    ],
+    [
+     "Ογκαντέν",
+     43.5,
+     7.0
+    ],
+    [
+     "Λααγιούν",
+     -13.2,
+     27.15
+    ],
+    [
+     "Τίντουφ",
+     -8.15,
+     27.67
+    ],
+    [
+     "Αουζού",
+     17.43,
+     21.83
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Siad Barre 929-8865.jpg",
+     "file": "img/s15_1.jpg",
+     "caption": "Ο Σιάντ Μπάρε, 05/09/1978",
+     "creator": "Bert Verhoeff / Anefo · Nationaal Archief",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Siad_Barre_929-8865.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 2,
+   "d": "1960–1961",
+   "t": "Κονγκό 1960: Λουμούμπα και Κατάνγκα",
+   "place": "Λεοπόλντβιλ, Κατάνγκα, Ντόλα",
+   "pages": "44–47",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    180
+   ],
+   "pts": [
+    [
+     "Λεοπόλντβιλ",
+     15.3,
+     -4.32
+    ],
+    [
+     "Ελιζαμπέτβιλ",
+     27.48,
+     -11.66
+    ],
+    [
+     "Ντόλα",
+     28.64,
+     -12.97
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Patrice Lumumba in 1960.jpg",
+     "file": "img/s16_1.jpg",
+     "caption": "Ο Πατρίς Λουμούμπα, Βρυξέλλες, 26/01/1960",
+     "creator": "Harry Pot / Anefo · Nationaal Archief",
+     "license": "CC BY-SA 3.0 nl",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Patrice_Lumumba_in_1960.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 2,
+   "d": "1955–1976",
+   "t": "Μόσχα, Αβάνα, Πεκίνο",
+   "place": "Κόνακρι, Λουάντα, Λουζάκα–Νταρ ες Σαλάμ",
+   "pages": "47–48",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    834,
+    894,
+    324
+   ],
+   "pts": [
+    [
+     "Κόνακρι",
+     -13.7,
+     9.51
+    ],
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ],
+    [
+     "Λουζάκα",
+     28.28,
+     -15.39
+    ],
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.8
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "TAZARA train from Lusaka to Dar es Salaam.jpg",
+     "file": "img/s17_1.jpg",
+     "caption": "Τρένο της TAZARA από τη Λουζάκα προς το Νταρ ες Σαλάμ, 2018",
+     "creator": "Davidktorza",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:TAZARA_train_from_Lusaka_to_Dar_es_Salaam.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 2,
+   "d": "1965–1997",
+   "t": "«Ο δικός μας άνθρωπος»: οι ΗΠΑ και ο Μομπούτου",
+   "place": "Κινσάσα (Ζαΐρ)",
+   "pages": "42, 48–49, 56, 78",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    180
+   ],
+   "pts": [
+    [
+     "Κινσάσα",
+     15.3,
+     -4.32
+    ],
+    [
+     "Γκμπαντολίτε",
+     21.0,
+     4.28
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mobutu Nixon 1973 crop.jpg",
+     "file": "img/s18_1.jpg",
+     "caption": "Ο Μομπούτου με τον Ρίτσαρντ Νίξον, Λευκός Οίκος, 10/10/1973",
+     "creator": "Jack E. Kightlinger",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mobutu_Nixon_1973_crop.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 2,
+   "d": "1960–1990",
+   "t": "Françafrique",
+   "place": "Λιμπρεβίλ, Μπανγκί, Ντακάρ, Αμπιτζάν",
+   "pages": "50–53",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    266,
+    140,
+    686,
+    384
+   ],
+   "pts": [
+    [
+     "Λιμπρεβίλ",
+     9.45,
+     0.39
+    ],
+    [
+     "Μπανγκί",
+     18.56,
+     4.36
+    ],
+    [
+     "Ντακάρ",
+     -17.45,
+     14.69
+    ],
+    [
+     "Αμπιτζάν",
+     -4.01,
+     5.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Houphouet-Boigny Kennedy.jpg",
+     "file": "img/s19_1.jpg",
+     "caption": "Ο Φελίξ Ουφουέ-Μπουανί με τον Τζον Κένεντι, 22/05/1962",
+     "creator": "Robert LeRoy Knudsen",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Houphouet-Boigny_Kennedy.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 2,
+   "d": "1952–1991",
+   "t": "Το Κέρας της Αφρικής",
+   "place": "Ερυθραία, Αιθιοπία, Ογκαντέν",
+   "pages": "47, 53–54, 67–68",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    232,
+    231,
+    706
+   ],
+   "pts": [
+    [
+     "Ασμάρα",
+     38.93,
+     15.32
+    ],
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ],
+    [
+     "Ογκαντέν",
+     43.5,
+     7.0
+    ],
+    [
+     "Μπαμπ ελ Μαντέμπ",
+     43.4,
+     12.6
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Fiat tagliero, 08.JPG",
+     "file": "img/s20_1.jpg",
+     "caption": "Ασμάρα: το πρατήριο Fiat Tagliero της ιταλικής εποχής (1938)",
+     "creator": "Sailko",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Fiat_tagliero,_08.JPG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 2,
+   "d": "1975–1991",
+   "t": "Αγκόλα: ο πόλεμος των άλλων",
+   "place": "Αγκόλα και Ναμίμπια",
+   "pages": "47–48, 57–58, 69",
+   "regs": [
+    "not"
+   ],
+   "cc": [
+    24,
+    516
+   ],
+   "pts": [
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ],
+    [
+     "Κουίτο Κουαναβάλε",
+     18.97,
+     -15.16
+    ],
+    [
+     "Βίντχουκ",
+     17.08,
+     -22.56
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Agostinho Neto , president Angolese bevrijdingsbeweging MPLA, in Nederland Neto, Bestanddeelnr 927-8479.jpg",
+     "file": "img/s21_1.jpg",
+     "caption": "Ο Αγκοστίνιο Νέτο, ηγέτης του MPLA, στην Ολλανδία, 01/04/1975",
+     "creator": "Rob Mieremet / Anefo · Nationaal Archief",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Agostinho_Neto_,_president_Angolese_bevrijdingsbeweging_MPLA,_in_Nederland_Neto,_Bestanddeelnr_927-8479.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 2,
+   "d": "1961–1985",
+   "t": "Ο Νυερέρε και το όνειρο του ουτζαμάα",
+   "place": "Τανζανία",
+   "pages": "47, 53, 54–55",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    834
+   ],
+   "pts": [
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.8
+    ],
+    [
+     "Αρούσα",
+     36.68,
+     -3.37
+    ],
+    [
+     "Ζανζιβάρη",
+     39.2,
+     -6.16
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "JFKWHP-AR8022-S.jpg",
+     "file": "img/s22_1.jpg",
+     "caption": "Ο Τζούλιους Νυερέρε με τον Τζον Κένεντι, 16/07/1963",
+     "creator": "Abbie Rowe · JFK Library",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:JFKWHP-AR8022-S.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 2,
+   "d": "1967–1990",
+   "t": "Τι άφησε πίσω του ο Ψυχρός Πόλεμος",
+   "place": "Όλη η ήπειρος",
+   "pages": "42–43, 50, 55–58, 64",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Ντζαμένα",
+     15.04,
+     12.13
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Ronald Reagan During a Working Visit of President Hissein Habre of Chad and His Departure Statements at The Diplomatic Entrance - DPLA - 394ffc8f3e4dc286e8cb4ed1949b868e.jpg",
+     "file": "img/s23_1.jpg",
+     "caption": "Ο Ισέν Αμπρέ του Τσαντ με τον Ρόναλντ Ρίγκαν, 19/06/1987",
+     "creator": "White House Photographic Office",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_During_a_Working_Visit_of_President_Hissein_Habre_of_Chad_and_His_Departure_Statements_at_The_Diplomatic_Entrance_-_DPLA_-_394ffc8f3e4dc286e8cb4ed1949b868e.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 3,
+   "d": "1990–2002",
+   "t": "Η δεύτερη απελευθέρωση",
+   "place": "Κοτονού, Ασμάρα, Μαπούτο, Λουάντα",
+   "pages": "63–70",
+   "regs": [
+    "ana",
+    "not"
+   ],
+   "cc": [
+    204,
+    232,
+    508,
+    24
+   ],
+   "pts": [
+    [
+     "Κοτονού",
+     2.42,
+     6.37
+    ],
+    [
+     "Ασμάρα",
+     38.93,
+     15.32
+    ],
+    [
+     "Ρώμη",
+     12.5,
+     41.9
+    ],
+    [
+     "Μαπούτο",
+     32.57,
+     -25.97
+    ],
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 3,
+   "d": "1991–1995",
+   "t": "Σομαλία: η επέμβαση που απέτυχε",
+   "place": "Μογκαντίσου",
+   "pages": "63, 70–72",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    706
+   ],
+   "pts": [
+    [
+     "Μογκαντίσου",
+     45.34,
+     2.05
+    ],
+    [
+     "Μπαϊντόα",
+     43.65,
+     3.12
+    ],
+    [
+     "Χαργκέισα",
+     44.06,
+     9.56
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "An abandoned MOGADISHU Street known as the Green Line, Jan 1993.JPEG",
+     "file": "img/s25_1.jpg",
+     "caption": "Μογκαντίσου: η «Πράσινη Γραμμή», έρημος δρόμος, 19/01/1993",
+     "creator": "R. Oriez · US Navy",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:An_abandoned_MOGADISHU_Street_known_as_the_Green_Line,_Jan_1993.JPEG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 3,
+   "d": "1930–1998",
+   "t": "Ρουάντα 1994",
+   "place": "Κιγκάλι",
+   "pages": "63, 72–76",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    646
+   ],
+   "pts": [
+    [
+     "Κιγκάλι",
+     30.06,
+     -1.95
+    ],
+    [
+     "Αρούσα",
+     36.68,
+     -3.37
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 3,
+   "d": "1994–2003",
+   "t": "Ο «Πρώτος Παγκόσμιος Πόλεμος της Αφρικής»",
+   "place": "Γκόμα, Κισανγκάνι, Κινσάσα",
+   "pages": "76–78",
+   "regs": [
+    "ken"
+   ],
+   "cc": [
+    180,
+    646,
+    800
+   ],
+   "pts": [
+    [
+     "Γκόμα",
+     29.22,
+     -1.68
+    ],
+    [
+     "Κισανγκάνι",
+     25.19,
+     0.52
+    ],
+    [
+     "Κινσάσα",
+     15.3,
+     -4.32
+    ],
+    [
+     "Λουζάκα",
+     28.28,
+     -15.39
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Visit of Laurent Désiré Kabila, President of the Democratic Republic of Congo, to the EC.jpg",
+     "file": "img/s27_1.jpg",
+     "caption": "Ο Λοράν-Ντεζιρέ Καμπίλα στην Ευρωπαϊκή Επιτροπή, 25/11/1998",
+     "creator": "Etienne Scholasse · European Communities",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Visit_of_Laurent_Désiré_Kabila,_President_of_the_Democratic_Republic_of_Congo,_to_the_EC.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 3,
+   "d": "1989–2000",
+   "t": "Όταν το κράτος σβήνει",
+   "place": "Λιβερία, Σιέρα Λεόνε, Κομόρες",
+   "pages": "79–84",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    430,
+    694,
+    174
+   ],
+   "pts": [
+    [
+     "Μονρόβια",
+     -10.8,
+     6.3
+    ],
+    [
+     "Μπουκάναν",
+     -10.05,
+     5.88
+    ],
+    [
+     "Φρίταουν",
+     -13.23,
+     8.48
+    ],
+    [
+     "Μπο",
+     -11.74,
+     7.96
+    ],
+    [
+     "Μορόνι",
+     43.26,
+     -11.7
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ECOMOG checkpoint in Liberia.JPEG",
+     "file": "img/s28_1.jpg",
+     "caption": "Σημείο ελέγχου της ECOMOG στη Λιβερία, 17/02/1997",
+     "creator": "Paul R. Caron · USAF",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ECOMOG_checkpoint_in_Liberia.JPEG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 3,
+   "d": "1995–2002",
+   "t": "Αιθιοπία–Ερυθραία: ο πόλεμος για την Μπάντμε",
+   "place": "Μπάντμε, στα σύνορα Αιθιοπίας–Ερυθραίας",
+   "pages": "85–88",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    231,
+    232
+   ],
+   "pts": [
+    [
+     "Μπάντμε",
+     37.8,
+     14.73
+    ],
+    [
+     "Ζαλαμπέσα",
+     39.37,
+     14.52
+    ],
+    [
+     "Άσαμπ",
+     42.74,
+     13.01
+    ],
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Χάγη",
+     4.3,
+     52.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Meles Zenawi.jpg",
+     "file": "img/s29_1.jpg",
+     "caption": "Ο Μέλες Ζενάουι, πρωθυπουργός της Αιθιοπίας, 2002",
+     "creator": "Helene C. Stikkel · US DoD",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Meles_Zenawi.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 4,
+   "d": "2000–2014",
+   "t": "«Africa Rising»",
+   "place": "Αντίς Αμπέμπα, Λάγος, Ναϊρόμπι",
+   "pages": "93–97, 169–171",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ],
+    [
+     "Λάγος",
+     3.38,
+     6.52
+    ],
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "50th Anniversary African Union Summit in Addis Ababa, Ethiopia.jpg",
+     "file": "img/s30_1.jpg",
+     "caption": "Σύνοδος για τα 50 χρόνια του ΟΑΕ/ΑΕ, Αντίς Αμπέμπα, 25/05/2013",
+     "creator": "U.S. Department of State",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:50th_Anniversary_African_Union_Summit_in_Addis_Ababa,_Ethiopia.jpg"
+    },
+    {
+     "commons": "Lagos skyline.jpg",
+     "file": "img/s30_2.jpg",
+     "caption": "Το Λάγος, 2015",
+     "creator": "Clara Sanchiz",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lagos_skyline.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 4,
+   "d": "1970–1999",
+   "t": "Νιγηρία: η κατάρα του πετρελαίου",
+   "place": "Νιγηρία",
+   "pages": "117–120, 93",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    566
+   ],
+   "pts": [
+    [
+     "Λάγος",
+     3.38,
+     6.52
+    ],
+    [
+     "Αμπούτζα",
+     7.49,
+     9.06
+    ],
+    [
+     "Δέλτα του Νίγηρα",
+     6.0,
+     5.0
+    ],
+    [
+     "Πορτ Χάρκορτ",
+     7.01,
+     4.82
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Burning Gas Flare Nembe Creek, Nigeria.tif",
+     "file": "img/s31_1.jpg",
+     "caption": "Καύση αερίου (flaring) στο Nembe Creek, Δέλτα του Νίγηρα, 12/11/1993",
+     "creator": "Sara Leigh Lewis",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Burning_Gas_Flare_Nembe_Creek,_Nigeria.tif"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 4,
+   "d": "1867–2009",
+   "t": "Διαμάντια: η κατάρα και η εξαίρεση",
+   "place": "Κίμπερλι, Φρίταουν, Γκαμπορόνε, Πορτ Λουί, Χαράρε",
+   "pages": "112–113, 123–125",
+   "regs": [
+    "not"
+   ],
+   "cc": [
+    710,
+    72,
+    480,
+    716,
+    694
+   ],
+   "pts": [
+    [
+     "Κίμπερλι",
+     24.76,
+     -28.74
+    ],
+    [
+     "Φρίταουν",
+     -13.23,
+     8.48
+    ],
+    [
+     "Γκαμπορόνε",
+     25.91,
+     -24.65
+    ],
+    [
+     "Πορτ Λουί",
+     57.5,
+     -20.16
+    ],
+    [
+     "Χαράρε",
+     31.05,
+     -17.83
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Open pit mine.jpg",
+     "file": "img/s32_1.jpg",
+     "caption": "Το «Big Hole», το παλιό ορυχείο διαμαντιών του Κίμπερλι, 2007",
+     "creator": "Irene2005",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Open_pit_mine.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 4,
+   "d": "2000–2015",
+   "t": "Ο δράκος στην Αφρική",
+   "place": "Πεκίνο και Αφρική",
+   "pages": "101–104, 158",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Πεκίνο",
+     116.4,
+     39.9
+    ],
+    [
+     "Λουζάκα",
+     28.28,
+     -15.39
+    ],
+    [
+     "Λουάντα",
+     13.23,
+     -8.84
+    ],
+    [
+     "Λάγος",
+     3.38,
+     6.52
+    ],
+    [
+     "Μπραζίλια",
+     -47.88,
+     -15.79
+    ],
+    [
+     "Νέο Δελχί",
+     77.21,
+     28.61
+    ],
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Forum on China-Africa Cooperation.jpg",
+     "file": "img/s33_1.jpg",
+     "caption": "Πεκίνο, η σύνοδος του FOCAC, 04/11/2006",
+     "creator": "Stephen Walli",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Forum_on_China-Africa_Cooperation.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 4,
+   "d": "1998–2014",
+   "t": "Οι παλιοί εταίροι: Γαλλία και ΗΠΑ",
+   "place": "Ακτή Ελεφαντοστού, Μάλι, Κένυα, Τανζανία",
+   "pages": "100–101, 104–107",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    384,
+    466,
+    404,
+    834
+   ],
+   "pts": [
+    [
+     "Αμπιτζάν",
+     -4.01,
+     5.35
+    ],
+    [
+     "Μπουακέ",
+     -5.03,
+     7.69
+    ],
+    [
+     "Τιμπουκτού",
+     -3.0,
+     16.77
+    ],
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ],
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.8
+    ],
+    [
+     "Στουτγκάρδη",
+     9.18,
+     48.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Le Plateau depuis le Pont ADO – Abidjan.jpg",
+     "file": "img/s34_1.jpg",
+     "caption": "Το Αμπιτζάν σήμερα: η συνοικία Plateau",
+     "creator": "Edison McCullen",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Le_Plateau_depuis_le_Pont_ADO_–_Abidjan.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 4,
+   "d": "1963–2008",
+   "t": "Ο αιώνιος εταίρος: η Ευρώπη",
+   "place": "Γιαουντέ, Λομέ, Κοτονού, Βρυξέλλες",
+   "pages": "129–137",
+   "regs": [],
+   "cc": [],
+   "pts": [
+    [
+     "Γιαουντέ",
+     11.52,
+     3.85
+    ],
+    [
+     "Λομέ",
+     1.22,
+     6.13
+    ],
+    [
+     "Κοτονού",
+     2.42,
+     6.37
+    ],
+    [
+     "Βρυξέλλες",
+     4.35,
+     50.85
+    ],
+    [
+     "Κόλπος του Άντεν",
+     48.0,
+     12.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "US Navy 090602-N-0000X-001 Royal Marines embarked aboard the Royal Navy frigate HMS Portland (F 79) investigate two suspected pirate skiffs in the Gulf of Aden.jpg",
+     "file": "img/s35_1.jpg",
+     "caption": "Περιπολία κατά της πειρατείας στον Κόλπο του Άντεν, 02/06/2009",
+     "creator": "U.S. Navy",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:US_Navy_090602-N-0000X-001_Royal_Marines_embarked_aboard_the_Royal_Navy_frigate_HMS_Portland_(F_79)_investigate_two_suspected_pirate_skiffs_in_the_Gulf_of_Aden.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 5,
+   "d": "1859–1980",
+   "t": "Οι Έλληνες της Αφρικής",
+   "place": "Αίγυπτος, Σουδάν, Αιθιοπία, Κονγκό",
+   "pages": "144, 154–157",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    729,
+    231,
+    180,
+    818
+   ],
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ],
+    [
+     "Λουμπουμπάσι",
+     27.48,
+     -11.66
+    ],
+    [
+     "Λάγος",
+     3.38,
+     6.52
+    ],
+    [
+     "Γιοχάνεσμπουργκ",
+     28.05,
+     -26.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "GreekChurchKhartoumSudan RomanDeckert-23022015.jpg",
+     "file": "img/s36_1.jpg",
+     "caption": "Η ελληνορθόδοξη εκκλησία του Χαρτούμ, 2015",
+     "creator": "Roman Deckert",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:GreekChurchKhartoumSudan_RomanDeckert-23022015.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 5,
+   "d": "1955–2014",
+   "t": "Νότιο Σουδάν: το νεότερο κράτος",
+   "place": "Σουδάν και Νότιο Σουδάν",
+   "pages": "31, 161–169",
+   "regs": [
+    "ana"
+   ],
+   "cc": [
+    729,
+    728
+   ],
+   "pts": [
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Τζούμπα",
+     31.58,
+     4.85
+    ],
+    [
+     "Νταρφούρ",
+     25.0,
+     13.5
+    ],
+    [
+     "Αμπιέι",
+     28.44,
+     9.6
+    ],
+    [
+     "Μακάκος",
+     37.26,
+     -1.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "South Sudan independence celebration in Juba.jpg",
+     "file": "img/s37_1.jpg",
+     "caption": "Τζούμπα, η γιορτή της ανεξαρτησίας του Νοτίου Σουδάν, 09/07/2011",
+     "creator": "USAID Africa Bureau",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:South_Sudan_independence_celebration_in_Juba.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 5,
+   "d": "2014–2015 και μετά",
+   "t": "Ποιο μέλλον;",
+   "place": "Ουαγκαντούγκου, Μονρόβια, Μαϊντουγκούρι",
+   "pages": "15–17, 170–179",
+   "regs": [
+    "dyt"
+   ],
+   "cc": [
+    854,
+    430,
+    566
+   ],
+   "pts": [
+    [
+     "Ουαγκαντούγκου",
+     -1.52,
+     12.37
+    ],
+    [
+     "Μονρόβια",
+     -10.8,
+     6.3
+    ],
+    [
+     "Μαϊντουγκούρι",
+     13.15,
+     11.85
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Gbediah Ebola treatment unit nearly complete 141222-A-CF357-047.jpg",
+     "file": "img/s38_1.jpg",
+     "caption": "Λιβερία: κατασκευή μονάδας θεραπείας για τον Έμπολα, 22/12/2014",
+     "creator": "Terrance D. Rhodes · US Army",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Gbediah_Ebola_treatment_unit_nearly_complete_141222-A-CF357-047.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "regions": [
+  [
+   "dyt",
+   "Δυτική Αφρική"
+  ],
+  [
+   "ken",
+   "Κεντρική Αφρική"
+  ],
+  [
+   "ana",
+   "Ανατολική Αφρική και Κέρας"
+  ],
+  [
+   "not",
+   "Νότια Αφρική"
+  ]
+ ],
+ "countries": [
+  [
+   24,
+   "Αγκόλα",
+   5
+  ],
+  [
+   231,
+   "Αιθιοπία",
+   5
+  ],
+  [
+   384,
+   "Ακτή Ελεφαντοστού",
+   2
+  ],
+  [
+   288,
+   "Γκάνα",
+   2
+  ],
+  [
+   232,
+   "Ερυθραία",
+   3
+  ],
+  [
+   716,
+   "Ζιμπάμπουε",
+   2
+  ],
+  [
+   404,
+   "Κένυα",
+   2
+  ],
+  [
+   180,
+   "ΛΔ Κονγκό",
+   6
+  ],
+  [
+   430,
+   "Λιβερία",
+   3
+  ],
+  [
+   434,
+   "Λιβύη",
+   2
+  ],
+  [
+   508,
+   "Μοζαμβίκη",
+   2
+  ],
+  [
+   516,
+   "Ναμίμπια",
+   2
+  ],
+  [
+   566,
+   "Νιγηρία",
+   4
+  ],
+  [
+   710,
+   "Νότια Αφρική",
+   2
+  ],
+  [
+   800,
+   "Ουγκάντα",
+   2
+  ],
+  [
+   646,
+   "Ρουάντα",
+   2
+  ],
+  [
+   686,
+   "Σενεγάλη",
+   2
+  ],
+  [
+   694,
+   "Σιέρα Λεόνε",
+   2
+  ],
+  [
+   706,
+   "Σομαλία",
+   3
+  ],
+  [
+   729,
+   "Σουδάν",
+   2
+  ],
+  [
+   834,
+   "Τανζανία",
+   4
+  ]
+ ],
+ "cnames": {
+  "24": "Αγκόλα",
+  "180": "ΛΔ Κονγκό",
+  "288": "Γκάνα",
+  "231": "Αιθιοπία",
+  "430": "Λιβερία",
+  "566": "Νιγηρία",
+  "800": "Ουγκάντα",
+  "686": "Σενεγάλη",
+  "516": "Ναμίμπια",
+  "834": "Τανζανία",
+  "768": "Τόγκο",
+  "434": "Λιβύη",
+  "404": "Κένυα",
+  "716": "Ζιμπάμπουε",
+  "624": "Γουινέα-Μπισάου",
+  "508": "Μοζαμβίκη",
+  "710": "Νότια Αφρική",
+  "706": "Σομαλία",
+  "732": "Δυτική Σαχάρα",
+  "504": "Μαρόκο",
+  "12": "Αλγερία",
+  "148": "Τσαντ",
+  "894": "Ζάμπια",
+  "324": "Γουινέα",
+  "266": "Γκαμπόν",
+  "140": "Κεντροαφρικανική Δημοκρατία",
+  "384": "Ακτή Ελεφαντοστού",
+  "232": "Ερυθραία",
+  "204": "Μπενίν",
+  "646": "Ρουάντα",
+  "694": "Σιέρα Λεόνε",
+  "174": "Κομόρες",
+  "72": "Μποτσουάνα",
+  "480": "Μαυρίκιος",
+  "466": "Μάλι",
+  "729": "Σουδάν",
+  "728": "Νότιο Σουδάν",
+  "818": "Αίγυπτος",
+  "854": "Μπουρκίνα Φάσο"
+ },
+ "c1914": {
+  "GB": [
+   818,
+   729,
+   728,
+   404,
+   800,
+   894,
+   716,
+   454,
+   72,
+   426,
+   748,
+   566,
+   288,
+   694,
+   270,
+   710,
+   480
+  ],
+  "FR": [
+   12,
+   788,
+   504,
+   478,
+   686,
+   466,
+   854,
+   324,
+   384,
+   204,
+   562,
+   148,
+   140,
+   178,
+   266,
+   450,
+   262,
+   174
+  ],
+  "DE": [
+   768,
+   120,
+   516,
+   834,
+   646,
+   108
+  ],
+  "BE": [
+   180
+  ],
+  "PT": [
+   24,
+   508,
+   624,
+   132,
+   678
+  ],
+  "IT": [
+   434,
+   232,
+   706
+  ],
+  "ES": [
+   732,
+   226
+  ],
+  "IND": [
+   231,
+   430
+  ]
+ },
+ "indep": {
+  "430": 1847,
+  "231": 0,
+  "710": 1910,
+  "818": 1922,
+  "434": 1951,
+  "729": 1956,
+  "788": 1956,
+  "504": 1956,
+  "288": 1957,
+  "324": 1958,
+  "120": 1960,
+  "768": 1960,
+  "466": 1960,
+  "450": 1960,
+  "180": 1960,
+  "706": 1960,
+  "204": 1960,
+  "562": 1960,
+  "854": 1960,
+  "384": 1960,
+  "148": 1960,
+  "140": 1960,
+  "178": 1960,
+  "266": 1960,
+  "566": 1960,
+  "478": 1960,
+  "694": 1961,
+  "834": 1961,
+  "108": 1962,
+  "646": 1962,
+  "12": 1962,
+  "800": 1962,
+  "404": 1963,
+  "454": 1964,
+  "894": 1964,
+  "270": 1965,
+  "716": 1980,
+  "72": 1966,
+  "426": 1966,
+  "480": 1968,
+  "748": 1968,
+  "226": 1968,
+  "624": 1973,
+  "508": 1975,
+  "132": 1975,
+  "174": 1975,
+  "678": 1975,
+  "24": 1975,
+  "690": 1976,
+  "262": 1977,
+  "516": 1990,
+  "232": 1993,
+  "728": 2011,
+  "686": 1960
+ },
+ "sources": [
+  "Ηλίας Χουλιάρας & Κωνσταντίνος Πετρόπουλος, Η Αφρική και οι Άλλοι, Κάλλιπος, 2015 (CC BY-NC-ND 3.0 GR)",
+  "Διορθώσεις και προσθήκες: Encyclopaedia Britannica · SlaveVoyages · UK National Archives · Assemblée nationale · Library of Congress",
+  "International Criminal Court · World Health Organization · Permanent Court of Arbitration · Ηνωμένα Έθνη · International Crisis Group",
+  "South African History Online · NPR / PBS (AP) · Cambridge University Press (JMAS) · Wikipedia (Decolonisation of Africa)",
+  "Χάρτης: Natural Earth (κοινό κτήμα), μέσω world-atlas · σύνορα 1914 πάνω στα σημερινά σύνορα (σχηματικά)"
+ ]
+}
