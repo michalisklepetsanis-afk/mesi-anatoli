@@ -1,218 +1,47 @@
-[
- {
-  "film": "e10_b08",
-  "t0": 8,
-  "t1": 22,
-  "out": "e10/video/arx_e10_b08.mp4"
- },
- {
-  "film": "e10_b31",
-  "t0": 0,
-  "t1": 16,
-  "out": "e10/video/arx_e10_b31.mp4"
- },
- {
-  "film": "e11_b07",
-  "t0": 26,
-  "t1": 40,
-  "out": "e11/video/arx_e11_b07.mp4"
- },
- {
-  "film": "e11_b09",
-  "t0": 24,
-  "t1": 38,
-  "out": "e11/video/arx_e11_b09.mp4"
- },
- {
-  "film": "e11_b12",
-  "t0": 0,
-  "t1": 14,
-  "out": "e11/video/arx_e11_b12.mp4"
- },
- {
-  "film": "e11_b17b",
-  "t0": 4,
-  "t1": 18,
-  "out": "e11/video/arx_e11_b17b.mp4"
- },
- {
-  "film": "e11_b17a",
-  "t0": 0,
-  "t1": 14,
-  "out": "e11/video/arx_e11_b17a.mp4"
- },
- {
-  "film": "e11_b20",
-  "t0": 242,
-  "t1": 256,
-  "out": "e11/video/arx_e11_b20.mp4"
- },
- {
-  "film": "e11_b23",
-  "t0": 4,
-  "t1": 18,
-  "out": "e11/video/arx_e11_b23.mp4"
- },
- {
-  "film": "e12_b01a",
-  "t0": 0,
-  "t1": 9,
-  "out": "e12/video/arx_e12_b01a.mp4"
- },
- {
-  "film": "e12_b01b",
-  "t0": 0,
-  "t1": 5,
-  "out": "e12/video/arx_e12_b01b.mp4"
- },
- {
-  "film": "e12_b07b",
-  "t0": 6,
-  "t1": 20,
-  "out": "e12/video/arx_e12_b07.mp4"
- },
- {
-  "film": "e11_b20",
-  "t0": 372,
-  "t1": 386,
-  "out": "e12/video/arx_e12_b08.mp4"
- },
- {
-  "film": "e12_b10a",
-  "t0": 0,
-  "t1": 16,
-  "out": "e12/video/arx_e12_b10a.mp4"
- },
- {
-  "film": "e12_b10b",
-  "t0": 2,
-  "t1": 16,
-  "out": "e12/video/arx_e12_b10b.mp4"
- },
- {
-  "film": "e12_b10c",
-  "t0": 0,
-  "t1": 9,
-  "out": "e12/video/arx_e12_b10c.mp4"
- },
- {
-  "film": "e12_b16a",
-  "t0": 0,
-  "t1": 13,
-  "out": "e12/video/arx_e12_b16a.mp4"
- },
- {
-  "film": "e12_b20",
-  "t0": 10,
-  "t1": 24,
-  "out": "e12/video/arx_e12_b20.mp4"
- },
- {
-  "film": "e12_b26",
-  "t0": 0,
-  "t1": 14,
-  "out": "e12/video/arx_e12_b26.mp4"
- },
- {
-  "film": "e13_b18",
-  "t0": 10,
-  "t1": 24,
-  "out": "e13/video/arx_e13_b18.mp4"
- },
- {
-  "film": "e12_b16b",
-  "t0": 0,
-  "t1": 12,
-  "out": "e13/video/arx_e13_b20.mp4"
- },
- {
-  "film": "e13_b21",
-  "t0": 12,
-  "t1": 26,
-  "out": "e13/video/arx_e13_b21.mp4"
- },
- {
-  "film": "e13_b24",
-  "t0": 36,
-  "t1": 50,
-  "out": "e13/video/arx_e13_b24.mp4"
- },
- {
-  "film": "e13_b27a",
-  "t0": 4,
-  "t1": 18,
-  "out": "e13/video/arx_e13_b27a.mp4"
- },
- {
-  "film": "e13_b27b",
-  "t0": 10,
-  "t1": 24,
-  "out": "e13/video/arx_e13_b27b.mp4"
- },
- {
-  "film": "e13_b28",
-  "t0": 0,
-  "t1": 14,
-  "out": "e13/video/arx_e13_b28.mp4"
- },
- {
-  "film": "e13_b29",
-  "t0": 4,
-  "t1": 18,
-  "out": "e13/video/arx_e13_b29.mp4"
- },
- {
-  "film": "e13_b30a",
-  "t0": 4,
-  "t1": 18,
-  "out": "e13/video/arx_e13_b30a.mp4"
- },
- {
-  "film": "e13_b30b",
-  "t0": 2,
-  "t1": 16,
-  "out": "e13/video/arx_e13_b30b.mp4"
- },
- {
-  "film": "afr_s10",
-  "t0": 4,
-  "t1": 18,
-  "out": "../afriki/video/arx_s10.mp4"
- },
- {
-  "film": "afr_s11",
-  "t0": 20,
-  "t1": 30,
-  "out": "../afriki/video/arx_s11.mp4"
- },
- {
-  "film": "afr_s16b",
-  "t0": 4,
-  "t1": 16,
-  "out": "../afriki/video/arx_s16b.mp4"
- },
- {
-  "film": "afr_s16c",
-  "t0": 4,
-  "t1": 18,
-  "out": "../afriki/video/arx_s16c.mp4"
- },
- {
-  "film": "afr_s14a",
-  "t0": 24,
-  "t1": 38,
-  "out": "../afriki/video/arx_s14a.mp4"
- },
- {
-  "film": "afr_s14b",
-  "t0": 12,
-  "t1": 26,
-  "out": "../afriki/video/arx_s14b.mp4"
- },
- {
-  "film": "afr_s35",
-  "t0": 48,
-  "t1": 58,
-  "out": "../afriki/video/arx_s35.mp4"
- }
-]
+{
+ "e10_b08": "Jaffa Gate in Jerusalem, April 1897.webm",
+ "e10_b31": "Ottoman Parade in Baghdad, 1912.webm",
+ "e11_b07": "Jeddah 1910 - 1916.webm",
+ "e11_b09": "General Allenby's entry into Jerusalem (1917).webm",
+ "e11_b12": "Emir Faisal in Damascus.webm",
+ "e11_b17a": "Beirut-in-1919.webm",
+ "e11_b17b": "Arrivée du général Gouraud à Beyrouth - AI13355.webm",
+ "e11_b20": "Traversée de Haïfa (Palestine) à Beyrouth (Liban) et Panoramas de Jérusalem - AI141196.webm",
+ "e11_b23": "Au Maroc - AI47530.webm",
+ "e12_b01a": "Mustafa Kemal teaching new alphabet to Ulku.ogv",
+ "e12_b01b": "Mustafa Kemal establishment of model farms.ogv",
+ "e12_b07a": "Le Caire - AI13635.webm",
+ "e12_b07b": "Le Caire fatimide - AI13391.webm",
+ "e12_b07c": "Le port du vieux Caire - AI13397.webm",
+ "e12_b10a": "Baghdad in 1922.webm",
+ "e12_b10b": "Aspects of the city of Baghdad.webm",
+ "e12_b10c": "Mosquee, Samarra, Irak 1927.webm",
+ "e12_b16a": "Farouk I being Sworn in, 1937.webm",
+ "e12_b16b": "حفل زفاف الملك فاروق من الملكة ناريمان.ogv",
+ "e12_b20": "Atatürk's Reception of US Ambassador Joseph C. Grew at the Forest Farm (1930).webm",
+ "e12_b26": "حفل خروج المحمل المصري إلى الحجاز في عهد الملك فاروق الأول.webm",
+ "e13_b17": "1957-02-14 Tel Aviv Israel.ogv",
+ "e13_b18": "1951-06-21 Commissione del petrolio a Teheran.webm",
+ "e13_b21": "1953-09-02 A Teheran dopo il colpo di stato.webm",
+ "e13_b23": "1956-05-21 France Digs in For Total War in Algeria.ogv",
+ "e13_b24": "1958-01-30 Baghdad pact.ogv",
+ "e13_b25": "1956-04-12 Full Scale War Looms.ogv",
+ "e13_b26": "1955-07-21 Morocco Riots Terror Mounts In Revolt Of Arabs.ogv",
+ "e13_b27a": "1956-07-30 Suez Canal Seized.ogv",
+ "e13_b27b": "1956-08-06 Suez Crisis.ogv",
+ "e13_b27c": "1956-11-01 War in Egypt.ogv",
+ "e13_b28": "Shukri al-Quwatli and Hussein bin Talal 1956.webm",
+ "e13_b29": "1958-02-03 Egypt, Syria Merge In New Arab Republic.webm",
+ "e13_b30a": "1958-07-24 Mid East Crisis.ogv",
+ "e13_b30b": "1958-08-14 Ike Tells UN.ogv",
+ "afr_s05": "1935 Bejirond Tekle Hawariat Makes Ethiopia.webm",
+ "afr_s05b": "Sir Winston Churchill with Emperor H.S the First.ogg",
+ "afr_s10": "1957-03-07 A New Nation.ogv",
+ "afr_s11": "HIM Haile Selassie I.webm",
+ "afr_s16a": "1960-07-11 Whites Flee.ogg",
+ "afr_s16b": "1960-08-04 march of events in congo crisis.ogg",
+ "afr_s16c": "1961-03-20 Kasavubu Hailed.ogg",
+ "afr_s14a": "MT863 - Statements by President Bush and Nelson Mandela - 25 June 1990.webm",
+ "afr_s14b": "State Arrival and Dinner for President Nelson Mandela in 1994.webm",
+ "afr_s35": "Visit of João de Deus Pinheiro, Member of the EC, to South Africa (I-004052).webm"
+}

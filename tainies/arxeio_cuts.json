@@ -172,5 +172,47 @@
   "t0": 2,
   "t1": 16,
   "out": "e13/video/arx_e13_b30b.mp4"
+ },
+ {
+  "film": "afr_s10",
+  "t0": 4,
+  "t1": 18,
+  "out": "../afriki/video/arx_s10.mp4"
+ },
+ {
+  "film": "afr_s11",
+  "t0": 20,
+  "t1": 30,
+  "out": "../afriki/video/arx_s11.mp4"
+ },
+ {
+  "film": "afr_s16b",
+  "t0": 4,
+  "t1": 16,
+  "out": "../afriki/video/arx_s16b.mp4"
+ },
+ {
+  "film": "afr_s16c",
+  "t0": 4,
+  "t1": 18,
+  "out": "../afriki/video/arx_s16c.mp4"
+ },
+ {
+  "film": "afr_s14a",
+  "t0": 24,
+  "t1": 38,
+  "out": "../afriki/video/arx_s14a.mp4"
+ },
+ {
+  "film": "afr_s14b",
+  "t0": 12,
+  "t1": 26,
+  "out": "../afriki/video/arx_s14b.mp4"
+ },
+ {
+  "film": "afr_s35",
+  "t0": 48,
+  "t1": 58,
+  "out": "../afriki/video/arx_s35.mp4"
  }
 ]
