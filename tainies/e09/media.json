@@ -34,7 +34,18 @@
     "kind": "ζωγραφική",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Abdulmejid_portrait.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b02",
@@ -61,6 +72,18 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Henri-daniel-plattel-portrait-of-ibrahim-pasha-1840.png"
     }
+   ],
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "lev"
    ]
   },
   {
@@ -77,7 +100,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Abdulmejid_fullframe.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b04",
@@ -112,10 +146,22 @@
       "caption": "Οι στέγες της Βηρυτού και ο κόλπος, 1867",
       "creator": "Félix Bonfils · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Όρος Λίβανος",
+     35.9,
+     33.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
   },
   {
    "id": "b05",
@@ -131,7 +177,18 @@
     "kind": "ζωγραφική",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Nasser_al-Din_Shah_Louvre_MAO776-Edit.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
   },
   {
    "id": "b06",
@@ -158,6 +215,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Costache_Petrescu_-_Grupul_de_manifestanti_pentru_revolutie_la_1848.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Βουκουρέστι",
+     26.1,
+     44.43
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
    ]
   },
   {
@@ -193,10 +261,23 @@
       "caption": "Το λιμάνι της Μπαλακλάβα, 1855",
       "creator": "Roger Fenton · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1855 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1855 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Κριμαία",
+     34.1,
+     44.95
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "bal",
+    "ana"
+   ]
   },
   {
    "id": "b08",
@@ -212,7 +293,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Ferdinand_de_Lesseps_(1805-1894),_Ingenieur_und_Diplomat;_Erbauer_des_Suez-Kanals_(Zeno_Fotografie).jpg"
-   }
+   },
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b09",
@@ -228,7 +320,23 @@
     "kind": "ζωγραφική",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Edouard_Dubufe_Congrès_de_Paris.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b10",
@@ -244,14 +352,38 @@
     "kind": "σχέδιο",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Sargent_-_Tunis,_January_1880,_1989-11-1.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
   },
   {
    "id": "b11",
    "ch": 1,
    "d": "1858",
    "t": "Ο νόμος για τη γη",
-   "place": "Κωνσταντινούπολη"
+   "place": "Κωνσταντινούπολη",
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "lev",
+    "irq"
+   ]
   },
   {
    "id": "b12",
@@ -267,7 +399,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Alexandru_Ioan_Cuza.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Βουκουρέστι",
+     26.1,
+     44.43
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
+   ]
   },
   {
    "id": "b13",
@@ -291,10 +434,27 @@
       "caption": "Η Δαμασκός, περ. 1870",
       "creator": "Félix Bonfils · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1870 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1870 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Λίβανος",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
   },
   {
    "id": "b14",
@@ -318,10 +478,22 @@
       "caption": "Η Βηρυτός, 1867",
       "creator": "Félix Bonfils · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ",
+      "dur": 3.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Όρος Λίβανος",
+     35.9,
+     33.95
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ]
   },
   {
    "id": "b15",
@@ -356,10 +528,22 @@
       "caption": "Η Αλεξάνδρεια, περ. 1860–1870",
       "creator": "Wilhelm Hammerschmidt",
       "license": "Κοινό κτήμα (PDM)",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1860–1870 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1860–1870 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b16",
@@ -375,7 +559,18 @@
     "kind": "ζωγραφική",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Isma'il_Pasha_paint.png"
-   }
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b17",
@@ -399,17 +594,46 @@
       "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
       "creator": "Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
   },
   {
    "id": "b18",
    "ch": 1,
    "d": "1864",
    "t": "Ο νόμος των βιλαετιών· η εξέγερση στην Τυνησία",
-   "place": "Κωνσταντινούπολη και Τυνησία"
+   "place": "Κωνσταντινούπολη και Τυνησία",
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Τυνησία",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "mag"
+   ]
   },
   {
    "id": "b19",
@@ -425,7 +649,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Namik-kemal.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b20",
@@ -441,7 +676,25 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Κρήτη",
+     24.9,
+     35.24
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "bal",
+    "egy"
+   ]
   },
   {
    "id": "b21",
@@ -457,7 +710,18 @@
     "kind": "μετάλλιο",
     "license": "CC0",
     "url": "https://commons.wikimedia.org/wiki/File:Inauguration_et_ouverture_à_la_navigation_du_Canal_de_Suez,_17_novembre_1869,_ND314.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b22",
@@ -484,6 +748,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Sargent_-_Tunis,_January_1880,_1989-11-1.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
    ]
   },
   {
@@ -500,7 +775,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:BASA_1318K-1-5908_Antim-I.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
+   ]
   },
   {
    "id": "b24",
@@ -535,10 +821,22 @@
       "caption": "Το Μεγάλο Τέμενος του Αλγερίου, 19ος αι.",
       "creator": "Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Αλγερία",
+     3.06,
+     36.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
   },
   {
    "id": "b25",
@@ -554,7 +852,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Naser_al-Din_Shah_Qajar,_close_up,_with_slight_smile_by_Nadar.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
   },
   {
    "id": "b26",
@@ -570,7 +879,24 @@
     "kind": "εικονογράφηση",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli,_Vanity_Fair,_1869-01-30.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "ana"
+   ]
   },
   {
    "id": "b27",
@@ -586,7 +912,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Midhat_pasha.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b28",
@@ -613,6 +950,28 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Plevna_1877.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Βαλκάνια",
+     22.0,
+     42.5
+    ],
+    [
+     "Άγιος Στέφανος",
+     28.82,
+     40.98
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "bal",
+    "ana"
    ]
   },
   {
@@ -640,6 +999,23 @@
      "license": "CC BY 4.0",
      "url": "https://commons.wikimedia.org/wiki/File:Famagusta,_Cyprus._Photograph_by_John_Thomson,_1878._Wellcome_L0056801.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Κύπρος",
+     33.4,
+     35.1
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "bal"
    ]
   },
   {
@@ -667,6 +1043,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Isma'il_Pasha_paint.png"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
    ]
   },
   {
@@ -694,6 +1081,29 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Kheireddine_Pacha_high.JPG"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev",
+    "mag"
    ]
   },
   {
@@ -718,10 +1128,23 @@
       "caption": "Στο σουκ της Τύνιδας, περ. 1880–1900",
       "creator": "Rijksmuseum",
       "license": "CC0",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1880–1900 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1880–1900 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag",
+    "ana"
+   ]
   },
   {
    "id": "b33",
@@ -757,6 +1180,22 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Attarine_Mosque_Street_after_bombardment.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
    ]
   }
  ],
@@ -767,5 +1206,6 @@
   "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
   "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
   "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
- ]
+ ],
+ "map": 1
 }

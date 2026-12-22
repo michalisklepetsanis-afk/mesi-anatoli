@@ -3,9 +3,13 @@
 Διαβάζει τα tainies/eNN/media.json και το tainies/posters.json, ζητά από το API
 του Commons μικρογραφία έως 1600 px και τη σώζει δίπλα στο αντίστοιχο media.json.
 Ξαναελέγχει την άδεια κάθε εικόνας. Όσες υπάρχουν ήδη παραλείπονται.
+Συμπληρώνει όπου λείπουν τον δημιουργό και την άδεια στα media.json
+(και στα tainies/perioxes/*/media.json).
 Τρέχει από το workflow .github/workflows/tainies-images.yml.
 """
+import html
 import json
+import re
 import pathlib
 import sys
 import time
@@ -34,7 +38,30 @@ def get(url, tries=6):
 
 def licence_ok(lic):
     l = lic.strip().lower()
-    return l in OK or l.startswith("pdm") or l.startswith("cc by ")  # CC BY: η αναφορά υπάρχει στη λεζάντα
+    # CC BY / CC BY-SA / FAL: η αναφορά δημιουργού και άδειας υπάρχει στη λεζάντα και στους τίτλους τέλους
+    return l in OK or l.startswith("pdm") or l.startswith("cc by ") or l.startswith("cc by-sa ") or l.startswith("fal")
+
+
+def clean_artist(v):
+    v = html.unescape(re.sub(r"<span[^>]*display:\s*none[^>]*>.*?</span>", "", v or "", flags=re.S))
+    v = re.sub(r"\(\s*talk[^)]*\)", "", re.sub(r"<[^>]+>", " ", v))
+    v = re.sub(r"\s+", " ", v).strip(" ;,·")
+    if not v or v.lower().startswith("unknown"):
+        return "Άγνωστος δημιουργός"
+    return v[:120]
+
+
+def lic_gr(lic):
+    l = lic.strip().lower()
+    if l in ("public domain", "pd") or l.startswith("pdm"):
+        return "Κοινό κτήμα"
+    if l == "fal":
+        return "FAL (Free Art License)"
+    return lic.strip()
+
+
+def media_files():
+    return sorted(ROOT.glob("e*/media.json")) + sorted(ROOT.glob("perioxes/*/media.json"))
 
 
 def jobs():
@@ -48,7 +75,59 @@ def jobs():
         yield ROOT / p["file"], p["commons"]
 
 
+def meta(names):
+    out = {}
+    names = sorted(set(names))
+    for i in range(0, len(names), 40):
+        q = urllib.parse.urlencode({
+            "action": "query", "format": "json", "formatversion": "2", "prop": "imageinfo",
+            "iiprop": "extmetadata", "iiextmetadatafilter": "LicenseShortName|Artist",
+            "titles": "|".join("File:" + n for n in names[i:i + 40]),
+        })
+        data = json.loads(get(API + "?" + q))
+        norm = {x["to"]: x["from"] for x in data["query"].get("normalized", [])}
+        for p in data["query"]["pages"]:
+            if "imageinfo" not in p:
+                continue
+            em = p["imageinfo"][0].get("extmetadata", {})
+            t = norm.get(p["title"], p["title"])[5:]
+            out[t] = (clean_artist(em.get("Artist", {}).get("value", "")), lic_gr(em.get("LicenseShortName", {}).get("value", "")))
+        time.sleep(1)
+    return out
+
+
+def fill_credits():
+    files = media_files()
+    need = set()
+    for mj in files:
+        m = json.loads(mj.read_text(encoding="utf-8"))
+        for c in m["cards"]:
+            for im in ([c["img"]] if c.get("img") else []) + c.get("more", []):
+                if not im.get("creator") or not im.get("license"):
+                    need.add(im["commons"])
+    if not need:
+        return
+    M = meta(need)
+    for mj in files:
+        m = json.loads(mj.read_text(encoding="utf-8"))
+        ch = False
+        for c in m["cards"]:
+            for im in ([c["img"]] if c.get("img") else []) + c.get("more", []):
+                if im["commons"] in M:
+                    cr, lic = M[im["commons"]]
+                    if not im.get("creator"):
+                        im["creator"] = cr
+                        ch = True
+                    if not im.get("license"):
+                        im["license"] = lic
+                        ch = True
+        if ch:
+            mj.write_text(json.dumps(m, ensure_ascii=False, indent=1 if mj.parent.name.startswith("e") else None), encoding="utf-8")
+            print("στοιχεία δημιουργού/άδειας:", mj.relative_to(ROOT))
+
+
 def main():
+    fill_credits()
     missing, n = [], 0
     for dest, name in jobs():
         if dest.exists() and dest.stat().st_size > 0:

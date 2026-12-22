@@ -62,10 +62,22 @@
       "caption": "Δρόμος στο Ρισόν λε-Τσιόν, πριν το 1899",
       "creator": "Από βιβλίο του 1899",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από φωτογραφία του 1899 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από φωτογραφία του 1899 · όχι αρχειακό φιλμ",
+      "dur": 10.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Ρισόν λε-Τσιόν",
+     34.8,
+     31.96
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
   },
   {
    "id": "b02",
@@ -109,10 +121,22 @@
       "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
       "creator": "Photoglob Co. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+      "dur": 5.8
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b03",
@@ -136,10 +160,22 @@
       "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν, 1896",
       "creator": "R. Talbot Kelly",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από σχέδιο του 1896 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από σχέδιο του 1896 · όχι αρχειακό φιλμ",
+      "dur": 10.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Σουδάν",
+     32.53,
+     15.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b04",
@@ -155,7 +191,18 @@
     "kind": "έγγραφο",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Telegram-unificationBG.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Βουλγαρία",
+     25.0,
+     42.7
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
+   ]
   },
   {
    "id": "b05",
@@ -199,10 +246,22 @@
       "caption": "Η διώρυγα του Σουέζ στη λίμνη Τιμσάχ, 1890",
       "creator": "Photoglob Co. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+      "dur": 10.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Διώρυγα του Σουέζ",
+     32.3,
+     30.6
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b06",
@@ -229,6 +288,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Antoin-Sevruguin-Sipahsalar-Moschee-in-Teheran-im-Bau-mit-Arbeitern-Museum-Rietberg-2023.00010.73.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Ιράν",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
    ]
   },
   {
@@ -236,7 +306,18 @@
    "ch": 0,
    "d": "δεκαετία 1890",
    "t": "Οι σφαγές των Αρμενίων επί Αμπντουλχαμίτ",
-   "place": "Ανατολία"
+   "place": "Ανατολία",
+   "pts": [
+    [
+     "Ανατολία",
+     34.0,
+     39.0
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b08",
@@ -272,7 +353,31 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Rehovot3_(before_1899).jpg"
     }
-   ]
+   ],
+   "pts": [
+    [
+     "Βασιλεία",
+     7.59,
+     47.56
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e10_b08.mp4",
+      "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, Απρίλιος 1897",
+      "creator": "Alexandre Promio (Lumière)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b09",
@@ -299,6 +404,22 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Greek_irregulars,_1897.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Θεσσαλία",
+     22.4,
+     39.6
+    ],
+    [
+     "Κρήτη",
+     24.9,
+     35.24
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
    ]
   },
   {
@@ -315,7 +436,23 @@
     "kind": "χάρτης",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Plan_of_Omdurman_and_Khartum.png"
-   }
+   },
+   "pts": [
+    [
+     "Ομντουρμάν",
+     32.48,
+     15.65
+    ],
+    [
+     "Φασόντα",
+     32.17,
+     9.88
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b11",
@@ -359,10 +496,24 @@
       "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
       "creator": "Photoglob Co. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
+      "dur": 10.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "irq",
+    "ana"
+   ]
   },
   {
    "id": "b12",
@@ -378,14 +529,36 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Mubarak_Al-Sabah_of_Kuwait.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
   },
   {
    "id": "b13",
    "ch": 1,
    "d": "1901–1908",
    "t": "Το πετρέλαιο του Ιράν",
-   "place": "Ιράν"
+   "place": "Ιράν",
+   "pts": [
+    [
+     "Ιράν",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
   },
   {
    "id": "b14",
@@ -401,7 +574,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Abdulaziz_ibn_Muhammad_Al_Saud_with_Mubarak_Al-Sabah_in_Kuwait,_1910.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
   },
   {
    "id": "b15",
@@ -417,7 +601,24 @@
     "kind": "γελοιογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Germany_GB_France.gif"
-   }
+   },
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "mag"
+   ]
   },
   {
    "id": "b16",
@@ -433,7 +634,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_II_in_Tangier.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Ταγγέρη",
+     -5.8,
+     35.77
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag"
+   ]
   },
   {
    "id": "b17",
@@ -460,6 +672,18 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Kairo,_les_tombeaux_des_Califes_LCCN2017657141.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "lev"
    ]
   },
   {
@@ -496,6 +720,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Egypt._Cairo._The_pyramids_and_fellahs_LCCN2017656992.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Ντινσάουεϊ",
+     30.95,
+     30.55
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
    ]
   },
   {
@@ -523,6 +758,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Cheragh_Bargh_Street_c._1910.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
    ]
   },
   {
@@ -539,7 +785,18 @@
     "kind": "χάρτης",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:The_Russo-British_Pact_in_1907.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Ιράν",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irn"
+   ]
   },
   {
    "id": "b21",
@@ -555,7 +812,19 @@
     "kind": "αφίσα",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:حريت_عدالت_مساوات_اخوت.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "bal"
+   ]
   },
   {
    "id": "b22",
@@ -582,6 +851,23 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Ottoman_Delegation_on_their_way_to_Damascus.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Βαλκάνια",
+     22.0,
+     42.5
+    ],
+    [
+     "Χετζάζ",
+     39.6,
+     24.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "bal",
+    "ara"
    ]
   },
   {
@@ -626,10 +912,22 @@
       "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
       "creator": "Photoglob Co. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
+      "dur": 9.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b24",
@@ -656,6 +954,18 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:A_street_at_Stamboul_with_fountain,_Constantinople,_Turkey-LCCN2001699425.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "lev"
    ]
   },
   {
@@ -683,6 +993,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Sailboat_on_the_Nile,_Cairo,_Egypt_LCCN2003653101.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
    ]
   },
   {
@@ -710,6 +1031,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Landing_Mules_at_Tripoli_-_Camera_Craft_Mar_1912.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
    ]
   },
   {
@@ -726,7 +1058,18 @@
     "kind": "εφημερίδα",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Fez_en_Revolte.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Φεζ",
+     -5.0,
+     34.03
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag"
+   ]
   },
   {
    "id": "b28",
@@ -753,6 +1096,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Mobilization_for_the_First_Balkan_War,_Belgrade_1912.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Βαλκάνια",
+     22.0,
+     42.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "bal"
    ]
   },
   {
@@ -769,7 +1123,24 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Enver_Bey_(portrait)_-_btv1b69232854.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana",
+    "lev"
+   ]
   },
   {
    "id": "b30",
@@ -796,6 +1167,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Bosphorus_(i.e.,_Bosporus),_view_from_Kuleli,_Constantinople,_Turkey-LCCN2001699444.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
    ]
   },
   {
@@ -831,10 +1213,33 @@
       "caption": "Το κανάλι Μαχμουντίγια στην Αλεξάνδρεια, 1890",
       "creator": "Photoglob Co. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+      "dur": 10.0
+     },
+     {
+      "file": "video/arx_e10_b31.mp4",
+      "caption": "Οθωμανική παρέλαση στη Βαγδάτη (χρωματισμένο αντίγραφο), 1912",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 16.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev",
+    "mag"
+   ]
   }
  ],
  "quotes_after": {
@@ -853,5 +1258,6 @@
   "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
   "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
   "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
- ]
+ ],
+ "map": 1
 }

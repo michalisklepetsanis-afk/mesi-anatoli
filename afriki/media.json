@@ -505,7 +505,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:President_John_F._Kennedy_Meets_with_the_President_of_the_Republic_of_Ghana,_Osagyefo_Dr._Kwame_Nkrumah_(JFKWHP-AR6409-B).jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "video/arx_s10.mp4",
+     "caption": "Η ανεξαρτησία της Γκάνας: «A New Nation», 07/03/1957",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "arx": 1,
+     "dur": 14.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    }
+   ]
   },
   {
    "id": "s11",
@@ -540,7 +550,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:Selassie_and_Nasser,_1963.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "video/arx_s11.mp4",
+     "caption": "Ο αυτοκράτορας Χαϊλέ Σελασιέ, 1968",
+     "creator": "Ηνωμένα Έθνη / Κυβέρνηση της Αιθιοπίας",
+     "license": "Κοινό κτήμα",
+     "arx": 1,
+     "dur": 10.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    }
+   ]
   },
   {
    "id": "s12",
@@ -692,7 +712,26 @@
      "url": "https://commons.wikimedia.org/wiki/File:Mandela_voting_in_1994.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "video/arx_s14a.mp4",
+     "caption": "Ο Νέλσον Μαντέλα στον Λευκό Οίκο, 25/06/1990",
+     "creator": "US National Archives",
+     "license": "Κοινό κτήμα",
+     "arx": 1,
+     "dur": 14.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    },
+    {
+     "file": "video/arx_s14b.mp4",
+     "caption": "Επίσημη υποδοχή του προέδρου Μαντέλα στην Ουάσιγκτον, 1994",
+     "creator": "White House Television · Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "arx": 1,
+     "dur": 14.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    }
+   ]
   },
   {
    "id": "s15",
@@ -796,7 +835,26 @@
      "url": "https://commons.wikimedia.org/wiki/File:Patrice_Lumumba_in_1960.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "video/arx_s16b.mp4",
+     "caption": "Η κρίση του Κονγκό, 04/08/1960",
+     "creator": "Universal Newsreel (Universal Studios)",
+     "license": "CC0",
+     "arx": 1,
+     "dur": 12.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    },
+    {
+     "file": "video/arx_s16c.mp4",
+     "caption": "Ο Κασαβούμπου στη Λεοπόλντβιλ, 20/03/1961",
+     "creator": "Universal Newsreel (Universal Studios)",
+     "license": "CC0",
+     "arx": 1,
+     "dur": 14.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    }
+   ]
   },
   {
    "id": "s17",
@@ -1738,7 +1796,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:US_Navy_090602-N-0000X-001_Royal_Marines_embarked_aboard_the_Royal_Navy_frigate_HMS_Portland_(F_79)_investigate_two_suspected_pirate_skiffs_in_the_Gulf_of_Aden.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "video/arx_s35.mp4",
+     "caption": "Ο Ευρωπαίος επίτροπος Ζοάου ντε Ντέους Πινιέιρο με τον Μαντέλα, δεκαετία 1990",
+     "creator": "Ευρωπαϊκή Επιτροπή, Audiovisual Service",
+     "license": "CC BY 4.0",
+     "arx": 1,
+     "dur": 10.0,
+     "note": "Αρχειακό φιλμ εποχής"
+    }
+   ]
   },
   {
    "id": "s36",

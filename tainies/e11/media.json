@@ -45,6 +45,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Enver_pasha_ww1.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
    ]
   },
   {
@@ -61,7 +72,29 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:BASRA,_FROM_THE_SHAT-EL-ARAB._H.M.S._Espiegle_in_the_foreground_(1915).png"
-   }
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Κύπρος",
+     33.4,
+     35.1
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "irq"
+   ]
   },
   {
    "id": "b03",
@@ -96,10 +129,28 @@
       "caption": "Ο όρμος Άνζακ, 25 Απριλίου 1915",
       "creator": "Φωτογραφία εποχής",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1915 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1915 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Καλλίπολη",
+     26.4,
+     40.2
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "ana"
+   ]
   },
   {
    "id": "b04",
@@ -115,7 +166,23 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Henry_Morgenthau,_Ambassador_to_Turkey.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Ανατολία",
+     34.0,
+     39.0
+    ],
+    [
+     "Συρία",
+     37.5,
+     35.0
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b05",
@@ -142,6 +209,22 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Sharif_Husayn_cropped.JPG"
     }
+   ],
+   "pts": [
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
    ]
   },
   {
@@ -158,7 +241,25 @@
     "kind": "χάρτης",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "irq",
+    "pal"
+   ]
   },
   {
    "id": "b07",
@@ -193,10 +294,32 @@
       "caption": "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917",
       "creator": "Imperial War Museum",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ",
+      "dur": 4.5
+     },
+     {
+      "file": "video/arx_e11_b07.mp4",
+      "caption": "Η Τζέντα (χρωματισμένο αντίγραφο), 1910–1916",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Χετζάζ",
+     39.6,
+     24.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ara",
+    "lev"
+   ]
   },
   {
    "id": "b08",
@@ -212,7 +335,18 @@
     "kind": "ζωγραφική",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Siege_of_Kut-el-amara_Seen_From_the_Air,_1919._British_Maurice-farman_Aeroplane_Approaching,_Attacked_by_Enemy_Fokker_Art.IWMART6349.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κουτ αλ-Αμάρα",
+     45.8,
+     32.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
   },
   {
    "id": "b09",
@@ -247,10 +381,37 @@
       "caption": "Βρετανικά στρατεύματα στην Πύλη της Γιάφας, Ιερουσαλήμ, 11 Δεκεμβρίου 1917",
       "creator": "American Colony Photo Dept. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ",
+      "dur": 8.0
+     },
+     {
+      "file": "video/arx_e11_b09.mp4",
+      "caption": "Η είσοδος του Άλενμπι στην Ιερουσαλήμ, Δεκέμβριος 1917",
+      "creator": "War Office Cinema Committee",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq",
+    "pal"
+   ]
   },
   {
    "id": "b10",
@@ -266,7 +427,18 @@
     "kind": "έγγραφο",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
   },
   {
    "id": "b11",
@@ -301,10 +473,28 @@
       "caption": "Αυστραλοί ιππείς στη Δαμασκό, Οκτώβριος 1918",
       "creator": "Φωτογραφία εποχής",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1918 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1918 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Μούδρος",
+     25.27,
+     39.87
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev",
+    "ana"
+   ]
   },
   {
    "id": "b12",
@@ -331,7 +521,32 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Faisal_I_of_Iraq_at_Versailles_Conference_in_1919_(cropped).jpg"
     }
-   ]
+   ],
+   "pts": [
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "pal"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e11_b12.mp4",
+      "caption": "Ο εμίρης Φεϊσάλ στη Δαμασκό (χρωματισμένο αντίγραφο), 1919",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b13",
@@ -358,6 +573,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Demonstration_in_Egypt_in_1919_(Crescent,_the_Cross_and_Star_of_David).jpg"
     }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
    ]
   },
   {
@@ -393,10 +619,27 @@
       "caption": "Η απόβαση του ελληνικού στρατού στη Σμύρνη, 15 Μαΐου 1919",
       "creator": "Imperial War Museum",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1919 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1919 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Ανατολία",
+     34.0,
+     39.0
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b15",
@@ -412,7 +655,18 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:AhmadShahQajar2.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
   },
   {
    "id": "b16",
@@ -439,6 +693,19 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:San_Remo_-_la_conférence_des_4_Nations_-_btv1b9033610h.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Σαν Ρέμο",
+     7.78,
+     43.82
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "irq",
+    "pal"
    ]
   },
   {
@@ -455,6 +722,44 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Proclamation_of_the_state_of_Greater_Lebanon.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e11_b17b.mp4",
+      "caption": "Ο στρατηγός Γκουρό φτάνει στη Βηρυτό, 21/11/1919",
+      "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e11_b17a.mp4",
+      "caption": "Το λιμάνι της Βηρυτού, 1919",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
    }
   },
   {
@@ -482,6 +787,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Greece_in_the_Treaty_of_Sèvres.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Σεβρ",
+     2.21,
+     48.82
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
    ]
   },
   {
@@ -506,10 +822,22 @@
       "caption": "Η παλιά Βαγδάτη από ψηλά, 1920–1934",
       "creator": "American Colony Photo Dept. · Library of Congress",
       "license": "Κοινό κτήμα",
-      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1920–1934 · όχι αρχειακό φιλμ"
+      "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1920–1934 · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
-   }
+   },
+   "pts": [
+    [
+     "Ιράκ",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
   },
   {
    "id": "b20",
@@ -536,7 +864,36 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:The_new_era_in_Palestine._The_arrival_of_Sir_Herbert_Samuel,_H.B.M._high_commissioner,_etc._Sir_Herbert_Samuel,_greeting_the_grand_mufti._LOC_matpc.02288.jpg"
     }
-   ]
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e11_b20.mp4",
+      "caption": "Ιερουσαλήμ: ο Θόλος του Βράχου, Δεκέμβριος 1919",
+      "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b21",
@@ -552,7 +909,24 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Coronation_of_Prince_Faisal_as_King_of_Iraq,_1921.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq",
+    "pal"
+   ]
   },
   {
    "id": "b22",
@@ -579,6 +953,17 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Sardâr_Sepah_(Reza_Khan_Sardar_Sepah,_futur_Shah_d'Iran_Reza_Shah_Palavi),_1er_ministre_de_Perse_(CNews)_-_btv1b53120902d.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
    ]
   },
   {
@@ -606,7 +991,31 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Abd_el-Krim_TIME_1925.jpg"
     }
-   ]
+   ],
+   "pts": [
+    [
+     "Ριφ",
+     -3.9,
+     35.1
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e11_b23.mp4",
+      "caption": "Η Φεζ από ψηλά, 1926",
+      "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC BY-SA 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b24",
@@ -622,14 +1031,38 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Fuad_I_of_Egypt.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
   },
   {
    "id": "b25",
    "ch": 2,
    "d": "Ιούλιος 1922",
    "t": "Η Κοινωνία των Εθνών επικυρώνει τις εντολές",
-   "place": "Γενεύη"
+   "place": "Γενεύη",
+   "pts": [
+    [
+     "Γενεύη",
+     6.14,
+     46.2
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "irq",
+    "pal"
+   ]
   },
   {
    "id": "b26",
@@ -645,7 +1078,23 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:VI_Mehmet_Vahidettin.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
   },
   {
    "id": "b27",
@@ -672,6 +1121,18 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Portrait_de_groupe_de_délégués_aux_négociations_précédant_la_signature_du_traité_de_paix_(traité_de_Lausanne)_1923.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Λωζάνη",
+     6.63,
+     46.52
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "bal"
    ]
   },
   {
@@ -699,6 +1160,23 @@
      "license": "Κοινό κτήμα",
      "url": "https://commons.wikimedia.org/wiki/File:Saad_Zaghloul_-_Al-Alam,_V_3,_P_136.jpg"
     }
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "egy"
    ]
   },
   {
@@ -715,7 +1193,19 @@
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:Portrait_Caliph_Abdulmecid_II.jpg"
-   }
+   },
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana",
+    "ara"
+   ]
   }
  ],
  "quotes_after": {},
@@ -725,5 +1215,6 @@
   "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
   "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
   "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
- ]
+ ],
+ "map": 1
 }

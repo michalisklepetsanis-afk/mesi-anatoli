@@ -118,7 +118,7 @@ const CH_DUR=5,TITLE_DUR=6,GAP=0.6,WPS=2.3,FLY=2.6;
 const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const CLIPLEN={"video/s13_lisbon.mp4":10};
-const clipLen=f=>CLIPLEN[f]||8;
+const clipLen=cl=>cl.dur||CLIPLEN[cl.file]||8;
 
 /* ---------- δεδομένα ---------- */
 function filtName(){if(!FILT)return "";if(M.regions.some(r=>r[0]===FILT))return M.regions.find(r=>r[0]===FILT)[1];const c=M.countries.find(x=>"c"+x[0]===FILT);return c?c[1]:""}
@@ -258,7 +258,7 @@ function planShots(s){
   const nMedia=c.imgs.length+c.clips.length;
   const mapD=!MAPOK?0:!nMedia?end:(c.map&&c.map.k==="anim"?Math.min(end*.6,15):Math.min(Math.max(4.5,end*.22),7));
   if(mapD>0){sh.push({t0:0,t1:mapD,type:"map"});t=mapD}
-  for(const cl of c.clips){if(t>=end-2)break;const d=clipLen(cl.file)*RATE;sh.push({t0:t,t1:Math.min(end,t+d),type:"clip",cl});t+=d}
+  for(const cl of c.clips){if(t>=end-2)break;const d=clipLen(cl)*RATE;sh.push({t0:t,t1:Math.min(end,t+d),type:"clip",cl});t+=d}
   if(t<end-1.5){
     if(c.imgs.length){
       const T=(s.tim||[0]).slice(0,-1),cuts=[t];let last=t;
@@ -288,7 +288,7 @@ function setChyron(c){
 }
 function setCredit(im,clip){
   const el=$("credit");
-  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${clip.src!=null?esc(clip.creator)+" · "+esc(clip.license)+" · Wikimedia Commons<br>":""}<span class="ai">${esc(clip.note)}</span>`;el.classList.add("on")}
+  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${clip.src!=null||clip.arx?esc(clip.creator)+" · "+esc(clip.license)+" · Wikimedia Commons<br>":""}<span class="ai">${esc(clip.note)}</span>`;el.classList.add("on")}
   else if(im){el.innerHTML=`${esc(im.caption)}<br>${esc(im.creator)} · ${esc(im.license)} · Wikimedia Commons`;el.classList.add("on")}
   else if(im===0){el.innerHTML=`Χάρτης: Natural Earth (κοινό κτήμα) · σημερινά σύνορα`;el.classList.add("on")}
   else el.classList.remove("on");
@@ -323,7 +323,9 @@ function creditsHTML(){
   h+=`<h3>Πηγές</h3>`+M.sources.map(x=>`<p>${esc(x)}</p>`).join("");
   const ims=[...new Map(CARDS.flatMap(c=>c.imgs).map(im=>[im.commons,im])).values()];
   h+=`<h3>Εικόνες (Wikimedia Commons)</h3>`+ims.map(im=>`<p>${esc(im.caption)}<br><span class="s">${esc(im.creator)} · ${esc(im.license)} · ${esc(im.commons)}</span></p>`).join("");
-  h+=`<h3>Κινούμενα πλάνα</h3><p>Τα κινούμενα πλάνα είναι αναπαραστάσεις με τεχνητή νοημοσύνη (Google Veo), από εικόνες εποχής ή από περιγραφή κειμένου· δεν είναι αρχειακό φιλμ.</p>`;
+  const ax=M.cards.flatMap(c=>c.clips).filter(x=>x.arx);
+  if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${esc(x.creator)} · ${esc(x.license)}</span></p>`).join("");
+  h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη (Google Veo), από εικόνες εποχής ή από περιγραφή κειμένου· δεν είναι αρχειακό φιλμ.</p>`;
   h+=`<h3>Χάρτης</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · ισεμβαδική αζιμουθιακή προβολή</p>`;
   h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Η αφήγηση σταματά στο 2015, όπως και το βιβλίο.</p>`;
   return h;

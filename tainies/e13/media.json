@@ -1,0 +1,1172 @@
+{
+ "ep": 13,
+ "title": "Ανεξαρτησίες, 1948, επαναστάσεις αξιωματικών",
+ "years": "1945–1958",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1945–1948",
+   "t": "Το τέλος των εντολών"
+  },
+  {
+   "n": "II",
+   "r": "1949–1953",
+   "t": "Ανακωχές, πραξικοπήματα, πετρέλαιο"
+  },
+  {
+   "n": "III",
+   "r": "1954–1958",
+   "t": "Η εποχή του Νάσερ"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "Μάιος 1945",
+   "t": "Το Σετίφ",
+   "place": "Σετίφ",
+   "pts": [
+    [
+     "Σετίφ",
+     5.41,
+     36.19
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1945–1946",
+   "t": "Οι Γάλλοι φεύγουν από τη Συρία και τον Λίβανο",
+   "place": "Δαμασκός και Βηρυτός",
+   "img": {
+    "commons": "Quwatli announcing Syria's independence, 1946.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο Κουατλί ανακηρύσσει την ανεξαρτησία της Συρίας, 1946",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Quwatli_announcing_Syria's_independence,_1946.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "1944–1947",
+   "t": "Η εβραϊκή εξέγερση κατά των Βρετανών",
+   "place": "Ιερουσαλήμ",
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1945–1946",
+   "t": "Η κρίση του Αζερμπαϊτζάν",
+   "place": "Ταμπρίζ",
+   "img": {
+    "commons": "Təbriz qadınları nümayişdə - 1946-cı il.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Διαδήλωση γυναικών στην Ταμπρίζ, 1946",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Təbriz_qadınları_nümayişdə_-_1946-cı_il.jpg"
+   },
+   "pts": [
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "Μάρτιος–Μάιος 1946",
+   "t": "Ανεξάρτητη Υπεριορδανία",
+   "place": "Αμμάν",
+   "img": {
+    "commons": "King Abdullah I of Jordan declaring independence, 25 May 1946.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Αμπντάλα ανακηρύσσει την ανεξαρτησία, 25/05/1946",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Abdullah_I_of_Jordan_declaring_independence,_25_May_1946.jpg"
+   },
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "22 Ιουλίου 1946",
+   "t": "Το ξενοδοχείο Κινγκ Ντέιβιντ",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Hotel King David, crash of (hotel) on Monday July 22, 1946 LOC matpc.21945.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Ιερουσαλήμ, ο χώρος γύρω από το ξενοδοχείο Κινγκ Ντέιβιντ μετά την έκρηξη, 22/07/1946",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hotel_King_David,_crash_of_(hotel)_on_Monday_July_22,_1946_LOC_matpc.21945.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "Φεβρουάριος 1947",
+   "t": "Η Βρετανία παραδίδει το ζήτημα στα Ηνωμένα Έθνη",
+   "place": "Λονδίνο και Νέα Υόρκη",
+   "img": {
+    "commons": "UNSCOP SESSIONS AT THE YMCA IN JERUSALEM Wwwm8562.jpg",
+    "file": "img/b07.jpg",
+    "caption": "Συνεδρίαση της UNSCOP στο YMCA της Ιερουσαλήμ, 1947",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:UNSCOP_SESSIONS_AT_THE_YMCA_IN_JERUSALEM_Wwwm8562.jpg"
+   },
+   "more": [
+    {
+     "commons": "BEN GURION UNSCOP JERUSALEM YMCA Wwwm8565.jpg",
+     "file": "img/b07_2.jpg",
+     "caption": "Ο Μπεν Γκουριόν ενώπιον της UNSCOP, 1947",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:BEN_GURION_UNSCOP_JERUSALEM_YMCA_Wwwm8565.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal",
+    "ana"
+   ]
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "29 Νοεμβρίου 1947",
+   "t": "Το σχέδιο διχοτόμησης",
+   "place": "Νέα Υόρκη και Ιερουσαλήμ",
+   "img": {
+    "commons": "UN Palestine Partition Versions 1947.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Οι εκδοχές του σχεδίου διχοτόμησης, 1947",
+    "creator": "",
+    "kind": "χάρτης",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:UN_Palestine_Partition_Versions_1947.jpg"
+   },
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 0,
+   "d": "Μάιος 1948–1949",
+   "t": "Η ανακήρυξη του Ισραήλ και ο πόλεμος του 1948",
+   "place": "Τελ Αβίβ",
+   "img": {
+    "commons": "Flickr - Government Press Office (GPO) - David Ben Gurion reading the Declaration of Independence.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Ο Μπεν Γκουριόν διαβάζει τη Διακήρυξη, 14/05/1948",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_David_Ben_Gurion_reading_the_Declaration_of_Independence.jpg"
+   },
+   "pts": [
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 0,
+   "d": "1947–1949",
+   "t": "Ο ξεριζωμός των Παλαιστινίων",
+   "place": "Γιάφα και Γάζα",
+   "img": {
+    "commons": "Palestine refugees initially displaced to Beach camp in Gaza board boats to Lebanon or Egypt during the 1948 war..jpg",
+    "file": "img/b10.jpg",
+    "caption": "Πρόσφυγες στη Γάζα επιβιβάζονται σε βάρκες, 1948",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "CC BY-SA 3.0 IGO",
+    "url": "https://commons.wikimedia.org/wiki/File:Palestine_refugees_initially_displaced_to_Beach_camp_in_Gaza_board_boats_to_Lebanon_or_Egypt_during_the_1948_war..jpg"
+   },
+   "pts": [
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ],
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal",
+    "lev"
+   ]
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "Ιανουάριος–Ιούλιος 1949",
+   "t": "Οι συμφωνίες ανακωχής",
+   "place": "Ρόδος",
+   "img": {
+    "commons": "Members of Israeli Delegation to Armistice talks in Rhodes, January 1949.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Η ισραηλινή αντιπροσωπεία στη Ρόδο, Ιανουάριος 1949",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Members_of_Israeli_Delegation_to_Armistice_talks_in_Rhodes,_January_1949.jpg"
+   },
+   "pts": [
+    [
+     "Ρόδος",
+     28.22,
+     36.43
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "Δεκέμβριος 1948–Φεβρουάριος 1949",
+   "t": "Δολοφονίες στο Κάιρο",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Mahmoud an-Nuqrashi Pasha.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Ο Μαχμούντ αν-Νοκράσι πασάς",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_an-Nuqrashi_Pasha.jpg"
+   },
+   "more": [
+    {
+     "commons": "Hassan al-Banna.jpg",
+     "file": "img/b12_2.jpg",
+     "caption": "Ο Χασάν αλ-Μπάνα",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Hassan_al-Banna.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Μάρτιος–Δεκέμβριος 1949",
+   "t": "Τρία πραξικοπήματα στη Συρία",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "Syrian general Husni al-Zaim, 1949.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Ο στρατηγός Χούσνι αλ-Ζαΐμ, 1949",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Syrian_general_Husni_al-Zaim,_1949.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1949",
+   "t": "Η Λιβύη στα Ηνωμένα Έθνη",
+   "place": "Τρίπολη και Βεγγάζη",
+   "img": {
+    "commons": "Idris I (1951).jpg",
+    "file": "img/b14.jpg",
+    "caption": "Ο βασιλιάς Ιντρίς, 1951",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "CC0",
+    "url": "https://commons.wikimedia.org/wiki/File:Idris_I_(1951).jpg"
+   },
+   "more": [
+    {
+     "commons": "Emir van Cyrenaica nieuwe Koning van Libië per 1januari 1951 Sayyid Mohammed I…, Bestanddeelnr 904-7052.jpg",
+     "file": "img/b14_2.jpg",
+     "caption": "Ο εμίρης της Κυρηναϊκής, βασιλιάς της Λιβύης από το 1951",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Emir_van_Cyrenaica_nieuwe_Koning_van_Libië_per_1januari_1951_Sayyid_Mohammed_I…,_Bestanddeelnr_904-7052.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ],
+    [
+     "Βεγγάζη",
+     20.07,
+     32.12
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1948–1949",
+   "t": "Η Ιορδανία κρατά τη Δυτική Όχθη",
+   "place": "Ιεριχώ και Αμμάν",
+   "img": {
+    "commons": "Kingabdullahbinhussein.jpg",
+    "file": "img/b15.jpg",
+    "caption": "Ο βασιλιάς Αμπντάλα",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Kingabdullahbinhussein.jpg"
+   },
+   "pts": [
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "1947–1950",
+   "t": "Η Τουρκία στρέφεται στη Δύση",
+   "place": "Άγκυρα",
+   "img": {
+    "commons": "Adnan Menderes VI. Yasama Dönemi.jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο Αντνάν Μεντερές",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_Dönemi.jpg"
+   },
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "1948–1960",
+   "t": "Οι Εβραίοι των αραβικών χωρών φεύγουν",
+   "place": "Βαγδάτη και Άντεν",
+   "img": {
+    "commons": "Yemenites go to Aden.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Υεμενίτες Εβραίοι στον δρόμο για το Άντεν, 1949",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Yemenites_go_to_Aden.jpg"
+   },
+   "more": [
+    {
+     "commons": "Immigrants 1951.jpg",
+     "file": "img/b17_2.jpg",
+     "caption": "Μετανάστες, 1951",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Immigrants_1951.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal",
+    "irq"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "1949–1951",
+   "t": "Ο Μοσαντέκ εθνικοποιεί το πετρέλαιο",
+   "place": "Τεχεράνη και Αμπαντάν",
+   "img": {
+    "commons": "Dr Mohammad Mosaddeq.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Ο Μοχαμμάντ Μοσαντέκ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Dr_Mohammad_Mosaddeq.jpg"
+   },
+   "more": [
+    {
+     "commons": "Workers in Abadan expressing their support for Dr. Mosaddegh.jpg",
+     "file": "img/b18_2.jpg",
+     "caption": "Εργάτες του Αμπαντάν υπέρ του Μοσαντέκ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Workers_in_Abadan_expressing_their_support_for_Dr._Mosaddegh.jpg"
+    },
+    {
+     "commons": "Prime Minister Mohammed Mossadegh of Iran speaking with Dean Acheson.jpg",
+     "file": "img/b18_3.jpg",
+     "caption": "Ο Μοσαντέκ με τον Ντιν Άτσεσον",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Mohammed_Mossadegh_of_Iran_speaking_with_Dean_Acheson.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b18.mp4",
+      "caption": "Η επιτροπή του πετρελαίου στην Τεχεράνη (ιταλικό επίκαιρο), 21/06/1951",
+      "creator": "Archivio Luce Cinecittà",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b19",
+   "ch": 1,
+   "d": "20 Ιουλίου 1951",
+   "t": "Η δολοφονία του βασιλιά Αμπντάλα",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Kingabdullahbinhussein.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Ο βασιλιάς Αμπντάλα",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Kingabdullahbinhussein.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 1,
+   "d": "Ιανουάριος–Ιούλιος 1952",
+   "t": "Η φωτιά του Καΐρου και οι Ελεύθεροι Αξιωματικοί",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Cairo Fire 1952 Rivoli Cinema.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Ο κινηματογράφος Rivoli μετά τη φωτιά του Καΐρου, 1952",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Cairo_Fire_1952_Rivoli_Cinema.jpg"
+   },
+   "more": [
+    {
+     "commons": "Free Officers After Cairo fires 1952.jpg",
+     "file": "img/b20_2.jpg",
+     "caption": "Οι Ελεύθεροι Αξιωματικοί, 1952",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Free_Officers_After_Cairo_fires_1952.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b20.mp4",
+      "caption": "Ο γάμος του βασιλιά Φαρούκ, πιθανότατα με τη Ναριμάν, πιθ. 1951",
+      "creator": "Pathé News",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b21",
+   "ch": 1,
+   "d": "19 Αυγούστου 1953",
+   "t": "Η πτώση του Μοσαντέκ",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Operationajax.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Πλήθος πάνω σε άρμα στην Τεχεράνη, Αύγουστος 1953",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Operationajax.jpg"
+   },
+   "more": [
+    {
+     "commons": "1953 Iranian coup d'état by Stephen Langlie (1).png",
+     "file": "img/b21_2.png",
+     "caption": "Άρματα στους δρόμους της Τεχεράνης, Αύγουστος 1953",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:1953_Iranian_coup_d'état_by_Stephen_Langlie_(1).png"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b21.mp4",
+      "caption": "Η Τεχεράνη μετά το πραξικόπημα (ιταλικό επίκαιρο), 02/09/1953",
+      "creator": "Istituto Luce",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "1954",
+   "t": "Ο Νάσερ παραμερίζει τον Ναγκίμπ",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Nasser and Naguib, 1954.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Ο Νάσερ και ο Ναγκίμπ, 1954",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Naguib,_1954.jpg"
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "Νοέμβριος 1954",
+   "t": "Ο πόλεμος της Αλγερίας",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "Six chefs FLN - 1954.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Οι έξι αρχηγοί του FLN, 1954",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Six_chefs_FLN_-_1954.jpg"
+   },
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "Φεβρουάριος 1955",
+   "t": "Το Σύμφωνο της Βαγδάτης",
+   "place": "Βαγδάτη και Άγκυρα",
+   "img": {
+    "commons": "Hossein Ala', Baghdad Pact.png",
+    "file": "img/b24.png",
+    "caption": "Ο Χοσεΐν Αλά στο Σύμφωνο της Βαγδάτης",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hossein_Ala',_Baghdad_Pact.png"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "ana"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b24.mp4",
+      "caption": "Σύνοδος του Συμφώνου της Βαγδάτης (Universal Newsreel), 30/01/1958",
+      "creator": "Universal Newsreels",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "Φεβρουάριος–Σεπτέμβριος 1955",
+   "t": "Η επιδρομή στη Γάζα και τα όπλα από την Ανατολή",
+   "place": "Γάζα και Κάιρο",
+   "img": {
+    "commons": "Abdel Nasser at the Bandung Conference with Prime Minister Jawaharlal Nehru of India.jpg",
+    "file": "img/b25.jpg",
+    "caption": "Ο Νάσερ με τον Νεχρού στη Μπαντούνγκ, 1955",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdel_Nasser_at_the_Bandung_Conference_with_Prime_Minister_Jawaharlal_Nehru_of_India.jpg"
+   },
+   "more": [
+    {
+     "commons": "Asian–African Conference at Bandung April 1955.jpg",
+     "file": "img/b25_2.jpg",
+     "caption": "Η Διάσκεψη της Μπαντούνγκ, Απρίλιος 1955",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Asian–African_Conference_at_Bandung_April_1955.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "1953–1956",
+   "t": "Σουδάν, Μαρόκο, Τυνησία",
+   "place": "Χαρτούμ, Ραμπάτ, Τύνιδα",
+   "img": {
+    "commons": "Passation de pouvoirs entre Tahar Ben Ammar et Habib Bourguiba.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο Ταχάρ μπεν Αμάρ παραδίδει την εξουσία στον Μπουργκίμπα, 1956",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Passation_de_pouvoirs_entre_Tahar_Ben_Ammar_et_Habib_Bourguiba.jpg"
+   },
+   "pts": [
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag",
+    "egy"
+   ]
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "Ιούλιος 1956–Μάρτιος 1957",
+   "t": "Η κρίση του Σουέζ",
+   "place": "Σουέζ και Πορτ Σάιντ",
+   "img": {
+    "commons": "The Suez Crisis (operation Musketeer) 1956 MH23500.jpg",
+    "file": "img/b27.jpg",
+    "caption": "Πορτ Σάιντ στην επιχείρηση «Μουσκετοφόρος», Νοέμβριος 1956",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:The_Suez_Crisis_(operation_Musketeer)_1956_MH23500.jpg"
+   },
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Πορτ Σάιντ",
+     32.3,
+     31.26
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "pal"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b27a.mp4",
+      "caption": "Η εθνικοποίηση της διώρυγας (Universal Newsreel), 30/07/1956",
+      "creator": "Universal Studios (Universal Newsreel)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e13_b27b.mp4",
+      "caption": "Βρετανικά και γαλλικά πολεμικά πλοία (Universal Newsreel), 06/08/1956",
+      "creator": "Universal (Universal Newsreel)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "1957",
+   "t": "Το Δόγμα Αϊζενχάουερ και η κρίση στην Ιορδανία",
+   "place": "Αμμάν",
+   "img": {
+    "commons": "King Hussein of Jordan with Egyptian President Gamal Abdel Nasser in mid 1950s.jpg",
+    "file": "img/b28.jpg",
+    "caption": "Ο βασιλιάς Χουσεΐν με τον Νάσερ, μέσα δεκαετίας 1950",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_of_Jordan_with_Egyptian_President_Gamal_Abdel_Nasser_in_mid_1950s.jpg"
+   },
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal",
+    "lev"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b28.mp4",
+      "caption": "Ο Κουατλί και ο βασιλιάς Χουσεΐν (χρωματισμένο αντίγραφο), 1956",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "Φεβρουάριος 1958",
+   "t": "Η Ηνωμένη Αραβική Δημοκρατία",
+   "place": "Κάιρο και Δαμασκός",
+   "img": {
+    "commons": "Nasser and Quwatli clasp hands.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Ο Νάσερ και ο Κουατλί, 1958",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Quwatli_clasp_hands.jpg"
+   },
+   "more": [
+    {
+     "commons": "Syrian-Egyptian unity talks.jpg",
+     "file": "img/b29_2.jpg",
+     "caption": "Συνομιλίες για την ένωση Αιγύπτου–Συρίας, 1958",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Syrian-Egyptian_unity_talks.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b29.mp4",
+      "caption": "Η ένωση Αιγύπτου–Συρίας (Universal Newsreel), 03/02/1958",
+      "creator": "Universal Newsreels",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b30",
+   "ch": 2,
+   "d": "Μάιος–Οκτώβριος 1958",
+   "t": "Η κρίση του 1958 στον Λίβανο",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Foxhole - Lebanon - Beirut - July 1958.jpg",
+    "file": "img/b30.jpg",
+    "caption": "Αμερικανός πεζοναύτης στη Βηρυτό, Ιούλιος 1958",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Foxhole_-_Lebanon_-_Beirut_-_July_1958.jpg"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e13_b30a.mp4",
+      "caption": "Κρίση στη Μέση Ανατολή (Universal Newsreel), 24/07/1958",
+      "creator": "Universal Studios (Universal Newsreel)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e13_b30b.mp4",
+      "caption": "Ο Αϊζενχάουερ στον ΟΗΕ (Universal Newsreel), 14/08/1958",
+      "creator": "Universal Studios (Universal Newsreel)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b31",
+   "ch": 2,
+   "d": "14 Ιουλίου 1958",
+   "t": "Η επανάσταση στο Ιράκ",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Crowd in Al-Rashid Street supporting Iraq’s new leader Abd al-Karim Qasim, Baghdad, 1958.jpg",
+    "file": "img/b31.jpg",
+    "caption": "Πλήθος στην οδό αλ-Ρασίντ υπέρ του Κασέμ, Βαγδάτη, 1958",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Crowd_in_Al-Rashid_Street_supporting_Iraq’s_new_leader_Abd_al-Karim_Qasim,_Baghdad,_1958.jpg"
+   },
+   "more": [
+    {
+     "commons": "Abd al-Karim Qasim 5.jpg",
+     "file": "img/b31_2.jpg",
+     "caption": "Ο Αμπντ αλ-Καρίμ Κασέμ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Abd_al-Karim_Qasim_5.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}

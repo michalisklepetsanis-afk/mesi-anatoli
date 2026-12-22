@@ -1,0 +1,1138 @@
+{
+ "ep": 12,
+ "title": "Το νέο κρατικό σύστημα",
+ "years": "1923–1945",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1923–1932",
+   "t": "Νέα κράτη, νέοι ηγέτες"
+  },
+  {
+   "n": "II",
+   "r": "1933–1939",
+   "t": "Συνθήκες, πετρέλαιο, εξεγέρσεις"
+  },
+  {
+   "n": "III",
+   "r": "1939–1945",
+   "t": "Ο Β΄ Παγκόσμιος Πόλεμος"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "1924–1938",
+   "t": "Οι μεταρρυθμίσεις του Κεμάλ",
+   "place": "Άγκυρα",
+   "img": {
+    "commons": "Ataturk-September 20, 1928.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Ο Μουσταφά Κεμάλ διδάσκει το νέο αλφάβητο, 20/09/1928",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg"
+   },
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ana"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b01a.mp4",
+      "caption": "Ο Κεμάλ διδάσκει το νέο αλφάβητο, δεκαετία 1930",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 9.0
+     },
+     {
+      "file": "video/arx_e12_b01b.mp4",
+      "caption": "Πρότυπο αγρόκτημα στην Τουρκία, 1929",
+      "creator": "Τουρκική κυβέρνηση",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 5.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1924–1927",
+   "t": "Ο Ιμπν Σαούντ παίρνει τη Χετζάζ",
+   "place": "Χετζάζ",
+   "img": {
+    "commons": "King Abdulaziz ibn Abdul Rahman.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο Αμπντουλαζίζ Ιμπν Σαούντ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Abdulaziz_ibn_Abdul_Rahman.jpg"
+   },
+   "pts": [
+    [
+     "Χετζάζ",
+     39.6,
+     24.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "1921–1925",
+   "t": "Ο Ρεζά Σαχ Παχλαβί",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Reza shah coronation.jpg",
+    "file": "img/b03.jpg",
+    "caption": "Η στέψη του Ρεζά Σαχ, 1926",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Reza_shah_coronation.jpg"
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1925",
+   "t": "Η κουρδική εξέγερση στην Τουρκία",
+   "place": "Ντιγιάρμπακιρ",
+   "img": {
+    "commons": "Sheikh Said.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Ο σεΐχης Σαΐντ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Sheikh_Said.jpg"
+   },
+   "more": [
+    {
+     "commons": "Map of Sheikh Said rebellion, 1925.jpg",
+     "file": "img/b04_2.jpg",
+     "caption": "Χάρτης της εξέγερσης του σεΐχη Σαΐντ, 1925",
+     "creator": "",
+     "kind": "χάρτης",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_of_Sheikh_Said_rebellion,_1925.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ντιγιάρμπακιρ",
+     40.23,
+     37.91
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "1925–1927",
+   "t": "Η Μεγάλη Συριακή Εξέγερση",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "Sultan Pasha al-Atrash.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Σουλτάν πασάς αλ-Ατράς",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Sultan_Pasha_al-Atrash.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "1926",
+   "t": "Το λιβανικό σύνταγμα",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Beirut. The race tracks from the grand-stand LOC matpc.15421.tif",
+    "file": "img/b06.jpg",
+    "caption": "Βηρυτός, ο ιππόδρομος, μεσοπόλεμος",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Beirut._The_race_tracks_from_the_grand-stand_LOC_matpc.15421.tif"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "1928",
+   "t": "Οι Μουσουλμάνοι Αδελφοί",
+   "place": "Ισμαηλία και Κάιρο",
+   "img": {
+    "commons": "Hassan al-Banna.jpg",
+    "file": "img/b07.jpg",
+    "caption": "Ο Χασάν αλ-Μπάνα",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hassan_al-Banna.jpg"
+   },
+   "pts": [
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b07.mp4",
+      "caption": "Δρόμος στο φατιμιδικό Κάιρο, 1925",
+      "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC BY-SA 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "Αύγουστος 1929",
+   "t": "Το Τείχος των Δακρύων και η Χεβρώνα",
+   "place": "Ιερουσαλήμ και Χεβρώνα",
+   "img": {
+    "commons": "Arab protest delegations, demonstrations and strikes against British policy in Palestine (subsequent to the foregoing disturbances (1929 riots)). Wailing Wall Commission. June and July 1930 LOC matpc.03050.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Η Επιτροπή για το Τείχος των Δακρύων, Ιούνιος–Ιούλιος 1930",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Arab_protest_delegations,_demonstrations_and_strikes_against_British_policy_in_Palestine_(subsequent_to_the_foregoing_disturbances_(1929_riots))._Wailing_Wall_Commission._June_and_July_1930_LOC_matpc.03050.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b08.mp4",
+      "caption": "Το Τείχος των Δακρύων, Δεκέμβριος 1919",
+      "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b09",
+   "ch": 0,
+   "d": "1930–1931",
+   "t": "Η Λευκή Βίβλος Πάσφιλντ",
+   "place": "Ιερουσαλήμ και Λονδίνο",
+   "img": {
+    "commons": "Arab protest delegations, demonstrations and strikes against British policy in Palestine (subsequent to the foregoing disturbances (1929 riots)). Western wall of the Temple showing new LOC matpc.15744.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Το Τείχος των Δακρύων, 1929–1930",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Arab_protest_delegations,_demonstrations_and_strikes_against_British_policy_in_Palestine_(subsequent_to_the_foregoing_disturbances_(1929_riots))._Western_wall_of_the_Temple_showing_new_LOC_matpc.15744.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 0,
+   "d": "1930–1932",
+   "t": "Το Ιράκ ανεξάρτητο",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Faisal I, King of Syria and King of Iraq.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Ο Φεϊσάλ Α΄, βασιλιάς του Ιράκ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Faisal_I,_King_of_Syria_and_King_of_Iraq.jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b10a.mp4",
+      "caption": "Η Βαγδάτη από τον Τίγρη, 1922",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 16.0
+     },
+     {
+      "file": "video/arx_e12_b10b.mp4",
+      "caption": "Δρόμος της Βαγδάτης, 01/04/1924",
+      "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC BY 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e12_b10c.mp4",
+      "caption": "Το τέμενος της Σαμάρρα, 19/05/1927",
+      "creator": "Frédéric Gadmer · Archives de la Planète, Musée Albert-Kahn",
+      "license": "CC BY 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 9.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b11",
+   "ch": 0,
+   "d": "1932",
+   "t": "Το Βασίλειο της Σαουδικής Αραβίας",
+   "place": "Ριάντ",
+   "img": {
+    "commons": "Ibn Saud.png",
+    "file": "img/b11.png",
+    "caption": "Ο Ιμπν Σαούντ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ibn_Saud.png"
+   },
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "Αύγουστος–Σεπτέμβριος 1933",
+   "t": "Οι Ασσύριοι και ο θάνατος του Φεϊσάλ",
+   "place": "Σιμέλε και Βαγδάτη",
+   "img": {
+    "commons": "Taken on the 14th Sept. 1933 when the remains of King Feisal of Iraq were brought to Haifa from Europe to be flown into Baghdad. LOC matpc.14357.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Η σορός του Φεϊσάλ στη Χάιφα, 14/09/1933",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Taken_on_the_14th_Sept._1933_when_the_remains_of_King_Feisal_of_Iraq_were_brought_to_Haifa_from_Europe_to_be_flown_into_Baghdad._LOC_matpc.14357.jpg"
+   },
+   "more": [
+    {
+     "commons": "Ghazi of Iraq.jpg",
+     "file": "img/b12_2.jpg",
+     "caption": "Ο βασιλιάς Γάζι του Ιράκ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Ghazi_of_Iraq.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Σιμέλε",
+     42.85,
+     36.86
+    ],
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "1933–1938",
+   "t": "Αμερικανικό πετρέλαιο στην Αραβία",
+   "place": "Νταχράν",
+   "img": {
+    "commons": "Dammam No. 7 on March 4, 1938.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Η γεώτρηση Νταμάμ αρ. 7, 04/03/1938",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Dammam_No._7_on_March_4,_1938.jpg"
+   },
+   "pts": [
+    [
+     "Νταχράν",
+     50.1,
+     26.29
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1925–1941",
+   "t": "Το Ιράν του Ρεζά Σαχ",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Reza Shah Pahlavi portrait (1938).jpg",
+    "file": "img/b14.jpg",
+    "caption": "Ο Ρεζά Σαχ, 1938",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Reza_Shah_Pahlavi_portrait_(1938).jpg"
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1936–1939",
+   "t": "Η Αραβική Εξέγερση στην Παλαιστίνη",
+   "place": "Ιερουσαλήμ και Γιάφα",
+   "img": {
+    "commons": "Palestine disturbances 1936. Jaffa harbour as during the six months of strike LOC matpc.18220.jpg",
+    "file": "img/b15.jpg",
+    "caption": "Το λιμάνι της Γιάφας στην εξάμηνη απεργία, 1936",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Palestine_disturbances_1936._Jaffa_harbour_as_during_the_six_months_of_strike_LOC_matpc.18220.jpg"
+   },
+   "more": [
+    {
+     "commons": "Palestine disturbances 1936. Deserted scene in Jewelers market, as it has appeared during the months of strike, otherwise a crowded bazaar LOC matpc.18170.jpg",
+     "file": "img/b15_2.jpg",
+     "caption": "Η άδεια αγορά των χρυσοχόων στην απεργία, 1936",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_disturbances_1936._Deserted_scene_in_Jewelers_market,_as_it_has_appeared_during_the_months_of_strike,_otherwise_a_crowded_bazaar_LOC_matpc.18170.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "Αύγουστος 1936",
+   "t": "Η αγγλοαιγυπτιακή συνθήκη",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "King Farouk I.jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο βασιλιάς Φαρούκ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Farouk_I.jpg"
+   },
+   "more": [
+    {
+     "commons": "ModernEgypt, Farouk I in Parliament, DHP13655-13-13 01.jpg",
+     "file": "img/b16_2.jpg",
+     "caption": "Ο Φαρούκ στη Βουλή",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:ModernEgypt,_Farouk_I_in_Parliament,_DHP13655-13-13_01.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b16a.mp4",
+      "caption": "Η ορκωμοσία του βασιλιά Φαρούκ, 29/07/1937",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.6
+     }
+    ]
+   }
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "1936",
+   "t": "Οι γαλλοσυριακές συνθήκες",
+   "place": "Δαμασκός και Παρίσι",
+   "img": {
+    "commons": "Hashim Atassi Inauguration 1936.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Η ορκωμοσία του Χασίμ αλ-Ατάσι, 1936",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hashim_Atassi_Inauguration_1936.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "1936",
+   "t": "Το πραξικόπημα του Μπακρ Σίντκι",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Bakr Sidqi - Al-Alam, V2, P 52.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Ο Μπακρ Σίντκι",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Bakr_Sidqi_-_Al-Alam,_V2,_P_52.jpg"
+   },
+   "more": [
+    {
+     "commons": "Al-Oqab Newspaper (Baghdad) - Issue 128 (11 November 1936).jpg",
+     "file": "img/b18_2.jpg",
+     "caption": "Η εφημερίδα Al-Oqab της Βαγδάτης, 11/11/1936",
+     "creator": "",
+     "kind": "εφημερίδα",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Al-Oqab_Newspaper_(Baghdad)_-_Issue_128_(11_November_1936).jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 1,
+   "d": "Ιούλιος 1937",
+   "t": "Η Επιτροπή Πιλ προτείνει διχοτόμηση",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Palestine Disturbances. Lord Peel & the Right Hon. Sir Horace Rumbold, Chairman & Vice Chairman of the Palestine Royal Commission leaving the offices after taking evidence from Arab Higher LOC matpc.18255.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Ο λόρδος Πιλ και ο σερ Χόρας Ράμπολντ, 1937",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Palestine_Disturbances._Lord_Peel_&_the_Right_Hon._Sir_Horace_Rumbold,_Chairman_&_Vice_Chairman_of_the_Palestine_Royal_Commission_leaving_the_offices_after_taking_evidence_from_Arab_Higher_LOC_matpc.18255.jpg"
+   },
+   "more": [
+    {
+     "commons": "Lord Peel 1936 a.jpg",
+     "file": "img/b19_2.jpg",
+     "caption": "Ο λόρδος Πιλ, 1936",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Lord_Peel_1936_a.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 1,
+   "d": "1936–1939",
+   "t": "Μοντρέ, Αλεξανδρέττα και ο θάνατος του Ατατούρκ",
+   "place": "Μοντρέ, Αλεξανδρέττα, Άγκυρα",
+   "img": {
+    "commons": "French-Turkish agreement, July 3, 1938.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Η γαλλοτουρκική συμφωνία για την Αλεξανδρέττα, 03/07/1938",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:French-Turkish_agreement,_July_3,_1938.jpg"
+   },
+   "more": [
+    {
+     "commons": "Turkish Army entered Alexandretta July 5, 1938.jpg",
+     "file": "img/b20_2.jpg",
+     "caption": "Ο τουρκικός στρατός μπαίνει στην Αλεξανδρέττα, 05/07/1938",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_Army_entered_Alexandretta_July_5,_1938.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Μοντρέ",
+     6.91,
+     46.43
+    ],
+    [
+     "Αλεξανδρέττα",
+     36.17,
+     36.59
+    ],
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana",
+    "lev"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b20.mp4",
+      "caption": "Ο Ατατούρκ υποδέχεται τον Αμερικανό πρέσβη Grew, 1930",
+      "creator": "Fox Film Corporation",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b21",
+   "ch": 1,
+   "d": "Μάιος 1939",
+   "t": "Η Λευκή Βίβλος του 1939",
+   "place": "Ιερουσαλήμ και Λονδίνο",
+   "img": {
+    "commons": "Jewish protest demonstrations against Palestine White Paper, May 18, 1939. King George Ave, Jerusalem.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Διαδήλωση κατά της Λευκής Βίβλου, Ιερουσαλήμ, 18/05/1939",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Jewish_protest_demonstrations_against_Palestine_White_Paper,_May_18,_1939._King_George_Ave,_Jerusalem.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "1940–1943",
+   "t": "Ο πόλεμος στη Βόρεια Αφρική",
+   "place": "Ελ Αλαμέιν και Τομπρούκ",
+   "img": {
+    "commons": "El Alamein 1942 - British tanks.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Βρετανικά τανκς στο Ελ Αλαμέιν, 1942",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:El_Alamein_1942_-_British_tanks.jpg"
+   },
+   "more": [
+    {
+     "commons": "Bernard Law Montgomery 1942.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Ο στρατηγός Μοντγκόμερι, 1942",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Bernard_Law_Montgomery_1942.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ελ Αλαμέιν",
+     28.95,
+     30.83
+    ],
+    [
+     "Τομπρούκ",
+     23.96,
+     32.08
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag",
+    "egy"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "1940–1941",
+   "t": "Ο Ρασίντ Αλί και η επέμβαση στο Ιράκ",
+   "place": "Βαγδάτη και Χαμπανίγια",
+   "img": {
+    "commons": "Rashid Ali Al-Gaylani.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο Ρασίντ Αλί αλ-Γκαϊλάνι",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "FAL (Free Art License)",
+    "url": "https://commons.wikimedia.org/wiki/File:Rashid_Ali_Al-Gaylani.jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Χαμπανίγια",
+     43.57,
+     33.37
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "Ιούνιος–Ιούλιος 1941",
+   "t": "Βισί, Ελεύθεροι Γάλλοι και το Λεβάντε",
+   "place": "Δαμασκός και Βηρυτός",
+   "img": {
+    "commons": "A Free French battalion marches past at their camp near Damascus.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Τάγμα Ελεύθερων Γάλλων κοντά στη Δαμασκό, 1941",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:A_Free_French_battalion_marches_past_at_their_camp_near_Damascus.jpg"
+   },
+   "more": [
+    {
+     "commons": "French Circassian Cavalry in Damascus, 1941.jpg",
+     "file": "img/b24_2.jpg",
+     "caption": "Κιρκάσιοι ιππείς στη Δαμασκό, 1941",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:French_Circassian_Cavalry_in_Damascus,_1941.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "Αύγουστος 1941",
+   "t": "Η εισβολή στο Ιράν και η παραίτηση του Ρεζά",
+   "place": "Τεχεράνη και Ταμπρίζ",
+   "img": {
+    "commons": "Soviet tankmen of the 6th Armoured Division drive through the streets of Tabriz (2).jpg",
+    "file": "img/b25.jpg",
+    "caption": "Σοβιετικά τανκς στην Ταμπρίζ, 1941",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Soviet_tankmen_of_the_6th_Armoured_Division_drive_through_the_streets_of_Tabriz_(2).jpg"
+   },
+   "more": [
+    {
+     "commons": "Abadan invasion of Iran.jpg",
+     "file": "img/b25_2.jpg",
+     "caption": "Αμπαντάν, Αύγουστος 1941",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Abadan_invasion_of_Iran.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "Αρχές 1942",
+   "t": "Τα τανκς γύρω από το παλάτι",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Abdeen Palace.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Το παλάτι Αμπντίν στο Κάιρο",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "CC BY-SA 3.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdeen_Palace.jpg"
+   },
+   "more": [
+    {
+     "commons": "King Farouk I.jpg",
+     "file": "img/b26_2.jpg",
+     "caption": "Ο βασιλιάς Φαρούκ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Farouk_I.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e12_b26.mp4",
+      "caption": "Η πομπή του μαχμάλ επί Φαρούκ, δεκαετία 1940",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "Μάιος 1942",
+   "t": "Το Πρόγραμμα Μπίλτμορ",
+   "place": "Νέα Υόρκη",
+   "img": {
+    "commons": "David BG.jpg",
+    "file": "img/b27.jpg",
+    "caption": "Ο Νταβίντ Μπεν Γκουριόν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:David_BG.jpg"
+   },
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "Νοέμβριος 1943",
+   "t": "Το Εθνικό Σύμφωνο και η ανεξαρτησία του Λιβάνου",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Riad as-Solh, Bechara El Khoury, Georges Catroux.gif",
+    "file": "img/b28.gif",
+    "caption": "Ο Ριάντ ας-Σολχ, ο Μπεσάρα αλ-Χούρι και ο στρατηγός Κατρού, 1943",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Riad_as-Solh,_Bechara_El_Khoury,_Georges_Catroux.gif"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "1944–1945",
+   "t": "Ο Αραβικός Σύνδεσμος",
+   "place": "Κάιρο και Αλεξάνδρεια",
+   "img": {
+    "commons": "Arab Union 1945 commemorative stamp.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Αναμνηστικό γραμματόσημο για τον Αραβικό Σύνδεσμο, 1945",
+    "creator": "",
+    "kind": "γραμματόσημο",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Arab_Union_1945_commemorative_stamp.jpg"
+   },
+   "more": [
+    {
+     "commons": "Flags of the Arab Union 1945 Egyptian stamp.png",
+     "file": "img/b29_2.png",
+     "caption": "Οι σημαίες του Αραβικού Συνδέσμου, γραμματόσημο 1945",
+     "creator": "",
+     "kind": "γραμματόσημο",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Flags_of_the_Arab_Union_1945_Egyptian_stamp.png"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}
