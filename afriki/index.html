@@ -131,7 +131,7 @@ async function load(){
   const fn=filtName();
   $("sTitle").textContent=M.title+(fn?" · "+fn:"");
   $("sSub").textContent=M.sub+" · "+(fn?CARDS.length+" ενότητες":M.years);
-  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0);$(l==="long"?"dLong":"dShort").textContent="≈"+Math.round(d/60)+"′"}
+  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0),el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
   const opts=`<option value="">Όλη η Αφρική</option><optgroup label="Περιοχές">`+M.regions.map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join("")+`</optgroup><optgroup label="Χώρες (με 2+ ενότητες)">`+M.countries.map(([c,n,k])=>`<option value="c${c}">${esc(n)} (${k})</option>`).join("")+`</optgroup>`;
   for(const id of ["sreg","vreg"]){$(id).innerHTML=opts;$(id).value=fn?FILT:""}
   if(!TIM)$("sSub").textContent+=" · (ο ήχος δεν έχει παραχθεί ακόμη: προβολή χωρίς αφήγηση)";
@@ -166,7 +166,7 @@ async function initMap(){
     for(const k in M.indep)AFR.add(+k);[732,231,728,706].forEach(x=>AFR.add(x));
     for(const p in M.c1914)for(const id of M.c1914[p])OWN[id]=p;
     for(const f of FEAT)f._id=fid(f);
-    MAPOK=true;resize();VIEW=fitView([]);drawMini(null);
+    MAPOK=true;resize();VIEW=fitView([]);draw();drawMini(null);
   }catch(e){MAPOK=false;cv.style.display="none"}
 }
 function resize(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;BASE=Math.min(innerWidth,innerHeight);if(MAPOK)draw()}
