@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ταινία · Ανατολία ΙΙ · Η ιστορία της Μέσης Ανατολής</title>
+<style>
+:root{--gold:#d9a441;--ink:#f3eee4;--dim:#b9b0a0;--bg:#0b0a09}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:"Noto Sans","Segoe UI",system-ui,sans-serif;overflow:hidden}
+.serif{font-family:"Noto Serif",Georgia,"Times New Roman",serif}
+#stage{position:fixed;inset:0;overflow:hidden;background:#0a1219}
+#map{position:absolute;inset:0;width:100%;height:100%}
+.layer.solid{background:#000}
+#mini{position:fixed;right:3vw;top:17vh;width:150px;height:120px;opacity:0;transition:opacity .8s;filter:drop-shadow(0 2px 8px rgba(0,0,0,.8))}
+#mini.on{opacity:.95}
+
+.layer{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.layer.on{opacity:1}
+.bg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(36px) brightness(.38) saturate(.8)}
+.kb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kb img{max-width:100%;max-height:100%;object-fit:contain;will-change:transform;transform-origin:center;box-shadow:0 10px 60px rgba(0,0,0,.6)}
+.kb video{width:100%;height:100%;object-fit:contain;background:transparent}
+.grain{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+.slate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6vh 8vw;background:radial-gradient(ellipse at center,#1c1915 0%,#070605 75%)}
+.slate .k{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:clamp(12px,1.4vw,18px);margin-bottom:2.2vh}
+.slate h1{font-weight:600;font-size:clamp(30px,5.2vw,76px);margin:0 0 2vh;line-height:1.1}
+.slate h2{font-weight:400;font-size:clamp(18px,2.4vw,32px);margin:0;color:var(--dim)}
+.slate .rule{width:80px;height:2px;background:var(--gold);margin:3vh auto}
+.slate blockquote{font-size:clamp(22px,3.2vw,44px);line-height:1.35;margin:0;max-width:30ch}
+.slate cite{display:block;margin-top:3vh;font-style:normal;color:var(--dim);font-size:clamp(13px,1.3vw,17px)}
+#chyron{position:fixed;top:4.5vh;left:4vw;max-width:60vw;opacity:0;transition:opacity 1s;text-shadow:0 2px 12px rgba(0,0,0,.9)}
+#chyron.on{opacity:1}
+#chyron .d{color:var(--gold);letter-spacing:.12em;font-size:clamp(12px,1.25vw,17px);text-transform:uppercase}
+#chyron .t{font-size:clamp(20px,2.4vw,34px);margin-top:.5vh;line-height:1.15}
+#chyron .p{color:var(--dim);font-size:clamp(12px,1.15vw,16px);margin-top:.6vh}
+#credit{position:fixed;right:3vw;top:4.5vh;max-width:34vw;text-align:right;font-size:clamp(10px,.95vw,13px);color:#d8d0c2;opacity:0;transition:opacity 1s;text-shadow:0 1px 8px #000}
+#credit.on{opacity:.9}
+#credit .ai{display:inline-block;margin-top:6px;padding:3px 8px;border:1px solid var(--gold);color:var(--gold);border-radius:3px;background:rgba(0,0,0,.45)}
+#subs{position:fixed;left:50%;bottom:11vh;transform:translateX(-50%);width:min(86vw,1100px);text-align:center;font-size:clamp(17px,2vw,28px);line-height:1.4;text-shadow:0 0 4px #000,0 2px 10px #000;pointer-events:none}
+#subs span{background:rgba(0,0,0,.42);padding:.15em .45em;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:4px}
+#subs.off{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:10px 3vw 14px;background:linear-gradient(transparent,rgba(0,0,0,.85));display:flex;align-items:center;gap:14px;transition:opacity .6s}
+body.idle #bar,body.idle{cursor:none}
+body.idle #bar{opacity:0}
+#bar button{background:none;border:1px solid rgba(255,255,255,.35);color:var(--ink);border-radius:4px;padding:6px 11px;font-size:14px;cursor:pointer}
+#bar button:hover{border-color:var(--gold);color:var(--gold)}
+#bar button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+#prog{flex:1;position:relative;height:22px;cursor:pointer}
+#prog .track{position:absolute;left:0;right:0;top:9px;height:4px;background:rgba(255,255,255,.2);border-radius:2px}
+#prog .fill{position:absolute;left:0;top:9px;height:4px;background:var(--gold);border-radius:2px;width:0}
+#prog .mk{position:absolute;top:3px;width:2px;height:16px;background:rgba(255,255,255,.65)}
+#prog .mk b{position:absolute;bottom:18px;left:-6px;font-size:11px;color:var(--dim);font-weight:400}
+#vch{max-width:24vw!important}
+#bar select{max-width:15vw;background:#111;color:var(--ink);border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:4px 6px;font-size:13px}
+#time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--dim);min-width:92px;text-align:right}
+#start{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6vh 6vw;background:radial-gradient(ellipse at center,#221d16 0%,#060504 80%)}
+#start .k{letter-spacing:.35em;color:var(--gold);font-size:14px;text-transform:uppercase}
+#start h1{font-size:clamp(30px,4.8vw,66px);margin:2vh 0 1vh;font-weight:600}
+#start p{color:var(--dim);max-width:60ch;line-height:1.55;margin:.6vh auto}
+#start .btns{display:flex;gap:16px;margin:4vh 0 2vh;flex-wrap:wrap;justify-content:center}
+#start .btns button{font-size:18px;padding:14px 26px;border-radius:6px;border:1px solid var(--gold);background:rgba(217,164,65,.12);color:var(--ink);cursor:pointer}
+#start .btns button:hover{background:var(--gold);color:#111}
+#start small{color:#8d8577;max-width:70ch;line-height:1.5}
+#start a{color:var(--gold)}
+#credits{position:absolute;left:0;right:0;top:100%;text-align:center;padding:0 10vw}
+#credits h3{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:15px;margin:6vh 0 2vh;font-weight:500}
+#credits p{margin:.7vh 0;color:var(--ink);font-size:clamp(13px,1.3vw,17px);line-height:1.45}
+#credits p.s{color:var(--dim);font-size:clamp(11px,1.05vw,14px)}
+#err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:10vw;color:var(--dim)}
+#homes{position:absolute;top:3vh;left:3vw;color:var(--dim);text-decoration:none;font-size:15px;padding:6px 10px;border:1px solid rgba(255,255,255,.25);border-radius:4px}
+#homes:hover,#homeb:hover{color:var(--gold);border-color:var(--gold)}
+#homeb{color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:5px 10px}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="map"></canvas></div>
+<canvas id="mini" width="300" height="240"></canvas>
+<div id="chyron"><div class="d"></div><div class="t serif"></div><div class="p"></div></div>
+<div id="credit"></div>
+<div id="subs"></div>
+<div id="bar" hidden>
+  <a id="homeb" href="../../../" title="Επιστροφή στην αρχική σελίδα">← Αρχική</a>
+  <button id="bPlay" title="Αναπαραγωγή / παύση (κενό)">❚❚</button>
+  <button id="bPrev" title="Προηγούμενη σκηνή (←)">⏮</button>
+  <button id="bNext" title="Επόμενη σκηνή (→)">⏭</button>
+  <div id="prog"><div class="track"></div><div class="fill"></div></div>
+  <span id="time">0:00 / 0:00</span>
+  <label title="Ταχύτητα αφήγησης" style="font-size:13px;color:var(--dim)">Ταχύτητα <select id="vrate" aria-label="Ταχύτητα αφήγησης"><option value="0.75">0,75×</option><option value="0.8">0,8×</option><option value="0.85">0,85×</option><option value="0.9">0,9×</option><option value="0.95">0,95×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label>
+  <select id="vch" aria-label="Ενότητα" title="Μετάβαση σε ενότητα"></select>
+  <select id="vreg" aria-label="Άλλη περιοχή" title="Άλλη περιοχή" hidden></select>
+  <button id="bSubs" aria-pressed="true" title="Υπότιτλοι (Υ)">Υπότιτλοι</button>
+  <button id="bFull" title="Πλήρης οθόνη (F)">⛶</button>
+</div>
+<div id="start">
+  <a id="homes" href="../../../">← Αρχική σελίδα</a>
+  <div class="k">Η ιστορία της Μέσης Ανατολής · Ταινία</div>
+  <h1 class="serif" id="sTitle">Ανατολία ΙΙ</h1>
+  <p id="sSub"></p>
+  <div class="btns">
+    <button data-lvl="long">▶ Αναλυτική <span id="dLong"></span></button>
+    <button data-lvl="short">▶ Συνοπτική <span id="dShort"></span></button>
+  </div>
+  <small>Αφήγηση: συνθετική φωνή (Νέστορας). Εικόνες και αρχειακά φιλμ εποχής από το Wikimedia Commons, με δημιουργό και άδεια σε κάθε πλάνο· όπου υπάρχουν κινούμενα πλάνα τεχνητής νοημοσύνης, σημειώνονται ως τέτοια. Το διαδραστικό επεισόδιο με χάρτη και γραμμή χρόνου: <a href="../../../perioxes/ana/">Κατά τόπο · Ανατολία</a>.</small>
+</div>
+<div id="err"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const EP="../../../";
+let RATE=1,M,NARR,TIM,LVL="long",SC=[],cur=-1,playing=false,timer=null,sceneT0=0,pausedAt=0,subsOn=true;
+const audio=new Audio();audio.preload="auto";try{audio.preservesPitch=true}catch(e){}
+const QUOTE_DUR=9,CH_DUR=5,TITLE_DUR=6,GAP=0.6;
+
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+
+const OFFLINE=!!window.DATA;
+const LAB=()=>M.label||("Επεισόδιο "+M.ep);
+const SRC=im=>OFFLINE?"https://commons.wikimedia.org/wiki/Special:FilePath/"+encodeURIComponent(im.commons)+"?width=1600":im.file;
+const IMG=c=>SRC(c.img);
+const IMGS=c=>c.img?[c.img,...(c.more||[])]:[];
+async function load(){
+  let m,n,t;if(window.DATA)[m,n,t]=[DATA.media,DATA.narr,DATA.tim];else{m=await fetch("media.json").then(r=>r.json());[n,t]=m.narr?[m.narr,m.tim]:await Promise.all([fetch(EP+"narration.json").then(r=>r.json()),fetch(EP+"audio/timings.json").then(r=>r.json())])}
+  M=m;NARR=n;TIM={};for(const l in t){TIM[l]={};for(const k in t[l])TIM[l][k]=Array.isArray(t[l][k])?t[l][k]:t[l][k].t}
+  $("sTitle").textContent=LAB()+" · "+M.title;
+  $("sSub").textContent=M.years+" · "+M.chapters.map(c=>c.n+". "+c.t).join(" · ");
+  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0);const el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
+}
+function audDur(l,k){const a=TIM[l]&&TIM[l][k];return a?a[a.length-1]:0}
+function build(l){
+  const S=[];
+  S.push({k:"title",dur:TITLE_DUR});
+  if(TIM[l].intro)S.push({k:"intro",dur:audDur(l,"intro")+GAP,au:EP+"audio/"+l+"/intro.mp3",sent:NARR[l].intro,tim:TIM[l].intro});
+  let ch=-1;
+  for(const c of M.cards){
+    if(c.ch!==ch){ch=c.ch;S.push({k:"chapter",dur:CH_DUR,ch:M.chapters[ch]})}
+    S.push({k:"card",c,dur:audDur(l,c.id)+GAP,au:c.aud?c.aud[l]:EP+"audio/"+l+"/"+c.id+".mp3",off:c.aoff?c.aoff[l]:0,sent:NARR[l][c.id],tim:TIM[l][c.id]});
+    if(M.quotes_after[c.id])S.push({k:"quote",q:M.quotes_after[c.id],dur:QUOTE_DUR});
+  }
+  S.push({k:"credits",dur:48});
+  let t=0;for(const s of S){s.t0=t;t+=s.dur}
+  return S;
+}
+function retime(){let t=0;for(const s of SC){s.e0=t;s.ed=s.au?s.dur/RATE:s.dur;t+=s.ed}}
+const total=()=>SC.length?SC[SC.length-1].e0+SC[SC.length-1].ed:0;
+
+/* ---------- χάρτης (μόνο στις ταινίες επεισοδίων) ---------- */
+let MAPOK=false,FEAT=[],VIEW={c:[33,32],s:1},FLYF=null,PTS=[],mapVis=false,BASE=1;
+const cv=$("map"),cx=cv.getContext("2d");
+const MAPON=()=>!!(M&&M.map);
+async function initMap(){
+  if(!MAPON()){cv.style.display="none";return}
+  try{
+    if(!window.d3||!window.topojson)throw 0;
+    const w=await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json").then(r=>r.json());
+    FEAT=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=="Antarctica");
+    MAPOK=true;resize();VIEW=fitView([]);draw();
+  }catch(e){MAPOK=false;cv.style.display="none"}
+}
+function resize(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;BASE=Math.min(innerWidth,innerHeight);if(MAPOK)draw()}
+addEventListener("resize",resize);
+function proj(v){return d3.geoAzimuthalEqualArea().rotate([-v.c[0],-v.c[1]]).scale(BASE*v.s).translate([innerWidth*.5,innerHeight*.5]).clipAngle(150).precision(.5)}
+function fitView(pts){
+  const P=pts.length?pts.map(p=>[p[1],p[2]]):[[-8,34],[60,30],[35,15],[30,45],[45,38],[10,37]];
+  const c=pts.length?d3.geoCentroid({type:"MultiPoint",coordinates:P}):[30,32];
+  const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]).scale(1).translate([0,0]);
+  let mx=0,my=0;for(const q of P){const [x,y]=pr(q);mx=Math.max(mx,Math.abs(x));my=Math.max(my,Math.abs(y))}
+  const W=innerWidth/BASE,H=innerHeight/BASE;
+  let s=Math.min((W*.34)/Math.max(mx,1e-3),(H*.33)/Math.max(my,1e-3));
+  s=Math.min(s,pts.length?3.2:99);s=Math.max(s,.32);
+  return {c,s};
+}
+function flyTo(v,dur){
+  const a={c:VIEW.c.slice(),s:VIEW.s},b=v,gi=d3.geoInterpolate(a.c,b.c),dist=d3.geoDistance(a.c,b.c)*180/Math.PI;
+  const hop=Math.min(.55,dist/60)+(Math.abs(Math.log(b.s/a.s))>.4?.1:0);
+  FLYF={a,b,gi,hop,t0:performance.now(),dur:dur*1000};
+}
+function stepFly(){
+  if(!FLYF)return;const f=FLYF;let e=(performance.now()-f.t0)/f.dur;if(e>=1){VIEW={c:f.b.c,s:f.b.s};FLYF=null;return}
+  e=e<.5?2*e*e:1-Math.pow(-2*e+2,2)/2;
+  VIEW={c:f.gi(e),s:Math.exp(Math.log(f.a.s)*(1-e)+Math.log(f.b.s)*e)*(1-f.hop*Math.sin(Math.PI*e))};
+}
+function draw(){
+  if(!MAPOK)return;const r=devicePixelRatio||1;cx.setTransform(r,0,0,r,0,0);
+  const W=innerWidth,H=innerHeight,pj=proj(VIEW),path=d3.geoPath(pj,cx);
+  const g=cx.createRadialGradient(W*.5,H*.5,0,W*.5,H*.5,Math.max(W,H)*.7);g.addColorStop(0,"#13283a");g.addColorStop(1,"#060b10");
+  cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  cx.beginPath();path(d3.geoGraticule10());cx.strokeStyle="rgba(255,255,255,.05)";cx.lineWidth=1;cx.stroke();
+  cx.beginPath();for(const f of FEAT)path(f);cx.fillStyle="#6b6150";cx.fill();cx.strokeStyle="rgba(10,18,25,.9)";cx.lineWidth=.6;cx.stroke();
+  cx.font=`${Math.round(Math.max(13,BASE*.02))}px "Noto Sans","Segoe UI",sans-serif`;cx.textBaseline="middle";
+  const used=[];
+  for(const p of PTS){if(d3.geoDistance([p[1],p[2]],VIEW.c)>Math.PI*.8)continue;const q=pj([p[1],p[2]]);if(!q)continue;const[x,y]=q;
+    cx.beginPath();cx.arc(x,y,6,0,7);cx.fillStyle="#d9a441";cx.fill();cx.lineWidth=1.8;cx.strokeStyle="#fff";cx.stroke();
+    let ty=y;while(used.some(u=>Math.abs(u[0]-x)<150&&Math.abs(u[1]-ty)<20))ty+=20;used.push([x,ty]);
+    cx.lineWidth=3.5;cx.strokeStyle="rgba(0,0,0,.85)";cx.strokeText(p[0],x+11,ty);cx.fillStyle="#fff";cx.fillText(p[0],x+11,ty)}
+}
+function loop(){if(mapVis||FLYF){stepFly();draw()}requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+function showMap(c,dur){if(!MAPOK)return;PTS=c.pts||[];flyTo(fitView(PTS),Math.min(2.6,Math.max(1.2,dur*.45)));mapVis=true}
+function hideMap(){mapVis=false}
+function drawMini(c){
+  const m=$("mini");if(!MAPOK||!c||!c.pts||!c.pts.length){m.classList.remove("on");return}
+  const x=m.getContext("2d");x.setTransform(2,0,0,2,0,0);x.clearRect(0,0,150,120);
+  const pj=d3.geoAzimuthalEqualArea().rotate([-27,-33]).fitExtent([[4,4],[146,116]],{type:"MultiPoint",coordinates:[[-9,30],[60,30],[27,46],[27,14]]}),p=d3.geoPath(pj,x);
+  x.save();x.beginPath();x.rect(0,0,150,120);x.clip();
+  x.beginPath();for(const f of FEAT)p(f);x.fillStyle="rgba(240,232,215,.3)";x.fill();x.strokeStyle="rgba(0,0,0,.45)";x.lineWidth=.4;x.stroke();
+  for(const q of c.pts){const r=pj([q[1],q[2]]);if(!r||r[0]<0||r[0]>150||r[1]<0||r[1]>120)continue;x.beginPath();x.arc(r[0],r[1],3.2,0,7);x.fillStyle="#d9a441";x.fill();x.strokeStyle="#fff";x.lineWidth=1;x.stroke()}
+  x.restore();
+}
+
+/* ---------- σκηνές ---------- */
+function newLayer(html,cls){
+  const L=document.createElement("div");L.className="layer"+(cls?" "+cls:"");L.innerHTML=html;$("stage").appendChild(L);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>L.classList.add("on")));
+  const old=[...$("stage").querySelectorAll(".layer")].filter(x=>x!==L);
+  if(!cls)old.forEach(o=>o.classList.remove("on"));
+  setTimeout(()=>old.forEach(o=>o.remove()),1400);
+  return L;
+}
+const PRESETS=[{f:[1.00,0,0],t:[1.16,0,0]},{f:[1.30,9,0],t:[1.30,-9,0]},{f:[1.28,0,0],t:[1.55,0,-2]},{f:[1.30,0,8],t:[1.30,0,-8]},{f:[1.30,-9,0],t:[1.30,9,0]},{f:[1.55,0,0],t:[1.10,0,0]}];
+const tf=a=>`scale(${a[0]}) translate(${a[1]}%,${a[2]}%)`;
+function showStill(L,src,preset,dur){
+  const box=L.querySelector(".kb");box.innerHTML="";const img=new Image();img.alt="";img.src=src;
+  img.onload=()=>{let P=PRESETS[preset%PRESETS.length];if(img.naturalHeight>img.naturalWidth*1.05&&(preset===1||preset===4))P=PRESETS[3];
+    img.style.transform=tf(P.f);img.animate([{transform:tf(P.f)},{transform:tf(P.t)}],{duration:Math.max(1,dur)*1000,easing:"ease-in-out",fill:"forwards"});
+    if(!playing)document.getAnimations().forEach(a=>a.pause())};
+  img.onerror=()=>{box.innerHTML=slateHTML(L.dataset.d,L.dataset.t,L.dataset.p)};
+  box.appendChild(img);
+}
+const clipsOf=c=>(c.video&&c.video.clips)||[];
+const hasMap=c=>MAPOK&&MAPON()&&c.pts&&c.pts.length;
+function planShots(s){
+  const c=s.c,end=s.dur,sh=[],ims=IMGS(c),cls=clipsOf(c);let t=0;
+  if(hasMap(c)){const md=(!ims.length&&!cls.length)?end:(c.tr&&s.tim&&s.tim.length>2?Math.min(9,Math.max(3,s.tim[1])):3.5);sh.push({t0:0,t1:md,type:"map"});t=md}
+  for(const cl of cls){if(t>=end-2)break;const d=(cl.dur||8)*RATE;sh.push({t0:t,t1:Math.min(end,t+d),type:"clip",cl});t+=d}
+  if(t<end-1.5){
+    if(ims.length){
+      const T=(s.tim||[0]).slice(0,-1),cuts=[t];let last=t;
+      const split=(a,b)=>{const n=Math.ceil((b-a)/11);for(let k=1;k<n;k++)cuts.push(a+k*(b-a)/n)};
+      for(const st of T){if(st<=t+.5)continue;if(st-last>=7){if(st-last>14)split(last,st);cuts.push(st);last=st}}
+      if(end-last>14)split(last,end);cuts.sort((a,b)=>a-b);if(cuts.length>1&&end-cuts[cuts.length-1]<4)cuts.pop();
+      const seen={},order=[0,1,2,4,3,5];
+      cuts.forEach((t0,k)=>{const ii=k%ims.length;seen[ii]=(seen[ii]||0)+1;const pr=seen[ii]===1?(k%2?5:0):order[(seen[ii]+ii)%order.length];
+        sh.push({t0,t1:cuts[k+1]||end,type:"still",im:ims[ii],preset:pr})});
+    }else if(sh.length&&sh[sh.length-1].type==="map")sh[sh.length-1].t1=end;
+    else if(hasMap(c))sh.push({t0:t,t1:end,type:"map"});
+    else if(sh.length&&sh[sh.length-1].type==="clip")sh.push({t0:t,t1:end,type:"slate"});
+  }
+  if(!sh.length)sh.push({t0:0,t1:end,type:"slate"});
+  return sh;
+}
+function slateHTML(d,t,p){return `<div class="slate"><div class="k">${esc(d)}</div><h1 class="serif">${esc(t)}</h1><div class="rule"></div><h2>${esc(p)}</h2></div>`}
+function setChyron(s){
+  if(s&&s.k==="card"&&!s.c.intro){const c=s.c;$("chyron").querySelector(".d").textContent=c.d;$("chyron").querySelector(".t").textContent=c.t;$("chyron").querySelector(".p").textContent=c.place;$("chyron").classList.add("on")}
+  else $("chyron").classList.remove("on");
+}
+const jn=(...a)=>a.filter(Boolean).map(esc).join(" · ");
+function setCredit(im,clip){
+  const el=$("credit");
+  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${jn(clip.creator,clip.license,"Wikimedia Commons")}<br><span class="ai">${esc(clip.arx?"Αρχειακό φιλμ εποχής":clip.note)}</span>`;el.classList.add("on")}
+  else if(im){el.innerHTML=`${esc(im.caption)}<br>${jn(im.creator,im.license,"Wikimedia Commons")}`;el.classList.add("on")}
+  else if(im===0){el.innerHTML="Χάρτης: Natural Earth (κοινό κτήμα) · σημερινά σύνορα";el.classList.add("on")}
+  else el.classList.remove("on");
+}
+function showShot(s,k,t){
+  const sh=s.shots[k],c=s.c;s.shotK=k;
+  if(sh.type==="map"){newLayer("");if(!mapVis||k===0)showMap(c,sh.t1-sh.t0);setCredit(0);$("mini").classList.remove("on");return}
+  hideMap();drawMini(c);$("mini").classList.toggle("on",!!hasMap(c));
+  if(sh.type==="slate"){newLayer(slateHTML(c.d,c.t,c.place),"solid");setCredit(null);return}
+  if(sh.type==="clip"){
+    const bg=c.img&&!sh.cl.arx?`<div class="bg" style="background-image:url('${SRC(c.img)}')"></div>`:"";
+    const L=newLayer(`${bg}<div class="kb"></div><div class="grain"></div>`,"solid");
+    const v=document.createElement("video");v.muted=true;v.playsInline=true;v.src=sh.cl.file;L.querySelector(".kb").appendChild(v);
+    if(playing)v.play().catch(()=>{});setCredit(null,sh.cl);return}
+  const L=newLayer(`<div class="bg" style="background-image:url('${SRC(sh.im)}')"></div><div class="kb"></div><div class="grain"></div>`,"solid");
+  L.dataset.d=c.d;L.dataset.t=c.t;L.dataset.p=c.place;
+  showStill(L,SRC(sh.im),sh.preset,(sh.t1-t)/RATE+1.3);setCredit(sh.im);
+}
+function render(i){
+  const s=SC[i];setChyron(s);setCredit(null);$("subs").innerHTML="";hideMap();$("mini").classList.remove("on");
+  if(s.k==="title"){newLayer(`<div class="slate"><div class="k">Η ιστορία της Μέσης Ανατολής · ${esc(LAB())}</div><h1 class="serif">${esc(M.title)}</h1><div class="rule"></div><h2>${esc(M.years)}</h2></div>`,"solid");return}
+  if(s.k==="intro"){newLayer(`<div class="slate"><div class="k">${esc(LAB())} · ${esc(M.years)}</div><h1 class="serif">${esc(M.title)}</h1></div>`,"solid");return}
+  if(s.k==="chapter"){newLayer(`<div class="slate"><div class="k">Κεφάλαιο ${esc(s.ch.n)}</div><h1 class="serif">${esc(s.ch.t)}</h1><div class="rule"></div><h2>${esc(s.ch.r)}</h2></div>`,"solid");return}
+  if(s.k==="quote"){newLayer(`<div class="slate"><blockquote class="serif">${esc(s.q.text)}</blockquote><cite>${esc(s.q.src)}</cite></div>`,"solid");return}
+  if(s.k==="credits"){const L=newLayer(`<div class="slate" style="justify-content:flex-start;padding:0"><div id="credits">${creditsHTML()}</div></div>`,"solid");const cr=L.querySelector("#credits");
+    setTimeout(()=>{const h=cr.scrollHeight+window.innerHeight;cr.animate([{transform:"translateY(0)"},{transform:`translateY(${-h}px)`}],{duration:(s.dur-1)*1000,easing:"linear",fill:"forwards"})},50);return}
+  const c=s.c;
+  if(c.intro){newLayer(slateHTML(c.d,c.t,c.place),"solid");return}
+  s.shots=planShots(s);s.shotK=-1;
+}
+function creditsHTML(){
+  let h=`<h3>Η ιστορία της Μέσης Ανατολής</h3><p class="serif" style="font-size:clamp(20px,2.4vw,32px)">${esc(LAB())} · ${esc(M.title)}</p><p class="s">${esc(M.years)}</p>`;
+  h+=`<h3>Πηγές</h3>`+M.sources.map(x=>`<p>${esc(x)}</p>`).join("");
+  h+=`<h3>Εικόνες (Wikimedia Commons)</h3>`+[...new Map(M.cards.flatMap(c=>IMGS(c)).map(im=>[im.commons,im])).values()].map(im=>`<p>${esc(im.caption)}<br><span class="s">${jn(im.creator,im.license,im.commons)}</span></p>`).join("");
+  const ax=[...new Map(M.cards.flatMap(c=>clipsOf(c)).filter(x=>x.arx).map(x=>[x.file,x])).values()];
+  if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${jn(x.creator,x.license)}</span></p>`).join("");
+  h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη (Gemini, Google Veo) από τις φωτογραφίες εποχής· δεν είναι αρχειακό φιλμ.</p>`;
+  if(MAPON())h+=`<h3>Χάρτης</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · σημερινά σύνορα</p>`;
+  h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Το διαδραστικό επεισόδιο, με χάρτη και γραμμή χρόνου, βρίσκεται στον ιστότοπο${M.label?"":" (Επεισόδιο "+M.ep+")"}.</p>`;
+  return h;
+}
+
+/* ---------- playback ---------- */
+function subsAt(s,t){
+  if(!s.sent||!s.tim)return "";
+  let k=0;for(let j=0;j<s.sent.length;j++)if(t>=s.tim[j]-0.05)k=j;
+  return s.sent[k]||"";
+}
+let lastSub="";
+function tick(){
+  if(cur>=0){
+  const s=SC[cur];const t=s.au?Math.max(0,audio.currentTime-(s.off||0)):(playing?(performance.now()-sceneT0)/1000:pausedAt);
+  const sub=s.au?subsAt(s,t):"";
+  if(sub!==lastSub){lastSub=sub;$("subs").innerHTML=sub?`<span>${esc(sub)}</span>`:""}
+  const g=s.e0+Math.min(s.au?t/RATE:t,s.ed);
+  $("prog").querySelector(".fill").style.width=(100*g/total())+"%";
+  $("time").textContent=fmt(g)+" / "+fmt(total());
+  if(s.k==="card"&&s.shots&&s.shots.length){let k=0;for(let j=0;j<s.shots.length;j++)if(t>=s.shots[j].t0)k=j;if(k!==s.shotK)showShot(s,k,t)}
+  if(playing&&!s.au&&t>=s.dur)next();
+  }
+  requestAnimationFrame(tick);
+}
+function go(i,offset=0){
+  if(i<0)i=0;if(i>=SC.length){stop();return}
+  cur=i;const s=SC[i];audio.pause();render(i);lastSub="\u0000";
+  {let c=-1;for(let j=0;j<=i;j++)if(SC[j].k==="card")c=j;if(c<0)for(let j=i;j<SC.length;j++)if(SC[j].k==="card"){c=j;break}if(c>=0)$("vch").value=String(c)}
+  if(s.au){audio.src=s.au;audio.currentTime=(s.off||0)+offset;audio.playbackRate=RATE;if(playing)audio.play().catch(()=>{})}
+  sceneT0=performance.now()-offset*1000;pausedAt=offset;
+}
+audio.addEventListener("error",()=>{const s=SC[cur];if(s&&s.au){s.au=null;sceneT0=performance.now()}});
+audio.addEventListener("ended",()=>{if(playing)setTimeout(()=>{if(playing&&SC[cur].au)next()},GAP*1000)});
+function next(){go(cur+1)}
+function prev(){go(cur-1)}
+function setPlaying(p){
+  playing=p;$("bPlay").textContent=p?"❚❚":"▶";
+  const s=SC[cur];if(!s)return;
+  if(s.au){p?audio.play().catch(()=>{}):audio.pause()}
+  else{if(p)sceneT0=performance.now()-pausedAt*1000;else pausedAt=(performance.now()-sceneT0)/1000}
+  document.querySelectorAll("#stage video").forEach(v=>p?v.play().catch(()=>{}):v.pause());
+  document.getAnimations().forEach(a=>p?a.play():a.pause());
+}
+function stop(){setPlaying(false)}
+function seekFrac(f){const g=f*total();let i=SC.findIndex(s=>g<s.e0+s.ed);if(i<0)i=SC.length-1;go(i,SC[i].au?Math.max(0,(g-SC[i].e0)*RATE):0)}
+function marks(){
+  const P=$("prog");P.querySelectorAll(".mk").forEach(x=>x.remove());
+  SC.forEach(s=>{if(s.k==="chapter"){const m=document.createElement("div");m.className="mk";m.style.left=(100*s.e0/total())+"%";m.innerHTML=`<b>${esc(s.ch.n)}</b>`;P.appendChild(m)}});
+}
+function start(l){
+  LVL=l;SC=build(l);retime();$("start").remove();$("bar").hidden=false;marks();
+  {let h="",open=false;SC.forEach((s,j)=>{if(s.k==="chapter"){if(open)h+="</optgroup>";h+=`<optgroup label="${esc((/^Ε/.test(s.ch.n)?"":"Κεφ. ")+s.ch.n+" · "+s.ch.t)}">`;open=true}else if(s.k==="card"&&!s.c.intro)h+=`<option value="${j}">${esc(s.c.d)} · ${esc(s.c.t)}</option>`;else if(s.k==="card")h+=`<option value="${j}">▸ ${esc(s.c.t)}</option>`});if(open)h+="</optgroup>";$("vch").innerHTML=h}
+  if(M.regions&&M.regions.length){$("vreg").hidden=false;$("vreg").innerHTML=M.regions.map(([c,n])=>`<option value="${c}"${c===M.code?" selected":""}>${esc(n)}</option>`).join("")}
+  try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
+  playing=true;go(0);
+}
+document.querySelectorAll("#start button").forEach(b=>b.onclick=()=>start(b.dataset.lvl));
+$("vrate").onchange=e=>{RATE=+e.target.value;audio.playbackRate=RATE;if(SC.length){retime();marks();const s=SC[cur];if(s&&s.k==="card"&&s.shots){s.shots=planShots(s);s.shotK=-1}}};
+$("vch").onchange=e=>{go(+e.target.value);e.target.blur()};
+$("vreg").onchange=e=>{location.href=(M.regbase||"../Ntokimanter_Perioxi_")+e.target.value+(M.regsuf||"/index.html")};
+$("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;$("bPrev").onclick=prev;
+$("bSubs").onclick=()=>{subsOn=!subsOn;$("subs").classList.toggle("off",!subsOn);$("bSubs").setAttribute("aria-pressed",subsOn)};
+$("bFull").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
+$("prog").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)};
+document.addEventListener("keydown",e=>{if(!SC.length)return;
+  if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();
+  else if(e.key==="f"||e.key==="F")$("bFull").click();else if(e.key==="y"||e.key==="Y"||e.key==="υ"||e.key==="Υ")$("bSubs").click()});
+let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
+{const q=new URLSearchParams(location.search).get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
+requestAnimationFrame(tick);
+load().then(initMap).catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα του επεισοδίου ("+e.message+").";});
+</script>
+</body>
+</html>

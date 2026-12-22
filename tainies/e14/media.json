@@ -1,0 +1,1018 @@
+{
+ "ep": 14,
+ "title": "Ο «αραβικός ψυχρός πόλεμος» και το 1967",
+ "years": "1958–1970",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1958–1963",
+   "t": "Η διάσπαση του αραβικού κόσμου"
+  },
+  {
+   "n": "II",
+   "r": "1964–1966",
+   "t": "Σύνοδοι, PLO, Φατάχ"
+  },
+  {
+   "n": "III",
+   "r": "1967–1970",
+   "t": "Το 1967 και μετά"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "1958–1963",
+   "t": "Ο Κασέμ ανάμεσα σε εθνικιστές και κομμουνιστές",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Abd al-Karim Qasim 5.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Ο Αμπντ αλ-Καρίμ Κασέμ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Abd_al-Karim_Qasim_5.jpg"
+   },
+   "more": [
+    {
+     "commons": "Abd al-Karim Qasim & Abd al-Salam A'ref.jpg",
+     "file": "img/b01_2.jpg",
+     "caption": "Ο Κασέμ με τον Αμπντ αλ-Σαλάμ Αρέφ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Abd_al-Karim_Qasim_&_Abd_al-Salam_A'ref.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1960–1961",
+   "t": "Το πραξικόπημα του 1960 στην Τουρκία",
+   "place": "Άγκυρα",
+   "img": {
+    "commons": "Cemal Gürsel (1960).jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο στρατηγός Τζεμάλ Γκιουρσέλ, 1960",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Cemal_Gürsel_(1960).jpg"
+   },
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "Σεπτέμβριος 1960",
+   "t": "Ο ΟΠΕΚ",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Juan Pablo Pérez Alfonzo (1964).jpg",
+    "file": "img/b03.jpg",
+    "caption": "Ο Βενεζουελάνος Πέρες Αλφόνσο, συνιδρυτής του ΟΠΕΚ, 1964",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Juan_Pablo_Pérez_Alfonzo_(1964).jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "ara",
+    "irn"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1961",
+   "t": "Ανεξάρτητο Κουβέιτ και η ιρακινή διεκδίκηση",
+   "place": "Κουβέιτ",
+   "img": {
+    "commons": "Signing of Kuwait independence agreement, 1961.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Η υπογραφή της ανεξαρτησίας του Κουβέιτ, 1961",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Signing_of_Kuwait_independence_agreement,_1961.jpg"
+   },
+   "pts": [
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "ara",
+    "irq"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "Ιούλιος 1961–1962",
+   "t": "Ο αραβικός σοσιαλισμός του Νάσερ",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "President Nasser, 1962.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο πρόεδρος Νάσερ, 1962",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Nasser,_1962.jpg"
+   },
+   "more": [
+    {
+     "commons": "Gagarin and Nasser and Sadat in Cairo Egypt 01-02-1962.jpg",
+     "file": "img/b05_2.jpg",
+     "caption": "Ο Γκαγκάριν με τον Νάσερ και τον Σαντάτ στο Κάιρο, 02/1962",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Gagarin_and_Nasser_and_Sadat_in_Cairo_Egypt_01-02-1962.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "Σεπτέμβριος 1961",
+   "t": "Η Συρία αποχωρεί από την Ηνωμένη Αραβική Δημοκρατία",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "Nazim al-Kudsi.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Ο Νάζιμ αλ-Κούντσι, πρόεδρος της Συρίας μετά την απόσχιση",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Nazim_al-Kudsi.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev",
+    "egy"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "Ιούλιος 1962",
+   "t": "Η ανεξαρτησία της Αλγερίας",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "Ben Bella, Bestanddeelnr 913-1763.jpg",
+    "file": "img/b07.jpg",
+    "caption": "Ο Αχμέτ Μπεν Μπελά",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ben_Bella,_Bestanddeelnr_913-1763.jpg"
+   },
+   "more": [
+    {
+     "commons": "Nasser and Ben Bella.jpg",
+     "file": "img/b07_2.jpg",
+     "caption": "Ο Νάσερ με τον Μπεν Μπελά",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Ben_Bella.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "Σεπτέμβριος 1962–1967",
+   "t": "Η επανάσταση στην Υεμένη και η αιγυπτιακή επέμβαση",
+   "place": "Σαναά",
+   "img": {
+    "commons": "North Yemen royalist camp during civil war, 1962.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Στρατόπεδο των βασιλοφρόνων στη Βόρεια Υεμένη, 1962",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:North_Yemen_royalist_camp_during_civil_war,_1962.jpg"
+   },
+   "more": [
+    {
+     "commons": "Royalist camp in North Yemen war 1962.jpg",
+     "file": "img/b08_2.jpg",
+     "caption": "Βασιλόφρονες στη Βόρεια Υεμένη, 1962",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Royalist_camp_in_North_Yemen_war_1962.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara",
+    "egy"
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 0,
+   "d": "Φεβρουάριος–Νοέμβριος 1963",
+   "t": "Το Μπάαθ στην εξουσία σε Ιράκ και Συρία",
+   "place": "Βαγδάτη και Δαμασκός",
+   "img": {
+    "commons": "President Abd al-Salam Arif 1964.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Ο πρόεδρος Αμπντ αλ-Σαλάμ Αρέφ, 1964",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Abd_al-Salam_Arif_1964.jpg"
+   },
+   "more": [
+    {
+     "commons": "Michel Aflaq, 1960s.jpg",
+     "file": "img/b09_2.jpg",
+     "caption": "Ο Μισέλ Αφλάκ, ιδρυτής του Μπάαθ, δεκαετία 1960",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Michel_Aflaq,_1960s.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "lev"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 0,
+   "d": "Ιανουάριος 1963",
+   "t": "Η Λευκή Επανάσταση του σάχη",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Iranian women voting during White Revolution.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Ιρανές ψηφίζουν στη Λευκή Επανάσταση, 1963",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Iranian_women_voting_during_White_Revolution.jpg"
+   },
+   "more": [
+    {
+     "commons": "The annual celebration of the White Revolution in front of the Iranian Senate.jpg",
+     "file": "img/b10_2.jpg",
+     "caption": "Γιορτή της Λευκής Επανάστασης μπροστά στη Γερουσία",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:The_annual_celebration_of_the_White_Revolution_in_front_of_the_Iranian_Senate.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b11",
+   "ch": 0,
+   "d": "1963–1964",
+   "t": "Ο Χομεϊνί και η εξορία του",
+   "place": "Κομ",
+   "img": {
+    "commons": "Ruhollah Khomeini speaking to his followers against capitulation day 1964.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Ο Χομεϊνί μιλά κατά των «συνθηκολογήσεων», 1964",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_speaking_to_his_followers_against_capitulation_day_1964.jpg"
+   },
+   "more": [
+    {
+     "commons": "Ruhollah Khomeini 1964 portrait.jpg",
+     "file": "img/b11_2.jpg",
+     "caption": "Ο Ρουχολάχ Χομεϊνί, 1964",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_1964_portrait.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "Ιανουάριος–Μάιος 1964",
+   "t": "Οι αραβικές σύνοδοι και η ίδρυση της PLO",
+   "place": "Κάιρο και Ιερουσαλήμ",
+   "img": {
+    "commons": "Ahmad Shukeiri cropped.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Ο Αχμάντ Σουκέιρι, πρώτος πρόεδρος της PLO",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmad_Shukeiri_cropped.jpg"
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Νοέμβριος 1964",
+   "t": "Ο βασιλιάς Φαϊζάλ της Σαουδικής Αραβίας",
+   "place": "Ριάντ",
+   "img": {
+    "commons": "King Faisal Saudi Arabia Pakistan Islamabad banquet April 1966.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Ο βασιλιάς Φαϊζάλ, Απρίλιος 1966",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Faisal_Saudi_Arabia_Pakistan_Islamabad_banquet_April_1966.jpg"
+   },
+   "more": [
+    {
+     "commons": "King Faisal of Saudi Arabia on on arrival ceremony welcoming 05-27-1971 (cropped).jpg",
+     "file": "img/b13_2.jpg",
+     "caption": "Ο βασιλιάς Φαϊζάλ, 27/05/1971",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Faisal_of_Saudi_Arabia_on_on_arrival_ceremony_welcoming_05-27-1971_(cropped).jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1 Ιανουαρίου 1965",
+   "t": "Οι επιδρομές της Φατάχ",
+   "place": "Γάζα",
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1965",
+   "t": "Ο Μπουμεντιέν στην Αλγερία",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "Houari Boumediene's Portrait.jpg",
+    "file": "img/b15.jpg",
+    "caption": "Ο Χουαρί Μπουμεντιέν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Houari_Boumediene's_Portrait.jpg"
+   },
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "Φεβρουάριος 1966",
+   "t": "Το νέο Μπάαθ στη Συρία",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "General Salah Jadid.jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο στρατηγός Σαλάχ Τζαντίντ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:General_Salah_Jadid.jpg"
+   },
+   "more": [
+    {
+     "commons": "Portrait of Lieutenant General of the Syrian Air Force Hafez al-Assad, 1966–67.jpg",
+     "file": "img/b16_2.jpg",
+     "caption": "Ο Χαφέζ αλ-Άσαντ, διοικητής της αεροπορίας, 1966–67",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lieutenant_General_of_the_Syrian_Air_Force_Hafez_al-Assad,_1966–67.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "Νοέμβριος 1966",
+   "t": "Η επιδρομή στο Σάμου",
+   "place": "Χεβρώνα",
+   "img": {
+    "commons": "Samu Incident.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Το χωριό Σάμου μετά την επιδρομή, Νοέμβριος 1966",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Samu_Incident.jpg"
+   },
+   "pts": [
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 2,
+   "d": "Απρίλιος–Μάιος 1967",
+   "t": "Η κρίση του Μαΐου 1967",
+   "place": "Σαρμ ελ-Σέιχ",
+   "pts": [
+    [
+     "Σαρμ ελ-Σέιχ",
+     34.33,
+     27.92
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 2,
+   "d": "5–10 Ιουνίου 1967",
+   "t": "Ο Πόλεμος των Έξι Ημερών",
+   "place": "Ιερουσαλήμ, Σινά, Γολάν",
+   "img": {
+    "commons": "Six Day War. Army chief chaplain rabbi Shlomo Goren, who is surrounded by IDF soldiers, blows the shofar in front of the western wall in Jerusalem. June 1967. D327-043.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Ο ραβίνος Γκόρεν στο Τείχος των Δακρύων, Ιούνιος 1967",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren,_who_is_surrounded_by_IDF_soldiers,_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg"
+   },
+   "more": [
+    {
+     "commons": "Six Day War. Israeli troops rolling into Rafa. June 1967. D326-032.jpg",
+     "file": "img/b19_2.jpg",
+     "caption": "Ισραηλινά τανκς στη Ράφα, Ιούνιος 1967",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ],
+    [
+     "Γολάν",
+     35.75,
+     33.0
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal",
+    "egy",
+    "lev"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 2,
+   "d": "Αύγουστος–Σεπτέμβριος 1967",
+   "t": "Η σύνοδος του Χαρτούμ",
+   "place": "Χαρτούμ",
+   "img": {
+    "commons": "Khartoum Arab Summit, 1967.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Η αραβική σύνοδος του Χαρτούμ, 1967",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Khartoum_Arab_Summit,_1967.jpg"
+   },
+   "pts": [
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "ara"
+   ]
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "22 Νοεμβρίου 1967",
+   "t": "Το Ψήφισμα 242",
+   "place": "Νέα Υόρκη",
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "29 Νοεμβρίου 1967",
+   "t": "Οι Βρετανοί φεύγουν από το Άντεν",
+   "place": "Άντεν",
+   "img": {
+    "commons": "Children look curiously at British peacekeepers in Aden in 1967.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Παιδιά κοιτάζουν Βρετανούς στρατιώτες στο Άντεν, 1967",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Children_look_curiously_at_British_peacekeepers_in_Aden_in_1967.jpg"
+   },
+   "more": [
+    {
+     "commons": "British armoured vehicle on the streets of Aden, 1967.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Βρετανικό τεθωρακισμένο στο Άντεν, 1967",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:British_armoured_vehicle_on_the_streets_of_Aden,_1967.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "Μάρτιος 1968",
+   "t": "Καράμε",
+   "place": "Καράμε",
+   "img": {
+    "commons": "King Hussein - Battle of Karameh.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο βασιλιάς Χουσεΐν στο Καράμε, 1968",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_-_Battle_of_Karameh.jpg"
+   },
+   "pts": [
+    [
+     "Καράμε",
+     35.58,
+     31.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "Ιούλιος 1968",
+   "t": "Το Μπάαθ ξανά στην εξουσία στο Ιράκ",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Ahmed al-Bakr.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Ο Αχμάντ Χασάν αλ-Μπακρ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ahmed_al-Bakr.jpg"
+   },
+   "more": [
+    {
+     "commons": "Al Bakr and Abdel Nasser 1963.jpg",
+     "file": "img/b24_2.jpg",
+     "caption": "Ο αλ-Μπακρ με τον Νάσερ, 1963",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Al_Bakr_and_Abdel_Nasser_1963.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "1968–1971",
+   "t": "Η Βρετανία αποσύρεται από τον Κόλπο",
+   "place": "Άμπου Ντάμπι και Μπαχρέιν",
+   "img": {
+    "commons": "Federation of Arab Emirates Locator map.png",
+    "file": "img/b25.png",
+    "caption": "Χάρτης: η ομοσπονδία των εμιράτων του Κόλπου",
+    "creator": "",
+    "kind": "χάρτης",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Federation_of_Arab_Emirates_Locator_map.png"
+   },
+   "pts": [
+    [
+     "Άμπου Ντάμπι",
+     54.37,
+     24.45
+    ],
+    [
+     "Μπαχρέιν",
+     50.55,
+     26.07
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "Φεβρουάριος 1969",
+   "t": "Ο Αραφάτ επικεφαλής της PLO",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Salah Jadid and Yasser Arafat, 1969.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο Σαλάχ Τζαντίντ με τον Γιασέρ Αραφάτ, 1969",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Salah_Jadid_and_Yasser_Arafat,_1969.jpg"
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "Μάρτιος 1969–Αύγουστος 1970",
+   "t": "Ο Πόλεμος της Φθοράς",
+   "place": "Σουέζ",
+   "img": {
+    "commons": "Suez Canal 997009324824105171.jpg",
+    "file": "img/b27.jpg",
+    "caption": "Η διώρυγα του Σουέζ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_997009324824105171.jpg"
+   },
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "1 Σεπτεμβρίου 1969",
+   "t": "Ο Καντάφι στη Λιβύη",
+   "place": "Τρίπολη",
+   "img": {
+    "commons": "Nasser and Gaddafi, 1969.jpg",
+    "file": "img/b28.jpg",
+    "caption": "Ο Νάσερ με τον Καντάφι, 1969",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Gaddafi,_1969.jpg"
+   },
+   "more": [
+    {
+     "commons": "Nimeiry, Nasser and Gaddafi, 1969.jpg",
+     "file": "img/b28_2.jpg",
+     "caption": "Ο Νουμέιρι, ο Νάσερ και ο Καντάφι, 1969",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Nimeiry,_Nasser_and_Gaddafi,_1969.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "Σεπτέμβριος 1970",
+   "t": "Ο Μαύρος Σεπτέμβρης",
+   "place": "Αμμάν",
+   "img": {
+    "commons": "PFLP patrol in Amman, Jordan, 12 June 1970.png",
+    "file": "img/b29.png",
+    "caption": "Περίπολος του PFLP στο Αμμάν, 12/06/1970",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:PFLP_patrol_in_Amman,_Jordan,_12_June_1970.png"
+   },
+   "more": [
+    {
+     "commons": "Amman downtown 1970.jpg",
+     "file": "img/b29_2.jpg",
+     "caption": "Το κέντρο του Αμμάν, 1970",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Amman_downtown_1970.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b30",
+   "ch": 2,
+   "d": "Σεπτέμβριος 1970",
+   "t": "Επίλογος: ο θάνατος του Νάσερ",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Nasser's Funeral Procession.png",
+    "file": "img/b30.png",
+    "caption": "Η κηδεία του Νάσερ, Οκτώβριος 1970",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Nasser's_Funeral_Procession.png"
+   },
+   "more": [
+    {
+     "commons": "Yasser Arafat at the funeral of Gamal Abdel Nasser, 1970.jpg",
+     "file": "img/b30_2.jpg",
+     "caption": "Ο Αραφάτ στην κηδεία του Νάσερ, 1970",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat_at_the_funeral_of_Gamal_Abdel_Nasser,_1970.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "lev"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}

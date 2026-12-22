@@ -1,0 +1,791 @@
+{
+ "ep": 15,
+ "title": "Από τον Οκτώβριο του 1973 στο Καμπ Ντέιβιντ και το Ιράν",
+ "years": "1970–1979",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1970–1973",
+   "t": "Σαντάτ, Άσαντ και ο πόλεμος του Οκτωβρίου"
+  },
+  {
+   "n": "II",
+   "r": "1974–1977",
+   "t": "Μετά τον πόλεμο: διπλωματία, πετρέλαιο, Λίβανος"
+  },
+  {
+   "n": "III",
+   "r": "1978–1979",
+   "t": "Καμπ Ντέιβιντ και η Ιρανική Επανάσταση"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "1970–1971",
+   "t": "Ο Σαντάτ και ο Άσαντ στην εξουσία",
+   "place": "Κάιρο και Δαμασκός",
+   "img": {
+    "commons": "President Anwar Sadat.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Ο πρόεδρος Ανουάρ Σαντάτ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Anwar_Sadat.jpg"
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev"
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "1971",
+   "t": "Οι Βρετανοί φεύγουν από τον Κόλπο· τα Ηνωμένα Αραβικά Εμιράτα",
+   "place": "Άμπου Ντάμπι",
+   "img": {
+    "commons": "Sheikh Zayed signing the Federation Agreement.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο σεΐχης Ζαγίντ υπογράφει τη συμφωνία της ομοσπονδίας, 1971",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_signing_the_Federation_Agreement.jpg"
+   },
+   "pts": [
+    [
+     "Άμπου Ντάμπι",
+     54.37,
+     24.45
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "Ιούλιος 1972",
+   "t": "Ο Σαντάτ απομακρύνει τους Σοβιετικούς συμβούλους",
+   "place": "Κάιρο",
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "Σεπτέμβριος 1972",
+   "t": "Η επίθεση στο Μόναχο",
+   "place": "Μόναχο",
+   "pts": [
+    [
+     "Μόναχο",
+     11.58,
+     48.14
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "6–25 Οκτωβρίου 1973",
+   "t": "Ο πόλεμος του Οκτωβρίου (Γιομ Κιπούρ)",
+   "place": "Σουέζ και Γολάν",
+   "img": {
+    "commons": "Hafez Assad in a trench on the Golan heights during Yom Kippur War, 1973.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Άσαντ σε χαράκωμα στο Γκολάν, 1973",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hafez_Assad_in_a_trench_on_the_Golan_heights_during_Yom_Kippur_War,_1973.jpg"
+   },
+   "more": [
+    {
+     "commons": "Yom Kippur War. XXXVII.jpg",
+     "file": "img/b05_2.jpg",
+     "caption": "Ισραηλινοί στρατηγοί πάνω από χάρτη, πόλεμος του Οκτωβρίου 1973",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Yom_Kippur_War._XXXVII.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Γολάν",
+     35.75,
+     33.0
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev",
+    "pal"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "Οκτώβριος 1973–Μάρτιος 1974",
+   "t": "Το πετρελαϊκό εμπάργκο",
+   "place": "Ριάντ",
+   "img": {
+    "commons": "GASOLINE SHORTAGE - NARA - 548053.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Έλλειψη βενζίνης στις ΗΠΑ, 1973–74",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:GASOLINE_SHORTAGE_-_NARA_-_548053.jpg"
+   },
+   "more": [
+    {
+     "commons": "One of Many Service Stations in the Portland Area Carrying Signs Reflecting the Gasoline Shortage 06-1973 (4271651983).jpg",
+     "file": "img/b06_2.jpg",
+     "caption": "Πρατήριο με πινακίδες για την έλλειψη βενζίνης, 1973",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:One_of_Many_Service_Stations_in_the_Portland_Area_Carrying_Signs_Reflecting_the_Gasoline_Shortage_06-1973_(4271651983).jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 1,
+   "d": "Ιανουάριος 1974–Μάιος 1974",
+   "t": "Ο Κίσινγκερ και οι συμφωνίες απεμπλοκής",
+   "place": "Γενεύη και Ιερουσαλήμ",
+   "img": {
+    "commons": "US Secretary of State Henry Kissinger arrived in Israel after speaking with Syrian President Assad to discuss the Peace agreements with Syria with the Israeli government (FL45755675).jpg",
+    "file": "img/b07.jpg",
+    "caption": "Ο Κίσινγκερ φτάνει στο Ισραήλ από τη Δαμασκό, 1974",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:US_Secretary_of_State_Henry_Kissinger_arrived_in_Israel_after_speaking_with_Syrian_President_Assad_to_discuss_the_Peace_agreements_with_Syria_with_the_Israeli_government_(FL45755675).jpg"
+   },
+   "pts": [
+    [
+     "Γενεύη",
+     6.14,
+     46.2
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "lev"
+   ]
+  },
+  {
+   "id": "b08",
+   "ch": 1,
+   "d": "1974–1977",
+   "t": "Η «ινφιτάχ» και οι ταραχές του ψωμιού",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "A-scene-during-the-Egyptian-Peoples-Assembly-in-Cairo-1977-352030009514.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Η αιγυπτιακή Λαϊκή Συνέλευση, 1977",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:A-scene-during-the-Egyptian-Peoples-Assembly-in-Cairo-1977-352030009514.jpg"
+   },
+   "more": [
+    {
+     "commons": "1977 Cairo riots and fires.jpg",
+     "file": "img/b08_2.jpg",
+     "caption": "Διαδηλωτές στο Κάιρο, ταραχές του ψωμιού, Ιανουάριος 1977",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:1977_Cairo_riots_and_fires.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 1,
+   "d": "Οκτώβριος–Νοέμβριος 1974",
+   "t": "Ραμπάτ: η PLO «μόνος νόμιμος εκπρόσωπος»· ο Αραφάτ στον ΟΗΕ",
+   "place": "Ραμπάτ και Νέα Υόρκη",
+   "img": {
+    "commons": "Arafat-ONU-1974.png",
+    "file": "img/b09.png",
+    "caption": "Ο Αραφάτ στη Γενική Συνέλευση του ΟΗΕ, 13/11/1974",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Arafat-ONU-1974.png"
+   },
+   "more": [
+    {
+     "commons": "Yasser Arafat, ds.03056.jpg",
+     "file": "img/b09_2.jpg",
+     "caption": "Ο Γιασέρ Αραφάτ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat,_ds.03056.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 1,
+   "d": "Μάρτιος 1975",
+   "t": "Η δολοφονία του βασιλιά Φαϊζάλ",
+   "place": "Ριάντ",
+   "img": {
+    "commons": "King Faisal of Saudi Arabia on on arrival ceremony welcoming 05-27-1971 (cropped).jpg",
+    "file": "img/b10.jpg",
+    "caption": "Ο βασιλιάς Φαϊζάλ, 27/05/1971",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:King_Faisal_of_Saudi_Arabia_on_on_arrival_ceremony_welcoming_05-27-1971_(cropped).jpg"
+   },
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "Μάρτιος 1975",
+   "t": "Η συμφωνία του Αλγερίου: Ιράν, Ιράκ και οι Κούρδοι",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "1975 Algiers Agreement.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Ο σάχης, ο Μπουμεντιέν και ο Σαντάμ στο Αλγέρι, 1975",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:1975_Algiers_Agreement.jpg"
+   },
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "irn"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "Απρίλιος 1975–1976",
+   "t": "Ο εμφύλιος του Λιβάνου ξεσπά",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "A group of Lebanese Arab Army soldiers.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Στρατιώτες του Αραβικού Στρατού του Λιβάνου, 1976",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:A_group_of_Lebanese_Arab_Army_soldiers.jpg"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Σεπτέμβριος 1975",
+   "t": "Η δεύτερη συμφωνία του Σινά",
+   "place": "Σινά",
+   "img": {
+    "commons": "President Gerald R. Ford Making Telephone Calls to Secretary of State Henry Kissinger, Prime Minister of Israel Yitzhak Rabin, and President of Egypt Anwar Sadat from Camp David - NARA - 45644357.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Ο Φορντ τηλεφωνεί σε Κίσινγκερ, Ράμπιν και Σαντάτ, 1975",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Making_Telephone_Calls_to_Secretary_of_State_Henry_Kissinger,_Prime_Minister_of_Israel_Yitzhak_Rabin,_and_President_of_Egypt_Anwar_Sadat_from_Camp_David_-_NARA_-_45644357.jpg"
+   },
+   "pts": [
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "1975–1979",
+   "t": "Η Δυτική Σαχάρα και το Πολισάριο",
+   "place": "Ελ Αγιούν",
+   "img": {
+    "commons": "Green March 1975.jpg",
+    "file": "img/b14.jpg",
+    "caption": "Η Πράσινη Πορεία, Νοέμβριος 1975",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Green_March_1975.jpg"
+   },
+   "more": [
+    {
+     "commons": "Grüner Marsch Karte.png",
+     "file": "img/b14_2.png",
+     "caption": "Χάρτης της Πράσινης Πορείας",
+     "creator": "",
+     "kind": "χάρτης",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Grüner_Marsch_Karte.png"
+    }
+   ],
+   "pts": [
+    [
+     "Ελ Αγιούν",
+     -13.2,
+     27.15
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "Ιούνιος–Οκτώβριος 1976",
+   "t": "Ο συριακός στρατός μπαίνει στον Λίβανο",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Syrian army military trucks enter Lebanon, 1976.gif",
+    "file": "img/b15.gif",
+    "caption": "Συριακά στρατιωτικά οχήματα μπαίνουν στον Λίβανο, 1976",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Syrian_army_military_trucks_enter_Lebanon,_1976.gif"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "1973–1977",
+   "t": "Ο σάχης στην κορυφή: πετρέλαιο, δαπάνες, δυσαρέσκεια",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Mohammad-Reza Shah Pahlavi and the Royal Family at Persian Senate, Tehran, 1975..jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο σάχης με τη βασιλική οικογένεια στη Γερουσία, 1975",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohammad-Reza_Shah_Pahlavi_and_the_Royal_Family_at_Persian_Senate,_Tehran,_1975..jpg"
+   },
+   "more": [
+    {
+     "commons": "Queen Farah of Persia Egyption President Anwar Sadat Mohammad Reza Shah Pahlavi of Persia 1975.jpg",
+     "file": "img/b16_2.jpg",
+     "caption": "Η Φαράχ, ο Σαντάτ και ο σάχης, 1975",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Queen_Farah_of_Persia_Egyption_President_Anwar_Sadat_Mohammad_Reza_Shah_Pahlavi_of_Persia_1975.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "Μάιος 1977",
+   "t": "Ο Μπεγκίν και το Λικούντ στην εξουσία",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Menachem Begin.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Ο Μεναχέμ Μπεγκίν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Menachem_Begin.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "19–20 Νοεμβρίου 1977",
+   "t": "Ο Σαντάτ στην Ιερουσαλήμ",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Sadat knesset 1977.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Ο Σαντάτ στην Κνέσετ, 20/11/1977",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Sadat_knesset_1977.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 2,
+   "d": "Ιανουάριος–Δεκέμβριος 1978",
+   "t": "Η επανάσταση ξεκινά στο Ιράν",
+   "place": "Κομ, Ταμπρίζ, Τεχεράνη",
+   "img": {
+    "commons": "Pro-Khomeini demonstration in Mashhad - 1978.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Διαδήλωση υπέρ του Χομεϊνί στη Μασχάντ, 1978",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Pro-Khomeini_demonstration_in_Mashhad_-_1978.jpg"
+   },
+   "more": [
+    {
+     "commons": "Iranian revolution in Rasht.jpg",
+     "file": "img/b19_2.jpg",
+     "caption": "Η επανάσταση στη Ραστ",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_revolution_in_Rasht.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 2,
+   "d": "Μάρτιος 1978",
+   "t": "Η πρώτη ισραηλινή εισβολή στον Λίβανο",
+   "place": "Λιτάνι",
+   "pts": [
+    [
+     "Λιτάνι",
+     35.25,
+     33.33
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "5–17 Σεπτεμβρίου 1978",
+   "t": "Οι Συμφωνίες του Καμπ Ντέιβιντ",
+   "place": "Καμπ Ντέιβιντ",
+   "img": {
+    "commons": "Begin, Carter and Sadat at Camp David 1978.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Ο Μπεγκίν, ο Κάρτερ και ο Σαντάτ στο Καμπ Ντέιβιντ, 1978",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Begin,_Carter_and_Sadat_at_Camp_David_1978.jpg"
+   },
+   "more": [
+    {
+     "commons": "Anwar Sadat Jimmy Carter Menachem Begin sign Camp David Accords-1978.jpg",
+     "file": "img/b21_2.jpg",
+     "caption": "Η υπογραφή των Συμφωνιών του Καμπ Ντέιβιντ, 17/09/1978",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_Jimmy_Carter_Menachem_Begin_sign_Camp_David_Accords-1978.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Καμπ Ντέιβιντ",
+     -77.46,
+     39.65
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "Ιανουάριος–Απρίλιος 1979",
+   "t": "Ο σάχης φεύγει, ο Χομεϊνί επιστρέφει: η Ισλαμική Δημοκρατία",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Khomeini returning.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Η επιστροφή του Χομεϊνί, 01/02/1979",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Khomeini_returning.jpg"
+   },
+   "more": [
+    {
+     "commons": "Khomeini in Mehrabad.jpg",
+     "file": "img/b22_2.jpg",
+     "caption": "Ο Χομεϊνί στο αεροδρόμιο Μεχραμπάντ, 1979",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Khomeini_in_Mehrabad.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "26 Μαρτίου 1979",
+   "t": "Η συνθήκη ειρήνης Αιγύπτου–Ισραήλ",
+   "place": "Ουάσιγκτον",
+   "img": {
+    "commons": "Sadat and Begin clean3.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Ο Σαντάτ και ο Μπεγκίν στο Κογκρέσο των ΗΠΑ, Σεπτέμβριος 1978",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Sadat_and_Begin_clean3.jpg"
+   },
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy",
+    "pal"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "Ιούλιος 1979",
+   "t": "Ο Σαντάμ Χουσεΐν πρόεδρος του Ιράκ",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Saddam Hussein 1987.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Ο Σαντάμ Χουσεΐν (1987)",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_1987.jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}

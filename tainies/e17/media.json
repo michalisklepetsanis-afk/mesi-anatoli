@@ -1,0 +1,756 @@
+{
+ "ep": 17,
+ "title": "Μαδρίτη, Όσλο, 11η Σεπτεμβρίου",
+ "years": "1991–2002",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "1991–1995",
+   "t": "Από τη Μαδρίτη στη δολοφονία του Ράμπιν"
+  },
+  {
+   "n": "II",
+   "r": "1996–1999",
+   "t": "Ταλιμπάν, Αλ Κάιντα, κυρώσεις"
+  },
+  {
+   "n": "III",
+   "r": "2000–2002",
+   "t": "Η κατάρρευση της ειρήνης και η 11η Σεπτεμβρίου"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "Οκτώβριος 1991",
+   "t": "Η Διάσκεψη της Μαδρίτης",
+   "place": "Μαδρίτη",
+   "img": {
+    "commons": "President Bush addresses the Middle East Peace Conference at the Royal Palace in Madrid, Spain - NARA - 186439.tif",
+    "file": "img/b01.jpg",
+    "caption": "Ο Μπους στη Διάσκεψη της Μαδρίτης, 30/10/1991",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Bush_addresses_the_Middle_East_Peace_Conference_at_the_Royal_Palace_in_Madrid,_Spain_-_NARA_-_186439.tif"
+   },
+   "more": [
+    {
+     "commons": "Middle-east-madrid-conference.jpg",
+     "file": "img/b01_2.jpg",
+     "caption": "Η Διάσκεψη της Μαδρίτης, 1991",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Middle-east-madrid-conference.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Μαδρίτη",
+     -3.7,
+     40.42
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "Ιανουάριος 1992–1999",
+   "t": "Ο εμφύλιος της Αλγερίας",
+   "place": "Αλγέρι",
+   "img": {
+    "commons": "Mohamed Boudiaf.jpg",
+    "file": "img/b02.jpg",
+    "caption": "Ο Μοχάμεντ Μπουντιάφ",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Boudiaf.jpg"
+   },
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "13 Σεπτεμβρίου 1993",
+   "t": "Οι Συμφωνίες του Όσλο",
+   "place": "Ουάσιγκτον",
+   "img": {
+    "commons": "Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg",
+    "file": "img/b03.jpg",
+    "caption": "Ο Ράμπιν και ο Αραφάτ με τον Κλίντον, 13/09/1993",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg"
+   },
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "1994",
+   "t": "Η σφαγή στη Χεβρώνα και οι πρώτες επιθέσεις αυτοκτονίας",
+   "place": "Χεβρώνα",
+   "img": {
+    "commons": "Hebron Cave of the Patriarchs.jpg",
+    "file": "img/b04.jpg",
+    "caption": "Το Σπήλαιο των Πατριαρχών στη Χεβρώνα",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"
+   },
+   "pts": [
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "1994",
+   "t": "Ο Αραφάτ στη Γάζα· η Παλαιστινιακή Αρχή",
+   "place": "Γάζα και Ιεριχώ",
+   "img": {
+    "commons": "With Chairman Yasser Arafat in Gaza 1994.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Αραφάτ στη Γάζα, 1994",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:With_Chairman_Yasser_Arafat_in_Gaza_1994.jpg"
+   },
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ],
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "Οκτώβριος 1994",
+   "t": "Η ειρήνη Ιορδανίας–Ισραήλ",
+   "place": "Άκαμπα",
+   "img": {
+    "commons": "Flickr - Government Press Office (GPO) - PM YITZHAK RABIN AND JORDAN'S KING HUSSEIN SIGN THE PEACE TREATY.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Ο Ράμπιν και ο βασιλιάς Χουσεΐν υπογράφουν την ειρήνη, 26/10/1994",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_PM_YITZHAK_RABIN_AND_JORDAN'S_KING_HUSSEIN_SIGN_THE_PEACE_TREATY.jpg"
+   },
+   "more": [
+    {
+     "commons": "Bill Clinton, Yitzhak Rabin and Hussein of Jordan during the signing of the 1994 Israel-Jordan peace treaty.jpg",
+     "file": "img/b06_2.jpg",
+     "caption": "Ο Κλίντον, ο Ράμπιν και ο Χουσεΐν, 1994",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin_and_Hussein_of_Jordan_during_the_signing_of_the_1994_Israel-Jordan_peace_treaty.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Άκαμπα",
+     35.0,
+     29.53
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "Σεπτέμβριος 1995",
+   "t": "Το Όσλο ΙΙ",
+   "place": "Ουάσιγκτον",
+   "pts": [
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "4 Νοεμβρίου 1995",
+   "t": "Η δολοφονία του Ράμπιν",
+   "place": "Τελ Αβίβ",
+   "img": {
+    "commons": "Rabin-Assassination-memorial stone.jpg",
+    "file": "img/b08.jpg",
+    "caption": "Η μνημειακή πλάκα στο σημείο της δολοφονίας του Ράμπιν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Rabin-Assassination-memorial_stone.jpg"
+   },
+   "more": [
+    {
+     "commons": "Wreaths Adorn the Memorial at Yitzhak Rabin's Assassination Site (10695762183).jpg",
+     "file": "img/b08_2.jpg",
+     "caption": "Στεφάνια στο μνημείο του Ράμπιν",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Wreaths_Adorn_the_Memorial_at_Yitzhak_Rabin's_Assassination_Site_(10695762183).jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 1,
+   "d": "Φεβρουάριος–Μάιος 1996",
+   "t": "Οι βόμβες της Χαμάς και η νίκη του Νετανιάχου",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Benjamin Netanyahu official portrait 1996.jpg",
+    "file": "img/b09.jpg",
+    "caption": "Ο Βενιαμίν Νετανιάχου, 1996",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_official_portrait_1996.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 1,
+   "d": "1996–1997",
+   "t": "Το Κόμμα Ευημερίας και η «μεταμοντέρνα» επέμβαση στην Τουρκία",
+   "place": "Άγκυρα",
+   "img": {
+    "commons": "Necmettin Erbakan.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Ο Νετζμεττίν Ερμπακάν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Necmettin_Erbakan.jpg"
+   },
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
+  },
+  {
+   "id": "b11",
+   "ch": 1,
+   "d": "Σεπτέμβριος 1996",
+   "t": "Οι Ταλιμπάν στην Καμπούλ· ο Μπιν Λάντεν κηρύσσει πόλεμο",
+   "place": "Καμπούλ",
+   "img": {
+    "commons": "Osama bin Laden portrait.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Ο Οσάμα μπιν Λάντεν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg"
+   },
+   "pts": [
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "cas"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 1,
+   "d": "Μάιος 1997",
+   "t": "Ο Χαταμί πρόεδρος του Ιράν",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Inauguration of Mohammad Khatami - August 3, 1997.jpg",
+    "file": "img/b12.jpg",
+    "caption": "Η ορκωμοσία του Χαταμί, 03/08/1997",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Inauguration_of_Mohammad_Khatami_-_August_3,_1997.jpg"
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Νοέμβριος 1997",
+   "t": "Η σφαγή στο Λούξορ",
+   "place": "Λούξορ",
+   "img": {
+    "commons": "Temple of Hatshepsut, Deir el-Bahari, Luxor, Egypt.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Ο ναός της Χατσεψούτ στο Λούξορ (σημερινή εικόνα)",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Deir_el-Bahari,_Luxor,_Egypt.jpg"
+   },
+   "pts": [
+    [
+     "Λούξορ",
+     32.64,
+     25.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "Αύγουστος 1998",
+   "t": "Οι επιθέσεις στις αμερικανικές πρεσβείες",
+   "place": "Ναϊρόμπι και Νταρ ες Σαλάαμ",
+   "pts": [
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ],
+    [
+     "Νταρ ες Σαλάαμ",
+     39.28,
+     -6.79
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "cas"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "1991–2003",
+   "t": "Το Ιράκ υπό κυρώσεις",
+   "place": "Βαγδάτη",
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "1999",
+   "t": "Ο θάνατος του βασιλιά Χουσεΐν· ο Αμπντάλα Β΄",
+   "place": "Αμμάν",
+   "img": {
+    "commons": "Abdullah II in 1999.jpg",
+    "file": "img/b16.jpg",
+    "caption": "Ο Αμπντάλα Β΄, 1999",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdullah_II_in_1999.jpg"
+   },
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 2,
+   "d": "Μάιος 2000",
+   "t": "Το Ισραήλ φεύγει από τον νότιο Λίβανο",
+   "place": "Νότιος Λίβανος",
+   "img": {
+    "commons": "BlueLine.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Χάρτης: η «Μπλε Γραμμή» Λιβάνου–Ισραήλ, 2000",
+    "creator": "",
+    "kind": "χάρτης",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:BlueLine.jpg"
+   },
+   "pts": [
+    [
+     "Νότιος Λίβανος",
+     35.4,
+     33.25
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 2,
+   "d": "Ιούνιος 2000",
+   "t": "Ο θάνατος του Χαφέζ αλ-Άσαντ· ο Μπασάρ",
+   "place": "Δαμασκός",
+   "img": {
+    "commons": "Hundreds and thousands of Syrian Republican Guard soldiers demonstrate their loyalty to President Hafez al-Assad after his death, and loyalty to his son Bashar, 2000.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Στρατιώτες της Δημοκρατικής Φρουράς δηλώνουν πίστη στον Μπασάρ, 2000",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Hundreds_and_thousands_of_Syrian_Republican_Guard_soldiers_demonstrate_their_loyalty_to_President_Hafez_al-Assad_after_his_death,_and_loyalty_to_his_son_Bashar,_2000.jpg"
+   },
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 2,
+   "d": "Ιούλιος 2000",
+   "t": "Το Καμπ Ντέιβιντ του 2000",
+   "place": "Καμπ Ντέιβιντ",
+   "img": {
+    "commons": "President Clinton walks with Prime Minister Ehud Barak of Israel and Yasser Arafat of the Palestinian Authority on the grounds of Camp David - DPLA - 0810914d4d68fc753b34c9e36003daa1.jpg",
+    "file": "img/b19.jpg",
+    "caption": "Ο Κλίντον με τον Μπαράκ και τον Αραφάτ στο Καμπ Ντέιβιντ, Ιούλιος 2000",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:President_Clinton_walks_with_Prime_Minister_Ehud_Barak_of_Israel_and_Yasser_Arafat_of_the_Palestinian_Authority_on_the_grounds_of_Camp_David_-_DPLA_-_0810914d4d68fc753b34c9e36003daa1.jpg"
+   },
+   "pts": [
+    [
+     "Καμπ Ντέιβιντ",
+     -77.46,
+     39.65
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 2,
+   "d": "28 Σεπτεμβρίου 2000",
+   "t": "Η Ιντιφάντα αλ-Άκσα",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Ισραηλινός στρατιώτης στη Ναμπλούς",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Standing_Guard_in_Nablus.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "2000",
+   "t": "Η επίθεση στο USS Cole στο Άντεν",
+   "place": "Άντεν",
+   "img": {
+    "commons": "USS Cole (DDG-67).jpg",
+    "file": "img/b21.jpg",
+    "caption": "Το αντιτορπιλικό USS Cole",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:USS_Cole_(DDG-67).jpg"
+   },
+   "pts": [
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "6 Φεβρουαρίου 2001",
+   "t": "Ο Σαρόν πρωθυπουργός",
+   "place": "Ιερουσαλήμ",
+   "img": {
+    "commons": "Ariel Sharon 2001-03-19.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Ο Αριέλ Σαρόν, 19/03/2001",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Ariel_Sharon_2001-03-19.jpg"
+   },
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "11 Σεπτεμβρίου 2001",
+   "t": "Η 11η Σεπτεμβρίου",
+   "place": "Νέα Υόρκη",
+   "img": {
+    "commons": "Tribute in Light (air force 2) tilt corrected.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Το «Tribute in Light» στη μνήμη της 11ης Σεπτεμβρίου",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Tribute_in_Light_(air_force_2)_tilt_corrected.jpg"
+   },
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "cas"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "7 Οκτωβρίου–Δεκέμβριος 2001",
+   "t": "Ο πόλεμος στο Αφγανιστάν",
+   "place": "Καμπούλ",
+   "img": {
+    "commons": "Operation Enduring Freedom DVIDS340042.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Αμερικανοί στρατιώτες στο Αφγανιστάν",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Operation_Enduring_Freedom_DVIDS340042.jpg"
+   },
+   "pts": [
+    [
+     "Καμπούλ",
+     69.17,
+     34.53
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "cas"
+   ]
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "Μάρτιος–Ιούνιος 2002",
+   "t": "Η Αραβική Ειρηνευτική Πρωτοβουλία, η «Αμυντική Ασπίδα» και το τείχος",
+   "place": "Βηρυτός και Τζενίν",
+   "img": {
+    "commons": "Israeli West Bank Barrier.jpg",
+    "file": "img/b25.jpg",
+    "caption": "Το τείχος στη Δυτική Όχθη",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Israeli_West_Bank_Barrier.jpg"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Τζενίν",
+     35.3,
+     32.46
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "Νοέμβριος 2002",
+   "t": "Ο Ερντογάν και το ΑΚΡ στην εξουσία",
+   "place": "Άγκυρα",
+   "img": {
+    "commons": "Recep Tayyip Erdoğan during a visit in Copenhagen (2002-11-26) 2.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο Ερντογάν στην Κοπεγχάγη, 26/11/2002",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdoğan_during_a_visit_in_Copenhagen_(2002-11-26)_2.jpg"
+   },
+   "pts": [
+    [
+     "Άγκυρα",
+     32.85,
+     39.93
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}

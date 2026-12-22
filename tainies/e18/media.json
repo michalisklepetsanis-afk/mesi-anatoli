@@ -1,0 +1,995 @@
+{
+ "ep": 18,
+ "title": "Ιράκ, «Αραβική Άνοιξη», Συρία",
+ "years": "2003–2014",
+ "chapters": [
+  {
+   "n": "I",
+   "r": "2003–2006",
+   "t": "Ιράκ, Γάζα, Λίβανος"
+  },
+  {
+   "n": "II",
+   "r": "2007–2010",
+   "t": "Surge, Χαμάς, Πράσινο Κίνημα"
+  },
+  {
+   "n": "III",
+   "r": "2010–2014",
+   "t": "Η «Αραβική Άνοιξη» και το Ισλαμικό Κράτος"
+  }
+ ],
+ "cards": [
+  {
+   "id": "b01",
+   "ch": 0,
+   "d": "20 Μαρτίου–9 Απριλίου 2003",
+   "t": "Η εισβολή στο Ιράκ",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Flag on Saddam Firdos Square Statues face 2003-04-09.jpg",
+    "file": "img/b01.jpg",
+    "caption": "Το άγαλμα του Σαντάμ στην πλατεία Φίρντος, 09/04/2003",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Flag_on_Saddam_Firdos_Square_Statues_face_2003-04-09.jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b02",
+   "ch": 0,
+   "d": "Μάιος–Ιούνιος 2003",
+   "t": "Η διάλυση του στρατού και η αρχή της αντίστασης",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Coalition Provisional Authority Administrator, Ambassador L. Paul Bremer III meets with prominent women of Iraq in Baghdad during Operation IRAQI FREEDOM to help open up communicati - DPLA - 8480c03e6be2c7e6b82f2e1fcc1b084d.jpeg",
+    "file": "img/b02.jpg",
+    "caption": "Ο Πολ Μπρέμερ με Ιρακινές στη Βαγδάτη, 2003",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Coalition_Provisional_Authority_Administrator,_Ambassador_L._Paul_Bremer_III_meets_with_prominent_women_of_Iraq_in_Baghdad_during_Operation_IRAQI_FREEDOM_to_help_open_up_communicati_-_DPLA_-_8480c03e6be2c7e6b82f2e1fcc1b084d.jpeg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b03",
+   "ch": 0,
+   "d": "13 Δεκεμβρίου 2003",
+   "t": "Η σύλληψη του Σαντάμ· τα όπλα που δεν βρέθηκαν",
+   "place": "Τικρίτ",
+   "img": {
+    "commons": "SaddamSpiderHole.jpg",
+    "file": "img/b03.jpg",
+    "caption": "Η κρυψώνα όπου βρέθηκε ο Σαντάμ, 13/12/2003",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:SaddamSpiderHole.jpg"
+   },
+   "pts": [
+    [
+     "Τικρίτ",
+     43.68,
+     34.6
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b04",
+   "ch": 0,
+   "d": "Μάρτιος–Νοέμβριος 2004",
+   "t": "Ζαρκάουι, Φαλούτζα, Άμπου Γκράιμπ",
+   "place": "Φαλούτζα",
+   "img": {
+    "commons": "Fallujah 2004.JPG",
+    "file": "img/b04.jpg",
+    "caption": "Φαλούτζα, 2004",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Fallujah_2004.JPG"
+   },
+   "pts": [
+    [
+     "Φαλούτζα",
+     43.78,
+     33.35
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b05",
+   "ch": 0,
+   "d": "11 Νοεμβρίου 2004–9 Ιανουαρίου 2005",
+   "t": "Ο θάνατος του Αραφάτ· ο Αμπάς πρόεδρος",
+   "place": "Ραμάλα",
+   "img": {
+    "commons": "Mahmoud Abbas 2007.jpg",
+    "file": "img/b05.jpg",
+    "caption": "Ο Μαχμούντ Αμπάς",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abbas_2007.jpg"
+   },
+   "pts": [
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b06",
+   "ch": 0,
+   "d": "14 Φεβρουαρίου–Απρίλιος 2005",
+   "t": "Η δολοφονία του Χαρίρι· οι Σύριοι φεύγουν από τον Λίβανο",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Cedar Revolution Demonstrators.jpg",
+    "file": "img/b06.jpg",
+    "caption": "Διαδηλωτές της «Επανάστασης των Κέδρων», 2005",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Cedar_Revolution_Demonstrators.jpg"
+   },
+   "more": [
+    {
+     "commons": "Rafic Hariri in 2001.jpg",
+     "file": "img/b06_2.jpg",
+     "caption": "Ο Ραφίκ Χαρίρι, 2001",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Rafic_Hariri_in_2001.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b07",
+   "ch": 0,
+   "d": "15 Αυγούστου–12 Σεπτεμβρίου 2005",
+   "t": "Η ισραηλινή αποχώρηση από τη Γάζα",
+   "place": "Γάζα",
+   "img": {
+    "commons": "Flickr - Israel Defense Forces - IDF Forces Leave Gaza (1).jpg",
+    "file": "img/b07.jpg",
+    "caption": "Ισραηλινές δυνάμεις φεύγουν από τη Γάζα, 2005",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Forces_Leave_Gaza_(1).jpg"
+   },
+   "more": [
+    {
+     "commons": "Flickr - Israel Defense Forces - Israeli Civilians Leave Gaza (1).jpg",
+     "file": "img/b07_2.jpg",
+     "caption": "Ισραηλινοί έποικοι φεύγουν από τη Γάζα, 2005",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Israeli_Civilians_Leave_Gaza_(1).jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b08",
+   "ch": 0,
+   "d": "2005",
+   "t": "Ο Αχμαντινετζάντ και το πυρηνικό πρόγραμμα",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Mahmoud Ahmadinejad - June 25, 2005.png",
+    "file": "img/b08.png",
+    "caption": "Ο Μαχμούντ Αχμαντινετζάντ, 25/06/2005",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Ahmadinejad_-_June_25,_2005.png"
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b09",
+   "ch": 0,
+   "d": "25 Ιανουαρίου 2006",
+   "t": "Η Χαμάς κερδίζει τις εκλογές",
+   "place": "Γάζα και Ραμάλα",
+   "img": {
+    "commons": "Palestinian legislative election 2006.png",
+    "file": "img/b09.png",
+    "caption": "Χάρτης: οι παλαιστινιακές εκλογές του 2006",
+    "creator": "",
+    "kind": "χάρτης",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Palestinian_legislative_election_2006.png"
+   },
+   "more": [
+    {
+     "commons": "Ismail Haniyeh.jpg",
+     "file": "img/b09_2.jpg",
+     "caption": "Ο Ισμαήλ Χανίγιε",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Ismail_Haniyeh.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b10",
+   "ch": 0,
+   "d": "22 Φεβρουαρίου 2006",
+   "t": "Σαμάρα: ο σεκταριστικός πόλεμος",
+   "place": "Σαμάρρα",
+   "img": {
+    "commons": "Al-Askari Mosque 2006.jpg",
+    "file": "img/b10.jpg",
+    "caption": "Ο κατεστραμμένος θόλος του αλ-Ασκαρί στη Σαμάρρα, 2006",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Al-Askari_Mosque_2006.jpg"
+   },
+   "pts": [
+    [
+     "Σαμάρρα",
+     43.87,
+     34.2
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b11",
+   "ch": 0,
+   "d": "12 Ιουλίου–14 Αυγούστου 2006",
+   "t": "Ο πόλεμος του 2006 στον Λίβανο",
+   "place": "Βηρυτός",
+   "img": {
+    "commons": "Damaged buildings in Beirut after the 2006 Lebanon war.jpg",
+    "file": "img/b11.jpg",
+    "caption": "Κατεστραμμένα κτίρια στη Βηρυτό, 2006",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Damaged_buildings_in_Beirut_after_the_2006_Lebanon_war.jpg"
+   },
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b12",
+   "ch": 0,
+   "d": "30 Δεκεμβρίου 2006",
+   "t": "Η εκτέλεση του Σαντάμ Χουσεΐν",
+   "place": "Βαγδάτη",
+   "img": {
+    "commons": "Saddam Hussein at trial, July 2004.JPEG",
+    "file": "img/b12.jpg",
+    "caption": "Ο Σαντάμ Χουσεΐν στη δίκη του, Ιούλιος 2004",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_at_trial,_July_2004.JPEG"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b13",
+   "ch": 1,
+   "d": "Ιανουάριος 2007–2008",
+   "t": "Η ενίσχυση των αμερικανικών δυνάμεων και η «Αφύπνιση»",
+   "place": "Ραμάντι",
+   "img": {
+    "commons": "Abu Ghraib Sheiks Meet Ironhorse Commander DVIDS58714.jpg",
+    "file": "img/b13.jpg",
+    "caption": "Σεΐχηδες φυλών συναντούν Αμερικανό διοικητή, 2007",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Abu_Ghraib_Sheiks_Meet_Ironhorse_Commander_DVIDS58714.jpg"
+   },
+   "pts": [
+    [
+     "Ραμάντι",
+     43.3,
+     33.42
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b14",
+   "ch": 1,
+   "d": "7–14 Ιουνίου 2007",
+   "t": "Η Χαμάς παίρνει τη Γάζα",
+   "place": "Γάζα",
+   "img": {
+    "commons": "2007 Gaza - 5323908000.jpg",
+    "file": "img/b14.jpg",
+    "caption": "Το λιμάνι της Γάζας, 2007",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:2007_Gaza_-_5323908000.jpg"
+   },
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b15",
+   "ch": 1,
+   "d": "27 Δεκεμβρίου 2008–18 Ιανουαρίου 2009",
+   "t": "Ο πόλεμος της Γάζας",
+   "place": "Γάζα",
+   "img": {
+    "commons": "Gaza City.JPG",
+    "file": "img/b15.jpg",
+    "caption": "Η πόλη της Γάζας",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG"
+   },
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b16",
+   "ch": 1,
+   "d": "Ιούνιος 2009",
+   "t": "Το «Πράσινο Κίνημα» στο Ιράν",
+   "place": "Τεχεράνη",
+   "img": {
+    "commons": "Iranian presidential election, 2009, protests (2).jpg",
+    "file": "img/b16.jpg",
+    "caption": "Διαδήλωση του «Πράσινου Κινήματος», Τεχεράνη, 2009",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Iranian_presidential_election,_2009,_protests_(2).jpg"
+   },
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irn"
+   ]
+  },
+  {
+   "id": "b17",
+   "ch": 1,
+   "d": "31 Μαΐου 2010",
+   "t": "Το «Μαβί Μαρμαρά»",
+   "place": "Γάζα",
+   "img": {
+    "commons": "Mavi Marmara leaving port.jpg",
+    "file": "img/b17.jpg",
+    "caption": "Το «Μαβί Μαρμαρά» φεύγει από το λιμάνι, 2010",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mavi_Marmara_leaving_port.jpg"
+   },
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ana",
+    "pal"
+   ]
+  },
+  {
+   "id": "b18",
+   "ch": 1,
+   "d": "31 Αυγούστου 2010–18 Δεκεμβρίου 2011",
+   "t": "Οι Αμερικανοί φεύγουν από το Ιράκ",
+   "place": "Βαγδάτη και Κουβέιτ",
+   "img": {
+    "commons": "Last US convoy crosses into Kuwait.jpg",
+    "file": "img/b18.jpg",
+    "caption": "Η τελευταία αμερικανική φάλαγγα περνά στο Κουβέιτ, 18/12/2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Last_US_convoy_crosses_into_Kuwait.jpg"
+   },
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.36,
+     33.31
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq"
+   ]
+  },
+  {
+   "id": "b19",
+   "ch": 2,
+   "d": "17 Δεκεμβρίου 2010–14 Ιανουαρίου 2011",
+   "t": "Τυνησία: η αρχή της «Αραβικής Άνοιξης»",
+   "place": "Τύνιδα",
+   "img": {
+    "commons": "Tunisia Unrest - VOA - Tunis 14 Jan 2011 (1).jpg",
+    "file": "img/b19.jpg",
+    "caption": "Τύνιδα, 14/01/2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Tunisia_Unrest_-_VOA_-_Tunis_14_Jan_2011_(1).jpg"
+   },
+   "more": [
+    {
+     "commons": "Jasmine Revolution Avenue Bouguiba.jpg",
+     "file": "img/b19_2.jpg",
+     "caption": "Η λεωφόρος Μπουργκίμπα στην «Επανάσταση των Γιασεμιών»",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Jasmine_Revolution_Avenue_Bouguiba.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.8
+    ]
+   ],
+   "tr": 0,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b20",
+   "ch": 2,
+   "d": "25 Ιανουαρίου–11 Φεβρουαρίου 2011",
+   "t": "Αίγυπτος: η πλατεία Ταχρίρ και η πτώση του Μουμπάρακ",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Tahrir Square during 8 February 2011.jpg",
+    "file": "img/b20.jpg",
+    "caption": "Η πλατεία Ταχρίρ, 08/02/2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg"
+   },
+   "more": [
+    {
+     "commons": "Tahrir Square - February 9, 2011.png",
+     "file": "img/b20_2.png",
+     "caption": "Η πλατεία Ταχρίρ, 09/02/2011",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_-_February_9,_2011.png"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b21",
+   "ch": 2,
+   "d": "15 Φεβρουαρίου–20 Οκτωβρίου 2011",
+   "t": "Λιβύη: επέμβαση και το τέλος του Καντάφι",
+   "place": "Βεγγάζη και Τρίπολη",
+   "img": {
+    "commons": "Benghazi Anti-Qaddafi protest.jpg",
+    "file": "img/b21.jpg",
+    "caption": "Διαδήλωση κατά του Καντάφι στη Βεγγάζη, 2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Benghazi_Anti-Qaddafi_protest.jpg"
+   },
+   "more": [
+    {
+     "commons": "Libyan protestors ffrom Benghazi, Apr 2011 .jpg",
+     "file": "img/b21_2.jpg",
+     "caption": "Διαδηλωτές στη Βεγγάζη, Απρίλιος 2011",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Libyan_protestors_ffrom_Benghazi,_Apr_2011_.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Βεγγάζη",
+     20.07,
+     32.12
+    ],
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "mag"
+   ]
+  },
+  {
+   "id": "b22",
+   "ch": 2,
+   "d": "Φεβρουάριος–14 Μαρτίου 2011",
+   "t": "Μπαχρέιν: η σαουδαραβική επέμβαση",
+   "place": "Μανάμα",
+   "img": {
+    "commons": "Thousands of protesters gathering in Pearl roundabout 2 days before crackdown.jpg",
+    "file": "img/b22.jpg",
+    "caption": "Διαδηλωτές στην πλατεία του Μαργαριταριού, Μανάμα, 2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Thousands_of_protesters_gathering_in_Pearl_roundabout_2_days_before_crackdown.jpg"
+   },
+   "pts": [
+    [
+     "Μανάμα",
+     50.58,
+     26.23
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b23",
+   "ch": 2,
+   "d": "15 Μαρτίου 2011–",
+   "t": "Συρία: από τις διαδηλώσεις στον εμφύλιο",
+   "place": "Ντεράα, Χομς, Χάμα",
+   "img": {
+    "commons": "Syrian Demonstration Douma Damascus 08-04-2011.jpg",
+    "file": "img/b23.jpg",
+    "caption": "Διαδήλωση στη Ντούμα της Δαμασκού, 08/04/2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Syrian_Demonstration_Douma_Damascus_08-04-2011.jpg"
+   },
+   "pts": [
+    [
+     "Ντεράα",
+     36.1,
+     32.62
+    ],
+    [
+     "Χομς",
+     36.72,
+     34.73
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "lev"
+   ]
+  },
+  {
+   "id": "b24",
+   "ch": 2,
+   "d": "2 Μαΐου 2011",
+   "t": "Ο θάνατος του Μπιν Λάντεν",
+   "place": "Αμποταμπάντ",
+   "img": {
+    "commons": "Obama in the Situation Room after bin Laden is killed.jpg",
+    "file": "img/b24.jpg",
+    "caption": "Ο Ομπάμα στο Situation Room, 01/05/2011",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Obama_in_the_Situation_Room_after_bin_Laden_is_killed.jpg"
+   },
+   "pts": [
+    [
+     "Αμποταμπάντ",
+     73.24,
+     34.17
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "cas"
+   ]
+  },
+  {
+   "id": "b25",
+   "ch": 2,
+   "d": "27 Φεβρουαρίου 2012",
+   "t": "Υεμένη: η αποχώρηση του Σάλεχ",
+   "place": "Σαναά",
+   "img": {
+    "commons": "Abdrabbuh Mansur Hadi.jpg",
+    "file": "img/b25.jpg",
+    "caption": "Ο Αμπντ Ράμπου Μανσούρ Χάντι",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Abdrabbuh_Mansur_Hadi.jpg"
+   },
+   "pts": [
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  },
+  {
+   "id": "b26",
+   "ch": 2,
+   "d": "Ιανουάριος–24 Ιουνίου 2012",
+   "t": "Ο Μόρσι πρόεδρος της Αιγύπτου",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Mohamed Morsi.jpg",
+    "file": "img/b26.jpg",
+    "caption": "Ο Μοχάμεντ Μόρσι",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Morsi.jpg"
+   },
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b27",
+   "ch": 2,
+   "d": "29 Νοεμβρίου 2012",
+   "t": "Η Παλαιστίνη κράτος-παρατηρητής στον ΟΗΕ",
+   "place": "Νέα Υόρκη",
+   "img": {
+    "commons": "UN vote non-member state of Palestine.png",
+    "file": "img/b27.png",
+    "caption": "Χάρτης: η ψηφοφορία του ΟΗΕ για την Παλαιστίνη, 29/11/2012",
+    "creator": "",
+    "kind": "χάρτης",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:UN_vote_non-member_state_of_Palestine.png"
+   },
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -73.97,
+     40.75
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b28",
+   "ch": 2,
+   "d": "9 Απριλίου 2013",
+   "t": "Η γέννηση του ISIS",
+   "place": "Ράκκα",
+   "pts": [
+    [
+     "Ράκκα",
+     39.01,
+     35.95
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "lev"
+   ]
+  },
+  {
+   "id": "b29",
+   "ch": 2,
+   "d": "3 Ιουλίου 2013",
+   "t": "Το πραξικόπημα κατά του Μόρσι· ο Σίσι",
+   "place": "Κάιρο",
+   "img": {
+    "commons": "Anti-Morsi protests June 2013 in Egypt.jpg",
+    "file": "img/b29.jpg",
+    "caption": "Διαδηλώσεις κατά του Μόρσι, Ιούνιος 2013",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Anti-Morsi_protests_June_2013_in_Egypt.jpg"
+   },
+   "more": [
+    {
+     "commons": "Abdul Fatah Khalil Al-Sisi 2013-03-03.jpg",
+     "file": "img/b29_2.jpg",
+     "caption": "Ο στρατηγός Αμπντέλ Φατάχ αλ-Σίσι, 03/03/2013",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdul_Fatah_Khalil_Al-Sisi_2013-03-03.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "egy"
+   ]
+  },
+  {
+   "id": "b30",
+   "ch": 2,
+   "d": "Ιούνιος 2014",
+   "t": "Η Μοσούλη και το «χαλιφάτο»",
+   "place": "Μοσούλη",
+   "img": {
+    "commons": "Mosul - Iraq.jpg",
+    "file": "img/b30.jpg",
+    "caption": "Η Μοσούλη",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Mosul_-_Iraq.jpg"
+   },
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "irq",
+    "lev"
+   ]
+  },
+  {
+   "id": "b31",
+   "ch": 2,
+   "d": "8 Ιουλίου–26 Αυγούστου 2014",
+   "t": "Ο πόλεμος της Γάζας του 2014",
+   "place": "Γάζα",
+   "pts": [
+    [
+     "Γάζα",
+     34.45,
+     31.5
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "pal"
+   ]
+  },
+  {
+   "id": "b32",
+   "ch": 2,
+   "d": "21 Σεπτεμβρίου 2014",
+   "t": "Επίλογος: οι Χούθι στη Σαναά",
+   "place": "Σαναά",
+   "img": {
+    "commons": "Yemeni Houthi troops ride on the back of a police patrol truck after participating in a Houthi gathering.jpg",
+    "file": "img/b32.jpg",
+    "caption": "Μαχητές των Χούθι σε όχημα της αστυνομίας, Σαναά",
+    "creator": "",
+    "kind": "φωτογραφία",
+    "license": "",
+    "url": "https://commons.wikimedia.org/wiki/File:Yemeni_Houthi_troops_ride_on_the_back_of_a_police_patrol_truck_after_participating_in_a_Houthi_gathering.jpg"
+   },
+   "more": [
+    {
+     "commons": "View of Old Sana'a, Yemen, Jan. 2009.jpg",
+     "file": "img/b32_2.jpg",
+     "caption": "Η παλιά Σαναά, 2009",
+     "creator": "",
+     "kind": "φωτογραφία",
+     "license": "",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_Old_Sana'a,_Yemen,_Jan._2009.jpg"
+    }
+   ],
+   "pts": [
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ]
+   ],
+   "tr": 1,
+   "reg": [
+    "ara"
+   ]
+  }
+ ],
+ "quotes_after": {},
+ "sources": [
+  "Asher Susser & Duygu Atlas, The Emergence of the Modern Middle East, Syracuse University Press, 2017",
+  "A. Goldschmidt Jr. & L. Davidson, A Concise History of the Middle East, Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, Belknap/Harvard, 2010",
+  "Δ. Χουρχούλης, Η Μέση Ανατολή και η Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος"
+ ],
+ "map": 1
+}

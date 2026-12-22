@@ -136,7 +136,7 @@ def main():
         q = urllib.parse.urlencode({
             "action": "query", "format": "json", "prop": "imageinfo",
             "iiprop": "url|extmetadata", "iiextmetadatafilter": "LicenseShortName",
-            "iiurlwidth": "1600", "titles": "File:" + name,
+            "iiurlwidth": "1280", "titles": "File:" + name,
         })
         info = json.loads(get(API + "?" + q))
         page = next(iter(info["query"]["pages"].values()))
