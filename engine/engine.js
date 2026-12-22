@@ -411,7 +411,7 @@ $("vcont").onchange=e=>{VO.cont=e.target.checked};
 $("vsubs").onchange=e=>{VO.subs=e.target.checked;setSub(VO.subs&&VO.on?VO.sents[VO.idx]:"")};
 $("docbtn").onclick=()=>docMode(!VO.doc);
 $("vlevel").onchange=e=>{VO.level=e.target.value==="long"?"long":"short";const was=VO.on&&!VO.paused;VO.token++;haltOut();VO.idx=0;VO.boundary=0;VO.sents=stepSents(step);if(was){speakFrom(0)}else{VO.on=false;VO.paused=false;setSub("")}updProgress();setVBtn()};
-{let lv=D.level;try{const q=new URLSearchParams(location.search).get("a");if(q==="long"||q==="short")lv=q}catch(e){}if(lv==="long"){VO.level="long";$("vlevel").value="long"}}
+{let lv="long";try{const q=new URLSearchParams(location.search).get("a");if(q==="long"||q==="short")lv=q}catch(e){}if(lv==="long"){VO.level="long";$("vlevel").value="long"}}
 fillVoices();if(synth){if("onvoiceschanged" in synth)synth.addEventListener("voiceschanged",fillVoices);setTimeout(fillVoices,800);setTimeout(fillVoices,2500)}
 if("mediaSession" in navigator){
    const handlers={play:()=>{if(!VO.on||VO.paused)playNarr()},pause:()=>{if(VO.on&&!VO.paused)pauseNarr()},stop:stopNarr,nexttrack:()=>{if(step<STEPS.length-1)go(step+1,true)},previoustrack:()=>{if(step>0)go(step-1,true)}};

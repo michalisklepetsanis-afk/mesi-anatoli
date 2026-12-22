@@ -90,7 +90,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
 <body>
 <header>
   <a class="logo" href="./">Μέση <span>Ανατολή</span></a>
-  <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#dyn">Δυναστείες</a><a href="#about">Πηγές</a></nav>
+  <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#dyn">Δυναστείες</a><a href="#about">Πηγές</a><a href="#films">Ταινίες–Ντοκιμαντέρ</a></nav>
 </header>
 <section class="hero" aria-label="Προτεινόμενο επεισόδιο">
   <div class="bg" id="herobg"></div>
@@ -107,7 +107,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
   <div id="ep"></div>
   <section class="row" id="reg"><h2>Κατά τόπο <small>11 περιοχές · κάθε περιοχή σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
     <div class="strip"><button class="arr l" aria-label="Προηγούμενες περιοχές">‹</button><div class="track" id="regs"></div><button class="arr r" aria-label="Επόμενες περιοχές">›</button></div></section>
-  <section class="row" id="films"><h2>Ταινίες περιοχών <small>1839–1958 · 9 ταινίες με αφήγηση, εικόνες εποχής, αρχειακά φιλμ και κινούμενα πλάνα</small></h2><span class="bar" style="background:#c9a45c"></span>
+  <section class="row" id="films"><h2>Ταινίες περιοχών <small>1839–1958 · 9 ταινίες με αφήγηση, εικόνες εποχής, αρχειακά φιλμ και κινούμενα πλάνα · <a href="#afr" style="color:inherit">και η «Αφρική», εκτός σειράς ↓</a></small></h2><span class="bar" style="background:#c9a45c"></span>
     <div class="strip"><button class="arr l" aria-label="Προηγούμενες ταινίες">‹</button><div class="track" id="films_t"></div><button class="arr r" aria-label="Επόμενες ταινίες">›</button></div></section>
   <section class="row" id="tag"><h2>Κατά θέμα <small>19 θεματικές διαδρομές · κάθε θέμα σε όλα τα επεισόδια</small></h2><span class="bar" style="background:#8b98a8"></span>
     <div class="chips" id="tags"></div></section>
@@ -190,8 +190,8 @@ function showHero(n,user){const e=EPS.find(x=>x.n===n);if(!e)return;SEL=n;const 
  $h("htitle").textContent=e.t;
  $h("htag").textContent=e.tag||`${er.t}, ${er.r}.`;
  $h("hmeta").textContent=e.ok?`${e.y} · ${e.meta}`:`${e.y} · σε προετοιμασία`;
- $h("hbtns").innerHTML=e.ok?`<a class="btn pri" href="${e.url}">▶ Συνοπτική</a><a class="btn sec" href="${e.url}?a=long">Αναλυτική</a>`+(FILMS.ep[e.n]?`<a class="btn film" href="${FILMS.ep[e.n].url}" title="Ταινία: συνοπτική ≈${FILMS.ep[e.n].short}′ ή αναλυτική ≈${FILMS.ep[e.n].long}′">Ταινία <small style="font-weight:600;opacity:.75">${FILMS.ep[e.n].short}′ / ${FILMS.ep[e.n].long}′</small></a>`:""):"";
- $h("hhint").textContent=user?(e.ok?"Πάτησε ξανά την αφίσα ή το «▶ Συνοπτική» για να μπεις στο επεισόδιο.":"Το επεισόδιο δεν είναι ακόμη έτοιμο."):"Πάτησε μια αφίσα για να τη δεις εδώ.";
+ $h("hbtns").innerHTML=e.ok?`<a class="btn pri" href="${e.url}?a=long">▶ Αναλυτική</a><a class="btn sec" href="${e.url}?a=short">Συνοπτική</a>`+(FILMS.ep[e.n]?`<a class="btn film" href="${FILMS.ep[e.n].url}" title="Ταινία: συνοπτική ≈${FILMS.ep[e.n].short}′ ή αναλυτική ≈${FILMS.ep[e.n].long}′">Ταινία <small style="font-weight:600;opacity:.75">${FILMS.ep[e.n].short}′ / ${FILMS.ep[e.n].long}′</small></a>`:""):"";
+ $h("hhint").textContent=user?(e.ok?"Πάτησε ξανά την αφίσα ή το «▶ Αναλυτική» για να μπεις στο επεισόδιο.":"Το επεισόδιο δεν είναι ακόμη έτοιμο."):"Πάτησε μια αφίσα για να τη δεις εδώ.";
  document.querySelectorAll(".pst").forEach(p=>{const on=+p.dataset.n===n;p.classList.toggle("sel",on&&user);p.setAttribute("aria-pressed",on&&user?"true":"false")});
 }
 const ep=document.getElementById("ep");

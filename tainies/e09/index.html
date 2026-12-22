@@ -68,6 +68,9 @@ body.idle #bar{opacity:0}
 #credits p{margin:.7vh 0;color:var(--ink);font-size:clamp(13px,1.3vw,17px);line-height:1.45}
 #credits p.s{color:var(--dim);font-size:clamp(11px,1.05vw,14px)}
 #err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:10vw;color:var(--dim)}
+#homes{position:absolute;top:3vh;left:3vw;color:var(--dim);text-decoration:none;font-size:15px;padding:6px 10px;border:1px solid rgba(255,255,255,.25);border-radius:4px}
+#homes:hover,#homeb:hover{color:var(--gold);border-color:var(--gold)}
+#homeb{color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:5px 10px}
 </style>
 </head>
 <body>
@@ -77,6 +80,7 @@ body.idle #bar{opacity:0}
 <div id="credit"></div>
 <div id="subs"></div>
 <div id="bar" hidden>
+  <a id="homeb" href="../../" title="Επιστροφή στην αρχική σελίδα">← Αρχική</a>
   <button id="bPlay" title="Αναπαραγωγή / παύση (κενό)">❚❚</button>
   <button id="bPrev" title="Προηγούμενη σκηνή (←)">⏮</button>
   <button id="bNext" title="Επόμενη σκηνή (→)">⏭</button>
@@ -89,6 +93,7 @@ body.idle #bar{opacity:0}
   <button id="bFull" title="Πλήρης οθόνη (F)">⛶</button>
 </div>
 <div id="start">
+  <a id="homes" href="../../">← Αρχική σελίδα</a>
   <div class="k">Η ιστορία της Μέσης Ανατολής · Ταινία</div>
   <h1 class="serif" id="sTitle">Επεισόδιο 9</h1>
   <p id="sSub"></p>
