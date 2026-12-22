@@ -31,5 +31,5 @@ jobs:
         run: python tainies/arxeio.py ${{ inputs.mode }}
       - name: Αποθήκευση
         run: |
-          git add tainies
+          git add tainies afriki
           git diff --cached --quiet || (git commit -m "Ταινίες: αρχειακά φιλμ (${{ inputs.mode }})" && git pull --rebase && git push)
