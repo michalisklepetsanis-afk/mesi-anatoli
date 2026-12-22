@@ -37,14 +37,25 @@ def fetch(name):
     print("λήψη", name, "·", lic, flush=True); get(ii["url"], dest); time.sleep(2)
     return dest
 
+def name_step(v):
+    # τιμή: «όνομα αρχείου» (ένα καρέ ανά 2″) ή {"f": όνομα, "step": δευτερόλεπτα ανά καρέ}
+    return (v["f"], int(v.get("step", 2))) if isinstance(v, dict) else (v, 2)
+
 def tiles():
     out = ROOT / "_fylla"; out.mkdir(exist_ok=True)
-    for key, name in json.loads((ROOT / "arxeio.json").read_text(encoding="utf-8")).items():
-        if list(out.glob(key + "_*.jpg")): continue
+    # Τα φύλλα των φιλμ που έχουν ήδη κοπεί δεν χρειάζονται πια: σβήνονται για να μη πιάνουν χώρο.
+    cuts = json.loads((ROOT / "arxeio_cuts.json").read_text(encoding="utf-8"))
+    for f in {c["film"] for c in cuts}:
+        for p in out.glob(f + "_*.jpg"): p.unlink()
+    for key, v in json.loads((ROOT / "arxeio.json").read_text(encoding="utf-8")).items():
+        if key in {c["film"] for c in cuts} or list(out.glob(key + "_*.jpg")): continue
+        name, step = name_step(v)
         try: src = fetch(name)
         except Exception as e: print("ΠΑΡΑΛΕΙΨΗ", key, e); continue
-        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", "fps=0.5,scale=200:-2,tile=6x5",
-                        "-q:v", "5", str(out / (key + "_%02d.jpg"))], check=False)
+        # όνομα φύλλου: key_NN.jpg (2″) ή key_s<step>_NN.jpg· καρέ j του φύλλου n: t = (n-1)·30·step + j·step
+        pat = key + ("_%02d.jpg" if step == 2 else "_s%d_%%02d.jpg" % step)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(src), "-vf", "fps=1/%d,scale=200:-2,tile=6x5" % step,
+                        "-q:v", "5", str(out / pat)], check=False)
         print("φύλλα", key, len(list(out.glob(key + "_*.jpg"))), flush=True)
 
 def cut():
@@ -53,7 +64,7 @@ def cut():
         dest = ROOT / c["out"]
         if dest.exists() and dest.stat().st_size > 0: continue
         dest.parent.mkdir(parents=True, exist_ok=True)
-        src = fetch(films[c["film"]])
+        src = fetch(name_step(films[c["film"]])[0])
         vf = "scale='min(960,iw)':-2,setsar=1"
         subprocess.run(["ffmpeg", "-v", "error", "-y", "-ss", str(c["t0"]), "-i", str(src), "-t", str(c["t1"] - c["t0"]), "-an",
                         "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", "-pix_fmt", "yuv420p",

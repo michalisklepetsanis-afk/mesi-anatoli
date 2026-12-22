@@ -43,5 +43,134 @@
  "afr_s16c": "1961-03-20 Kasavubu Hailed.ogg",
  "afr_s14a": "MT863 - Statements by President Bush and Nelson Mandela - 25 June 1990.webm",
  "afr_s14b": "State Arrival and Dinner for President Nelson Mandela in 1994.webm",
- "afr_s35": "Visit of João de Deus Pinheiro, Member of the EC, to South Africa (I-004052).webm"
+ "afr_s35": "Visit of João de Deus Pinheiro, Member of the EC, to South Africa (I-004052).webm",
+ "e14_b01": {
+  "f": "Military parades in Baghdad and Cairo.ogv",
+  "step": 10
+ },
+ "e14_b07": "1962-03-22 Algeria tense cease fire.ogv",
+ "e14_b10a": "Opening ceremony of Dez Dam by Shah, 14 March 1963 .webm",
+ "e14_b10b": "Mohammad Reza Pahlavi visit to Lorestan, 1963.webm",
+ "e14_b19a": "1967-06-06 Mid-East.ogv",
+ "e14_b19b": "1967-06-09 Egypt Accepts UN Cease-Fire.ogv",
+ "e14_b19c": "1967-06-13 Cease-Fire.ogv",
+ "e14_b28": {
+  "f": "Oil Rich Libya.ogv",
+  "step": 5
+ },
+ "e14_b29": {
+  "f": "King Hussein 1970.ogv",
+  "step": 5
+ },
+ "e15_b01a": {
+  "f": "Sadat Egypt.ogv",
+  "step": 5
+ },
+ "e15_b01b": {
+  "f": "Hafez Assad.ogv",
+  "step": 5
+ },
+ "e15_b05": {
+  "f": "Golda Meir visiting Sinai front, 1973.webm",
+  "step": 5
+ },
+ "e15_b07": {
+  "f": "1974 in Golan.ogv",
+  "step": 10
+ },
+ "e15_b09": "Yassir Arafat.ogv",
+ "e15_b12": "The Third Meeting of the Lebanese National Dialogue Committee (1975).webm",
+ "e15_b16a": "Shah visits Bandar-e Pahlavi, 1970.webm",
+ "e15_b16b": {
+  "f": "Sixteenth anniversary of the Shah and People Revolution, Tehran- 26 January 1978.webm",
+  "step": 5
+ },
+ "e15_b19": {
+  "f": "Shah speech, Women's Day - 27 February 1978.webm",
+  "step": 5
+ },
+ "e15_b21a": "Egyptian President Sadat's Remarks Upon His Arrival at Camp David Summit , 5 September 1978.webm",
+ "e15_b21b": {
+  "f": "President Carter's Remarks at the Camp David Agreement, 17 September 1978.webm",
+  "step": 5
+ },
+ "e15_b22": "Air France Flight 4721 (video) - - Ruhollah Khomeini's return to Iran.webm",
+ "e15_b23a": "Egyptian Prime Minister Begin's Arrives for the Mideast Treaty Signing, 26-27 March 1979.webm",
+ "e15_b23b": {
+  "f": "President Sadat's Addresses delivered at the State Dinner, 26 March 1979.webm",
+  "step": 5
+ },
+ "e16_b02": "Iran Hostage Crisis Newsreel.ogv",
+ "e16_b03": {
+  "f": "Afghanistan 1982 The Struggle for Freedom Continues.webm",
+  "step": 20
+ },
+ "e16_b04": {
+  "f": "Siege of Abadan, Iran–Iraq War.webm",
+  "step": 5
+ },
+ "e16_b07": {
+  "f": "President Reagan and President Sadat of Egypt Departure Remarks on August 6, 1981.webm",
+  "step": 5
+ },
+ "e16_b17": {
+  "f": "President Reagan's Address to the Nation on the Iran-Contra Controversy, November 13, 1986.webm",
+  "step": 10
+ },
+ "e16_b25": "Unification of the Republic of Yemen in Aden, 22 May 1990.webm",
+ "e16_b26": {
+  "f": "MT969 Address to the Nation Concerning Iraq's Invasion of Kuwait - 08 August 1990.webm",
+  "step": 10
+ },
+ "e16_b27": "USS Valley Forge CG50 Desert Storm Video 1.webm",
+ "e17_b03": {
+  "f": "Signing of the Israeli-Palestinian Declaration of Principles.webm",
+  "step": 20
+ },
+ "e17_b06": "Channel 2 - Israel–Jordan peace treaty.webm",
+ "e17_b07": {
+  "f": "Pres. Clinton at Israeli-Palestinian Interim Agreement (1995).webm",
+  "step": 30
+ },
+ "e17_b08a": {
+  "f": "President Clinton's Remarks on the Death of PM Rabin (1995).webm",
+  "step": 5
+ },
+ "e17_b08b": {
+  "f": "Mubarak - Yitzhak Rabin's Funeral.ogv",
+  "step": 5
+ },
+ "e17_b12": "Inauguration of Mohammad Khatami - August 3, 1997 (Video speech of Khamenei,1000 - 1018).webm",
+ "e17_b16": {
+  "f": "Events Re Funeral of King Hussein (1999).webm",
+  "step": 20
+ },
+ "e17_b19": "Photo-Op of President Clinton with Prime Minister Barak and Chairman Arafat at Camp David.webm",
+ "e17_b23": "U.S. President George W. Bush's bullhorn address at Ground Zero in New York City on 14 September 2001.webm",
+ "e17_b26": "Visit of Recep Tayyip Erdoğan, leader of AKP Turkish Party (Justice and Development Party), to Romano Prodi (I-041093).webm",
+ "e18_b01a": "Grateful Iraqis welcome American Marines during the 2003 Invasion of Iraq.ogv",
+ "e18_b01b": "US Marines in the UN Building in Baghdad 2003.ogv",
+ "e18_b01c": {
+  "f": "President George W. Bush Addresses the Nation on Saddam Hussein.webm",
+  "step": 10
+ },
+ "e18_b11": "Lebanon-destroyed infrastructure 2006.ogv",
+ "e18_b15": "Aljazeeraasset-GAZAMARKETD100109921.ogv",
+ "e18_b18a": "Dancing for Iraqiya - Flickr - Al Jazeera English.ogv",
+ "e18_b18b": {
+  "f": "President Obama on Ending War in Iraq.ogv",
+  "step": 5
+ },
+ "e18_b19": "Footage of vox pops about the situation in Tunisia in 26.01.2011 from Al Jazeera.ogv",
+ "e18_b20a": "Al jazeera 2011 egypt protests.ogv",
+ "e18_b20b": "Demonstration in Tahrir Square Against Mubarak - 30Jan2011.webm",
+ "e18_b21": "2011 Libyan uprising Voice of America.ogv",
+ "e18_b23a": "Anti-government protest in Assi square of Hama.ogv",
+ "e18_b23b": "Hama Yalla Erhal Ya Bashar 2011-7-2.ogv",
+ "e18_b24": {
+  "f": "President Obama on Death of Osama bin Laden no watermark.webm",
+  "step": 5
+ },
+ "e18_b29a": "Anti-Morsi Protesters outside of US Embasy in Egypt.webm",
+ "e18_b29b": "Before Friday of Rage in Egypt (2013-08-16).webm"
 }
