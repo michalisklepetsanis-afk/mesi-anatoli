@@ -45,7 +45,29 @@
    "tr": 0,
    "reg": [
     "irq"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b01a.mp4",
+      "caption": "Ιρακινοί στους δρόμους της Βαγδάτης, 09/04/2003",
+      "creator": "Mike Scotti (USMC)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 10.0
+     },
+     {
+      "file": "video/arx_e18_b01c.mp4",
+      "caption": "Ο Τζορτζ Μπους δίνει τελεσίγραφο στον Σαντάμ Χουσεΐν, 17/03/2003",
+      "creator": "National Archives and Records Administration",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b02",
@@ -135,13 +157,13 @@
    "t": "Ο θάνατος του Αραφάτ· ο Αμπάς πρόεδρος",
    "place": "Ραμάλα",
    "img": {
-    "commons": "Mahmoud Abbas 2007.jpg",
-    "file": "img/b05.jpg",
-    "caption": "Ο Μαχμούντ Αμπάς",
-    "creator": "Matty Stern (U.S. Embassy, Tel Aviv)",
+    "commons": "Mahmoud Abbas May 2017.jpg",
+    "file": "img/b05_n.jpg",
+    "caption": "Ο Μαχμούντ Αμπάς, 2017",
+    "creator": "Kremlin.ru",
     "kind": "φωτογραφία",
-    "license": "Κοινό κτήμα",
-    "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abbas_2007.jpg"
+    "license": "CC BY 4.0",
+    "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abbas_May_2017.jpg"
    },
    "pts": [
     [
@@ -353,7 +375,20 @@
    "tr": 1,
    "reg": [
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b11.mp4",
+      "caption": "Χάρτης: τα πλήγματα στις υποδομές του Λιβάνου, 2006",
+      "creator": "Sabrina Schneider & Can D. Kissling",
+      "license": "CC BY 2.5",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 18.0
+     }
+    ]
+   }
   },
   {
    "id": "b12",
@@ -461,7 +496,20 @@
    "tr": 0,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b15.mp4",
+      "caption": "Η αγορά της Γάζας, Ιανουάριος 2009",
+      "creator": "Al Jazeera",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 10.0
+     }
+    ]
+   }
   },
   {
    "id": "b16",
@@ -548,7 +596,29 @@
    "tr": 1,
    "reg": [
     "irq"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b18a.mp4",
+      "caption": "Οπαδοί της Ιρακίγια γιορτάζουν μετά τις εκλογές, 2010",
+      "creator": "Al Jazeera English",
+      "license": "CC BY-SA 2.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e18_b18b.mp4",
+      "caption": "Ο Ομπάμα ανακοινώνει το τέλος του πολέμου στο Ιράκ, 2011",
+      "creator": "White House",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b19",
@@ -586,7 +656,20 @@
    "tr": 0,
    "reg": [
     "mag"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b19.mp4",
+      "caption": "Τυνήσιοι μιλούν για την κατάσταση στη χώρα, 26/01/2011",
+      "creator": "Al Jazeera",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b20",
@@ -624,7 +707,29 @@
    "tr": 1,
    "reg": [
     "egy"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b20a.mp4",
+      "caption": "Διαδηλωτές σε γέφυρα του Κάιρου, Ιανουάριος 2011",
+      "creator": "Al Jazeera",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     },
+     {
+      "file": "video/arx_e18_b20b.mp4",
+      "caption": "Διαδηλωτές στην πλατεία Ταχρίρ, 30/01/2011",
+      "creator": "Ramy Raoof",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b21",
@@ -667,7 +772,20 @@
    "tr": 1,
    "reg": [
     "mag"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b21.mp4",
+      "caption": "Συγκέντρωση στη Βεγγάζη, 2011",
+      "creator": "Phil Ittner, VOA News",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b22",
@@ -731,7 +849,20 @@
    "tr": 1,
    "reg": [
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b23a.mp4",
+      "caption": "Αντικυβερνητική διαδήλωση στην πλατεία Άσι της Χάμα, 2011",
+      "creator": "Syrian Revolution Network",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b24",
@@ -758,7 +889,20 @@
    "tr": 1,
    "reg": [
     "cas"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b24.mp4",
+      "caption": "Ο Ομπάμα ανακοινώνει τον θάνατο του Οσάμα μπιν Λάντεν, 01/05/2011",
+      "creator": "White House",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b25",
@@ -896,7 +1040,20 @@
    "tr": 1,
    "reg": [
     "egy"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e18_b29a.mp4",
+      "caption": "Διαδηλωτές κατά του Μόρσι στο Κάιρο, 2013",
+      "creator": "Democracy Now",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b30",

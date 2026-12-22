@@ -51,7 +51,29 @@
    "reg": [
     "egy",
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b01a.mp4",
+      "caption": "Ο πρόεδρος Ανουάρ Σαντάτ, δεκαετία 1970",
+      "creator": "National Archives",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     },
+     {
+      "file": "video/arx_e15_b01b.mp4",
+      "caption": "Ο Χάφεζ αλ-Άσαντ επιθεωρεί στρατιωτικά τμήματα, δεκαετία 1970",
+      "creator": "Visnews",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b02",
@@ -159,7 +181,20 @@
     "egy",
     "lev",
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b05.mp4",
+      "caption": "Η Γκόλντα Μέιρ με στρατιώτες στο μέτωπο του Σινά, 1973",
+      "creator": "IDF Spokesperson's Unit",
+      "license": "CC BY-SA 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b06",
@@ -230,7 +265,20 @@
    "reg": [
     "egy",
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b07.mp4",
+      "caption": "Η Κουνέιτρα στα υψίπεδα του Γκολάν, 1974",
+      "creator": "National Archives",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 18.0
+     }
+    ]
+   }
   },
   {
    "id": "b08",
@@ -247,17 +295,6 @@
     "license": "Κοινό κτήμα",
     "url": "https://commons.wikimedia.org/wiki/File:A-scene-during-the-Egyptian-Peoples-Assembly-in-Cairo-1977-352030009514.jpg"
    },
-   "more": [
-    {
-     "commons": "1977 Cairo riots and fires.jpg",
-     "file": "img/b08_2.jpg",
-     "caption": "Διαδηλωτές στο Κάιρο, ταραχές του ψωμιού, Ιανουάριος 1977",
-     "creator": "CBS",
-     "kind": "φωτογραφία",
-     "license": "Κοινό κτήμα",
-     "url": "https://commons.wikimedia.org/wiki/File:1977_Cairo_riots_and_fires.jpg"
-    }
-   ],
    "pts": [
     [
      "Κάιρο",
@@ -311,7 +348,20 @@
    "tr": 1,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b09.mp4",
+      "caption": "Ο Γιασέρ Αραφάτ μιλά σε συγκέντρωση, δεκαετία 1970",
+      "creator": "Visnews",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b10",
@@ -393,7 +443,20 @@
    "tr": 1,
    "reg": [
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b12.mp4",
+      "caption": "Η Επιτροπή Εθνικού Διαλόγου του Λιβάνου, 1975",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b13",
@@ -523,7 +586,29 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b16a.mp4",
+      "caption": "Ο σάχης στο Μπαντάρ-ε Παχλαβί, 1970",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     },
+     {
+      "file": "video/arx_e15_b16b.mp4",
+      "caption": "Πορεία για την επέτειο της «Λευκής Επανάστασης» στην Τεχεράνη, 26/01/1978",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b17",
@@ -626,7 +711,20 @@
    "tr": 0,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b19.mp4",
+      "caption": "Ο σάχης μιλά για την Ημέρα της Γυναίκας, 27/02/1978",
+      "creator": "National Iranian Radio and Television",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b20",
@@ -683,7 +781,29 @@
    "reg": [
     "egy",
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b21a.mp4",
+      "caption": "Ο Σαντάτ φτάνει στο Καμπ Ντέιβιντ, 05/09/1978",
+      "creator": "Central Intelligence Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     },
+     {
+      "file": "video/arx_e15_b21b.mp4",
+      "caption": "Κάρτερ, Σαντάτ και Μπεγκίν ανακοινώνουν τις Συμφωνίες του Καμπ Ντέιβιντ, 17/09/1978",
+      "creator": "Central Intelligence Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b22",
@@ -721,7 +841,20 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b22.mp4",
+      "caption": "Ο Χομεϊνί κατεβαίνει από το αεροπλάνο στην Τεχεράνη, 01/02/1979",
+      "creator": "emam.com",
+      "license": "CC BY 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b23",
@@ -749,7 +882,29 @@
    "reg": [
     "egy",
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e15_b23a.mp4",
+      "caption": "Ο Μεναχέμ Μπεγκίν φτάνει στην Ουάσιγκτον για την υπογραφή της συνθήκης, Μάρτιος 1979",
+      "creator": "Central Intelligence Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     },
+     {
+      "file": "video/arx_e15_b23b.mp4",
+      "caption": "Ο Σαντάτ στο επίσημο δείπνο για τη συνθήκη ειρήνης, 26/03/1979",
+      "creator": "Central Intelligence Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b24",

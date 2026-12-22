@@ -83,7 +83,20 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b02.mp4",
+      "caption": "Διαδηλωτές στην Τεχεράνη, Νοέμβριος 1979",
+      "creator": "U.S. Information Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b03",
@@ -143,13 +156,13 @@
    "t": "Το πραξικόπημα του 1980 στην Τουρκία",
    "place": "Άγκυρα",
    "img": {
-    "commons": "Kenan Evren (1982).JPG",
-    "file": "img/b05.jpg",
+    "commons": "1982 Kenan Evren presedintele Turciei la MIRSR.JPG",
+    "file": "img/b05_n.jpg",
     "caption": "Ο στρατηγός Κενάν Εβρέν, 1982",
     "creator": "Άγνωστος δημιουργός",
     "kind": "φωτογραφία",
     "license": "Κοινό κτήμα",
-    "url": "https://commons.wikimedia.org/wiki/File:Kenan_Evren_(1982).JPG"
+    "url": "https://commons.wikimedia.org/wiki/File:1982_Kenan_Evren_presedintele_Turciei_la_MIRSR.JPG"
    },
    "pts": [
     [
@@ -237,7 +250,20 @@
    "tr": 1,
    "reg": [
     "egy"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b07.mp4",
+      "caption": "Ο Ρίγκαν και ο Σαντάτ στον Λευκό Οίκο, 06/08/1981",
+      "creator": "Reagan Library",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b08",
@@ -531,7 +557,20 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b17.mp4",
+      "caption": "Ο Ρίγκαν μιλά για την υπόθεση Ιράν–Κόντρας, 13/11/1986",
+      "creator": "Reagan Library",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b18",
@@ -763,7 +802,20 @@
    "tr": 1,
    "reg": [
     "ara"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b25.mp4",
+      "caption": "Η σημαία της ενωμένης Υεμένης υψώνεται στο Άντεν, 22/05/1990",
+      "creator": "Yemen Today Post",
+      "license": "CC BY 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b26",
@@ -791,7 +843,20 @@
    "reg": [
     "irq",
     "ara"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b26.mp4",
+      "caption": "Ο Τζορτζ Μπους ανακοινώνει την αποστολή δυνάμεων στη Σαουδική Αραβία, 08/08/1990",
+      "creator": "George H. W. Bush Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b27",
@@ -835,7 +900,20 @@
    "reg": [
     "irq",
     "ara"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e16_b27.mp4",
+      "caption": "Το καταδρομικό USS Valley Forge στον Κόλπο, 14/12/1990",
+      "creator": "Charlie Greene",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b28",

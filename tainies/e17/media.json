@@ -110,7 +110,20 @@
    "tr": 1,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b03.mp4",
+      "caption": "Η υπογραφή της Διακήρυξης Αρχών στον Λευκό Οίκο, 13/09/1993",
+      "creator": "Clinton Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b04",
@@ -207,7 +220,20 @@
    "tr": 0,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b06.mp4",
+      "caption": "Ράμπιν, Κλίντον και Χουσεΐν, 1994",
+      "creator": "Israeli News Company",
+      "license": "CC BY-SA 3.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 10.0
+     }
+    ]
+   }
   },
   {
    "id": "b07",
@@ -225,7 +251,20 @@
    "tr": 0,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b07.mp4",
+      "caption": "Η υπογραφή της Ενδιάμεσης Συμφωνίας (Όσλο ΙΙ), 28/09/1995",
+      "creator": "Clinton Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 15.0
+     }
+    ]
+   }
   },
   {
    "id": "b08",
@@ -263,7 +302,29 @@
    "tr": 0,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b08a.mp4",
+      "caption": "Ο Κλίντον για τη δολοφονία του Ράμπιν, 04/11/1995",
+      "creator": "Clinton Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     },
+     {
+      "file": "video/arx_e17_b08b.mp4",
+      "caption": "Ο Μουμπάρακ στην κηδεία του Ράμπιν, 06/11/1995",
+      "creator": "Clinton Presidential Library (NARA)",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 12.0
+     }
+    ]
+   }
   },
   {
    "id": "b09",
@@ -371,7 +432,20 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b12.mp4",
+      "caption": "Ο Αλί Χαμενεΐ στην τελετή επικύρωσης του Χαταμί, 03/08/1997",
+      "creator": "khamenei.ir",
+      "license": "CC BY 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 16.0
+     }
+    ]
+   }
   },
   {
    "id": "b13",
@@ -466,7 +540,20 @@
    "tr": 1,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b16.mp4",
+      "caption": "Η κηδεία του βασιλιά Χουσεΐν στο Αμμάν, 08/02/1999",
+      "creator": "Clinton Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 16.0
+     }
+    ]
+   }
   },
   {
    "id": "b17",
@@ -547,7 +634,20 @@
    "tr": 1,
    "reg": [
     "pal"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b19.mp4",
+      "caption": "Ο Κλίντον με τον Μπαράκ και τον Αραφάτ στο Καμπ Ντέιβιντ, 11/07/2000",
+      "creator": "Clinton Presidential Library",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b20",
@@ -655,7 +755,20 @@
    "tr": 1,
    "reg": [
     "cas"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b23.mp4",
+      "caption": "Ο Μπους με τηλεβόα στο Γκράουντ Ζίρο, 14/09/2001",
+      "creator": "White House Communications Agency",
+      "license": "Κοινό κτήμα",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   },
   {
    "id": "b24",
@@ -741,7 +854,20 @@
    "tr": 1,
    "reg": [
     "ana"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "video/arx_e17_b26.mp4",
+      "caption": "Ο Ερντογάν συναντά τον Ρομάνο Πρόντι στις Βρυξέλλες, 20/11/2002",
+      "creator": "Άγνωστος δημιουργός",
+      "license": "CC BY 4.0",
+      "note": "Αρχειακό φιλμ εποχής",
+      "arx": 1,
+      "dur": 14.0
+     }
+    ]
+   }
   }
  ],
  "quotes_after": {},
