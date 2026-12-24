@@ -960,7 +960,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Port_Said,_entrée_du_port_LCCN2017656971.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e10/video/e10_b05.mp4",
+     "caption": "Η διώρυγα του Σουέζ στη λίμνη Τιμσάχ, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s13",
@@ -1016,7 +1025,16 @@
      "file": "img/s13_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b15_2.mp4",
+     "caption": "Η Αλεξάνδρεια, περ. 1860–1870",
+     "creator": "Wilhelm Hammerschmidt",
+     "license": "Κοινό κτήμα (PDM)",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1860–1870 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s14",
@@ -1147,7 +1165,24 @@
      "url": "https://commons.wikimedia.org/wiki/File:Die_Kubba_in_Omm_Ferman,_das_Grabmal_des_Mahdi.png"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e10/video/e10_b02_1.mp4",
+     "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+     "dur": 5.8
+    },
+    {
+     "file": "../tainies/e10/video/e10_b31.mp4",
+     "caption": "Το κανάλι Μαχμουντίγια στην Αλεξάνδρεια, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s16",

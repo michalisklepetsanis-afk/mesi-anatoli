@@ -269,17 +269,20 @@ function fid(f){if(f.id!=null&&f.id!=="")return +f.id;return f.properties&&/Soma
 async function initMap(){
   try{
     if(!window.d3||!window.topojson)throw 0;
-    const w=await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-10m.json").then(r=>r.json());
+    const w=await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json").then(r=>r.json());
     FEAT=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=="Antarctica");
     [818].forEach(x=>AFR.add(x));
-    for(const f of FEAT)f._id=fid(f);
+    for(const f of FEAT){f._id=fid(f);f._c=d3.geoCentroid(f);const b=d3.geoBounds(f);f._r=Math.max(...[[b[0][0],b[0][1]],[b[1][0],b[0][1]],[b[0][0],b[1][1]],[b[1][0],b[1][1]]].map(q=>d3.geoDistance(f._c,q)));if(b[0][0]>b[1][0])f._r=Math.PI}
     MAPOK=true;resize();VIEW=fitView([]);draw();drawMini(null);
   }catch(e){MAPOK=false;cv.style.display="none"}
 }
 function resize(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;BASE=Math.min(innerWidth,innerHeight);if(MAPOK)draw()}
 addEventListener("resize",resize);
-function proj(v){return d3.geoAzimuthalEqualArea().rotate([-v.c[0],-v.c[1]]).scale(BASE*v.s).translate([innerWidth*.5,innerHeight*.5]).clipAngle(150).precision(.5)}
-function fitView(pts){
+function proj(v){return d3.geoAzimuthalEqualArea().rotate([-v.c[0],-v.c[1]]).scale(BASE*v.s).translate([innerWidth*.5,innerHeight*.5]).clipAngle(150).precision(1)}
+const HOMEC=[30.5,27];
+/* κάδρο μόνο από τους κύριους τόπους: οι μακρινοί (Λονδίνο, Ουάσιγκτον κ.λπ.) δεν ανοίγουν τον χάρτη */
+function mainPts(pts){if(!pts||pts.length<2)return pts||[];const k=pts.filter(p=>d3.geoDistance(HOMEC,[p[1],p[2]])*180/Math.PI<=25);return k.length?k:pts.slice(0,1)}
+function fitView(pts){pts=mainPts(pts);
   const P=pts.length?pts.map(p=>[p[1],p[2]]):[[24.8,22],[36,22],[36,31.7],[24.8,31.7]];
   const c=pts.length?d3.geoCentroid({type:"MultiPoint",coordinates:P}):[30.5,27];
   const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]).scale(1).translate([0,0]);
@@ -291,12 +294,12 @@ function fitView(pts){
 }
 function flyTo(v,dur){
   const a={c:VIEW.c.slice(),s:VIEW.s},b=v,gi=d3.geoInterpolate(a.c,b.c),dist=d3.geoDistance(a.c,b.c)*180/Math.PI;
-  const hop=Math.min(.55,dist/70)+(Math.abs(Math.log(b.s/a.s))>.4?.1:0);
+  const hop=dist>12?Math.min(.15,dist/150):0;
   FLYF={a,b,gi,hop,t0:performance.now(),dur:dur*1000};
 }
 function stepFly(){
   if(!FLYF)return;const f=FLYF;let e=(performance.now()-f.t0)/f.dur;if(e>=1){VIEW={c:f.b.c,s:f.b.s};FLYF=null;return}
-  e=e<.5?2*e*e:1-Math.pow(-2*e+2,2)/2;
+  e=e<.5?4*e*e*e:1-Math.pow(-2*e+2,3)/2;
   const s=Math.exp(Math.log(f.a.s)*(1-e)+Math.log(f.b.s)*e)*(1-f.hop*Math.sin(Math.PI*e));
   VIEW={c:f.gi(e),s};
 }
@@ -316,9 +319,10 @@ function draw(){
   cx.fillStyle=g;cx.fillRect(0,0,W,H);
   cx.beginPath();path(d3.geoGraticule10());cx.strokeStyle="rgba(255,255,255,.05)";cx.lineWidth=1;cx.stroke();
   if(MODE&&MODE.k==="th")drawBuffers(path,pj);
-  for(const f of FEAT){cx.beginPath();path(f);cx.fillStyle=fillOf(f._id);cx.fill();cx.strokeStyle="rgba(10,18,25,.9)";cx.lineWidth=.6;cx.stroke()}
+  const VR=Math.hypot(W,H)/2/(BASE*VIEW.s)*1.15,vis=f=>d3.geoDistance(f._c,VIEW.c)-f._r<VR;
+  for(const f of FEAT){if(!vis(f))continue;cx.beginPath();path(f);cx.fillStyle=fillOf(f._id);cx.fill();cx.strokeStyle="rgba(10,18,25,.9)";cx.lineWidth=.6;cx.stroke()}
   if(MODE&&MODE.k==="th")drawLines(path,pj);
-  for(const f of FEAT)if(HIL.has(f._id)){cx.beginPath();path(f);cx.fillStyle="rgba(255,225,150,.16)";cx.fill();cx.strokeStyle="#f0c060";cx.lineWidth=2;cx.stroke()}
+  for(const f of FEAT)if(HIL.has(f._id)&&vis(f)){cx.beginPath();path(f);cx.fillStyle="rgba(255,225,150,.16)";cx.fill();cx.strokeStyle="#f0c060";cx.lineWidth=2;cx.stroke()}
   cx.font=`${Math.round(Math.max(13,BASE*.019))}px "Noto Sans","Segoe UI",sans-serif`;cx.textBaseline="middle";
   const used=[];
   for(const p of PTS){const q=pj([p[1],p[2]]);if(!q)continue;const[x,y]=q;
@@ -351,7 +355,8 @@ function drawLines(path,pj){
       cx.beginPath();cx.moveTo(b[0],b[1]);cx.lineTo(b[0]-h*Math.cos(ang-.45),b[1]-h*Math.sin(ang-.45));cx.lineTo(b[0]-h*Math.cos(ang+.45),b[1]-h*Math.sin(ang+.45));cx.closePath();cx.fillStyle=col;cx.fill()}}
   cx.restore();
 }
-function loop(){if(mapVis||FLYF){stepFly();draw()}requestAnimationFrame(loop)}
+let LASTK="";
+function loop(){if(mapVis||FLYF){stepFly();const k=VIEW.c[0].toFixed(4)+VIEW.c[1].toFixed(4)+VIEW.s.toFixed(4)+"|"+YEAR+"|"+MAPV+"|"+innerWidth+"x"+innerHeight;if(FLYF||k!==LASTK){LASTK=k;draw()}}requestAnimationFrame(loop)}
 requestAnimationFrame(loop);
 function legendFor(m){
   const L=$("legend");if(!m){L.classList.remove("on");return}
@@ -360,8 +365,9 @@ function legendFor(m){
   else L.innerHTML=`<b>Ανεξαρτησία</b><br><i style="background:#c9a86a"></i>Ανεξάρτητα κράτη<br><i style="background:#55524c"></i>Ακόμη υπό αποικιακή ή λευκή μειονοτική κυριαρχία<small>Χρονιά της πρώτης αναγνωρισμένης ανεξαρτησίας, στα σημερινά σύνορα. Πηγή: Wikipedia, «Decolonisation of Africa».</small>`;
   L.classList.add("on");
 }
+let MAPV=0;
 function showMap(c,dur){
-  if(!MAPOK)return false;
+  if(!MAPOK)return false;MAPV++;
   MODE=c.map;HIL=new Set(c.cc);PTS=c.pts;YEAR=MODE&&MODE.k==="anim"?MODE.y0:null;
   const v=fitView(c.view||c.pts);if(!c.pts.length&&!c.view)Object.assign(v,fitView([]));
   flyTo(v,Math.min(FLY,Math.max(1.2,dur*.4)));mapVis=true;legendFor(MODE);return true;
@@ -423,7 +429,7 @@ function setChyron(c){
 }
 function setCredit(im,clip){
   const el=$("credit");
-  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${clip.src!=null||clip.arx?esc(clip.creator)+" · "+esc(clip.license)+" · Wikimedia Commons<br>":""}<span class="ai">${esc(clip.note)}</span>`;el.classList.add("on")}
+  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${clip.src!=null||clip.arx||clip.creator?esc(clip.creator)+" · "+esc(clip.license)+" · Wikimedia Commons<br>":""}<span class="ai">${esc(clip.note)}</span>`;el.classList.add("on")}
   else if(im){el.innerHTML=`${esc(im.caption)}<br>${esc(im.creator)} · ${esc(im.license)} · Wikimedia Commons`;el.classList.add("on")}
   else if(im===0){el.innerHTML=`Χάρτης: Natural Earth (κοινό κτήμα) · σημερινά σύνορα`;el.classList.add("on")}
   else el.classList.remove("on");
@@ -496,7 +502,7 @@ function creditsHTML(){
   h+=`<h3>Εικόνες (Wikimedia Commons)</h3>`+ims.map(im=>`<p>${esc(im.caption)}<br><span class="s">${esc(im.creator)} · ${esc(im.license)} · ${esc(im.commons)}</span></p>`).join("");
   const ax=M.cards.flatMap(c=>c.clips).filter(x=>x.arx);
   if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${esc(x.creator)} · ${esc(x.license)}</span></p>`).join("");
-  if(M.cards.some(c=>c.clips.some(x=>!x.arx)))h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη, από εικόνες εποχής· δεν είναι αρχειακό φιλμ.</p>`;
+  if(M.cards.some(c=>c.clips.some(x=>!x.arx)))h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη, από εικόνες εποχής· δεν είναι αρχειακό φιλμ.</p>`+M.cards.flatMap(c=>c.clips).filter(x=>!x.arx&&x.creator).map(x=>`<p>${esc(x.caption)}<br><span class="s">Εικόνα-πηγή: ${esc(x.creator)} · ${esc(x.license)} · ${esc(x.note)}</span></p>`).join("");
   h+=`<h3>Χάρτες</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · ισεμβαδική αζιμουθιακή προβολή</p><p class="s">Οι θεματικοί χάρτες με βέλη (εκστρατείες του Μωχάμεντ Άλι, 1956, 1967, 1973) είναι σχηματικοί και δεν δείχνουν ακριβείς διαδρομές.</p><h3>Χρονολόγιο</h3><p class="s">Χρονολογίες της αρχαιότητας κατά την UCLA Encyclopedia of Egyptology· της μεσαιωνικής και νεότερης περιόδου κατά Vatikiotis και Hourani. Οι περίοδοι δεν σχεδιάζονται σε κλίμακα χρόνου.</p>`;
   h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Η αφήγηση φτάνει ως το πραξικόπημα του 2013 και την εκλογή του 2014. Όπου οι πηγές διαφωνούν, η αφήγηση το σημειώνει ή κρατά τη διατύπωση που χωρά και στις δύο.</p>`;
   return h;
