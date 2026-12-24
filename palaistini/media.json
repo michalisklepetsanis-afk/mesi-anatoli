@@ -1,0 +1,3334 @@
+{
+ "title": "Παλαιστίνη και Ισραήλ",
+ "sub": "Μια γη, δύο λαοί",
+ "years": "1881 – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Μια γη, δύο εθνικισμοί",
+   "r": "1881–1917",
+   "hl": [
+    0
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Η Εντολή",
+   "r": "1917–1947",
+   "hl": [
+    1,
+    2
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "1948 και η νέα τάξη",
+   "r": "1947–1967",
+   "hl": [
+    3,
+    4
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Κατοχή και ένοπλος αγώνας",
+   "r": "1967–1987",
+   "hl": [
+    5,
+    6
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Από την Ιντιφάντα στο Όσλο",
+   "r": "1987–2000",
+   "hl": [
+    7
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Δεύτερη Ιντιφάντα, τείχος, Γάζα",
+   "r": "2000–2014",
+   "hl": [
+    8,
+    9
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Από το 2014 στο 2026",
+   "r": "2014–2026",
+   "hl": [
+    9,
+    10,
+    11
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Μια γη, δύο λαοί",
+   "r": "1881–2026",
+   "hl": [
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "ott",
+   "Οθωμανοί και Εντολή"
+  ],
+  [
+   "zion",
+   "Σιωνισμός και Ισραήλ"
+  ],
+  [
+   "pal",
+   "Παλαιστινιακό κίνημα"
+  ],
+  [
+   "war",
+   "Πόλεμοι"
+  ],
+  [
+   "dipl",
+   "Διπλωματία"
+  ],
+  [
+   "ref",
+   "Πρόσφυγες και κατοχή"
+  ],
+  [
+   "pow",
+   "Ξένες δυνάμεις"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "1881–1914",
+   "t": "Η οθωμανική Παλαιστίνη και οι πρώτες αλιγιές",
+   "place": "Ιερουσαλήμ, Γιάφα, Ρισόν λε-Τσιόν, Χάιφα, Ναμπλούς",
+   "pages": "IW Πρόλογος · ΓΝ · SAN",
+   "regs": [
+    "ott",
+    "zion"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ],
+    [
+     "Ρισόν λε-Τσιόν",
+     34.8,
+     31.96
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ],
+    [
+     "Ναμπλούς",
+     35.26,
+     32.22
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Rishon LeZion1 (before 1899).jpg",
+     "file": "../tainies/e10/img/b01.jpg",
+     "caption": "Δρόμος στο Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Rishon_LeZion1_(before_1899).jpg"
+    },
+    {
+     "commons": "The Jaffa Gate, Jerusalem, Holy Land-LCCN2002724999.jpg",
+     "file": "../tainies/e10/img/b01_3.jpg",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Jaffa_Gate,_Jerusalem,_Holy_Land-LCCN2002724999.jpg"
+    },
+    {
+     "commons": "Winery in Rishon LeZion1 (before 1899).jpg",
+     "file": "../tainies/e10/img/b08_2.jpg",
+     "caption": "Το οινοποιείο του Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Winery_in_Rishon_LeZion1_(before_1899).jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e10/video/e10_b01.mp4",
+     "caption": "Δρόμος στο Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από φωτογραφία του 1899 · όχι αρχειακό φιλμ",
+     "dur": 10.0
+    },
+    {
+     "file": "../tainies/e10/video/arx_e10_b08.mp4",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, Απρίλιος 1897",
+     "creator": "Alexandre Promio (Lumière)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "1896–1923",
+   "t": "Σιωνισμός, αραβικός εθνικισμός και το «σιδερένιο τείχος»",
+   "place": "Βασιλεία, Ιερουσαλήμ, Δαμασκός, Γιάφα",
+   "pages": "IW Πρόλογος · SAN · BAU",
+   "regs": [
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275,
+    760,
+    756
+   ],
+   "pts": [
+    [
+     "Βασιλεία",
+     7.59,
+     47.56
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Theodor Herzl.jpg",
+     "caption": "Ο Τέοντορ Χερτσλ, 1897",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Theodor_Herzl.jpg",
+     "file": "img/s02_1.jpg"
+    },
+    {
+     "commons": "Wilhelm II debarking Haifa 1898.jpg",
+     "file": "../tainies/e10/img/b11.jpg",
+     "caption": "Ο Γουλιέλμος Β΄ αποβιβάζεται στη Χάιφα, 1898",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_II_debarking_Haifa_1898.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "1914–1918",
+   "t": "Ο Μεγάλος Πόλεμος: υποσχέσεις σε όλους",
+   "place": "Κωνσταντινούπολη, Κάιρο, Μέκκα, Ιερουσαλήμ, Δαμασκός",
+   "pages": "IW Πρόλογος · SHL",
+   "regs": [
+    "ott",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    792,
+    818,
+    682,
+    760,
+    826
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Allenby Enters Jerusalem by Jaffa Gate.jpg",
+     "file": "../tainies/e11/img/b09_2.jpg",
+     "caption": "Ο Άλενμπι μπαίνει στην Ιερουσαλήμ από την Πύλη της Γιάφας, 11 Δεκεμβρίου 1917",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Allenby_Enters_Jerusalem_by_Jaffa_Gate.jpg"
+    },
+    {
+     "commons": "Entry of Field Marshall Allenby, Jerusalem, December 11th, 1917. British troops entering Jaffa Gate LOC matpc.02225.jpg",
+     "file": "../tainies/e11/img/b09.jpg",
+     "caption": "Βρετανικά στρατεύματα στην Πύλη της Γιάφας, Ιερουσαλήμ, 11 Δεκεμβρίου 1917",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Entry_of_Field_Marshall_Allenby,_Jerusalem,_December_11th,_1917._British_troops_entering_Jaffa_Gate_LOC_matpc.02225.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e11/video/e11_b09_1.mp4",
+     "caption": "Βρετανικά στρατεύματα στην Πύλη της Γιάφας, Ιερουσαλήμ, 11 Δεκεμβρίου 1917",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1917 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    },
+    {
+     "file": "../tainies/e11/video/arx_e11_b09.mp4",
+     "caption": "Η είσοδος του Άλενμπι στην Ιερουσαλήμ, Δεκέμβριος 1917",
+     "creator": "War Office Cinema Committee",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 1,
+   "d": "2 Νοεμβρίου 1917",
+   "t": "Η Διακήρυξη Μπαλφούρ",
+   "place": "Λονδίνο, Ιερουσαλήμ",
+   "pages": "SHL · REN · GUT · MAT · IW Πρόλογος",
+   "regs": [
+    "zion",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    826
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Balfour declaration unmarked.jpg",
+     "file": "../tainies/e11/img/b10.jpg",
+     "caption": "Η Διακήρυξη Μπάλφουρ, 2 Νοεμβρίου 1917",
+     "creator": "Έγγραφο",
+     "kind": "έγγραφο",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "1920–1935",
+   "t": "Η Εντολή και το Γισούβ",
+   "place": "Ιερουσαλήμ, Τελ Αβίβ, Χάιφα, Γιάφα",
+   "pages": "SAN · IW Πρόλογος · ΓΝ",
+   "regs": [
+    "ott",
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275,
+    400,
+    826
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The new era in Palestine. The arrival of Sir Herbert Samuel, H.B.M. high commissioner, etc. Sir Herbert Samuel, the high commissioner. LOC matpc.02287.jpg",
+     "file": "../tainies/e11/img/b20.jpg",
+     "caption": "Η άφιξη του ύπατου αρμοστή Χέρμπερτ Σάμιουελ, 1920",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_new_era_in_Palestine._The_arrival_of_Sir_Herbert_Samuel,_H.B.M._high_commissioner,_etc._Sir_Herbert_Samuel,_the_high_commissioner._LOC_matpc.02287.jpg"
+    },
+    {
+     "commons": "The new era in Palestine. The arrival of Sir Herbert Samuel, H.B.M. high commissioner, etc. Sir Herbert Samuel, greeting the grand mufti. LOC matpc.02288.jpg",
+     "file": "../tainies/e11/img/b20_2.jpg",
+     "caption": "Ο Σάμιουελ χαιρετά τον μουφτή της Ιερουσαλήμ, 1920",
+     "creator": "American Colony Photo Dept. · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_new_era_in_Palestine._The_arrival_of_Sir_Herbert_Samuel,_H.B.M._high_commissioner,_etc._Sir_Herbert_Samuel,_greeting_the_grand_mufti._LOC_matpc.02288.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e11/video/arx_e11_b20.mp4",
+     "caption": "Ιερουσαλήμ: ο Θόλος του Βράχου, Δεκέμβριος 1919",
+     "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1920–1929",
+   "t": "1920, 1921, 1929: οι πρώτες συγκρούσεις",
+   "place": "Ιερουσαλήμ, Γιάφα, Χεβρώνα, Σάφεντ",
+   "pages": "IW Πρόλογος · ΓΝ",
+   "regs": [
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ],
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ],
+    [
+     "Σάφεντ",
+     35.5,
+     32.97
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Arab protest delegations, demonstrations and strikes against British policy in Palestine (subsequent to the foregoing disturbances (1929 riots)). Western wall of the Temple showing new LOC matpc.15744.jpg",
+     "file": "../tainies/e12/img/b09.jpg",
+     "caption": "Το Τείχος των Δακρύων, 1929–1930",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Arab_protest_delegations,_demonstrations_and_strikes_against_British_policy_in_Palestine_(subsequent_to_the_foregoing_disturbances_(1929_riots))._Western_wall_of_the_Temple_showing_new_LOC_matpc.15744.jpg"
+    },
+    {
+     "commons": "Arab protest delegations, demonstrations and strikes against British policy in Palestine (subsequent to the foregoing disturbances (1929 riots)). Wailing Wall Commission. June and July 1930 LOC matpc.03050.jpg",
+     "file": "../tainies/e12/img/b08.jpg",
+     "caption": "Η Επιτροπή για το Τείχος των Δακρύων, Ιούνιος–Ιούλιος 1930",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Arab_protest_delegations,_demonstrations_and_strikes_against_British_policy_in_Palestine_(subsequent_to_the_foregoing_disturbances_(1929_riots))._Wailing_Wall_Commission._June_and_July_1930_LOC_matpc.03050.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b08.mp4",
+     "caption": "Το Τείχος των Δακρύων, Δεκέμβριος 1919",
+     "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1936–1939",
+   "t": "Η Αραβική Εξέγερση",
+   "place": "Γιάφα, Ναμπλούς, Τζενίν, Ιερουσαλήμ",
+   "pages": "SWE · IW Πρόλογος · SA",
+   "regs": [
+    "pal",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    826
+   ],
+   "pts": [
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ],
+    [
+     "Ναμπλούς",
+     35.26,
+     32.22
+    ],
+    [
+     "Τζενίν",
+     35.3,
+     32.46
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Palestine disturbances 1936. Jaffa harbour as during the six months of strike LOC matpc.18220.jpg",
+     "file": "../tainies/e12/img/b15.jpg",
+     "caption": "Το λιμάνι της Γιάφας στην εξάμηνη απεργία, 1936",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_disturbances_1936._Jaffa_harbour_as_during_the_six_months_of_strike_LOC_matpc.18220.jpg"
+    },
+    {
+     "commons": "Palestine disturbances 1936. Deserted scene in Jewelers market, as it has appeared during the months of strike, otherwise a crowded bazaar LOC matpc.18170.jpg",
+     "file": "../tainies/e12/img/b15_2.jpg",
+     "caption": "Η άδεια αγορά των χρυσοχόων στην απεργία, 1936",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_disturbances_1936._Deserted_scene_in_Jewelers_market,_as_it_has_appeared_during_the_months_of_strike,_otherwise_a_crowded_bazaar_LOC_matpc.18170.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1937–1939",
+   "t": "Η Επιτροπή Πιλ και η Λευκή Βίβλος",
+   "place": "Ιερουσαλήμ, Γαλιλαία, Τελ Αβίβ, Λονδίνο",
+   "pages": "IW Πρόλογος · ΓΝ",
+   "regs": [
+    "pow",
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275,
+    400,
+    826
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γαλιλαία",
+     35.4,
+     32.85
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1937: η πρόταση της Επιτροπής Πιλ (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        35.0,
+        33.2
+       ],
+       [
+        35.4,
+        32.9
+       ],
+       [
+        35.2,
+        32.5
+       ]
+      ],
+      "#6a8fd0",
+      "Εβραϊκό κράτος: Γαλιλαία"
+     ],
+     [
+      [
+       [
+        34.9,
+        32.5
+       ],
+       [
+        34.8,
+        32.2
+       ],
+       [
+        34.7,
+        31.9
+       ]
+      ],
+      "#6a8fd0",
+      "Εβραϊκό κράτος: παράκτια πεδιάδα"
+     ],
+     [
+      [
+       [
+        35.9,
+        31.9
+       ],
+       [
+        35.4,
+        31.5
+       ],
+       [
+        34.9,
+        31.0
+       ]
+      ],
+      "#7fbf7a",
+      "Αραβικό κράτος, ενωμένο με την Υπεριορδανία"
+     ],
+     [
+      [
+       [
+        34.75,
+        32.05
+       ],
+       [
+        35.0,
+        31.9
+       ],
+       [
+        35.23,
+        31.78
+       ]
+      ],
+      "#d9a441",
+      "Βρετανική ζώνη: Ιερουσαλήμ–Γιάφα"
+     ]
+    ],
+    "leg": [
+     [
+      "#6a8fd0",
+      "Εβραϊκό κράτος"
+     ],
+     [
+      "#7fbf7a",
+      "Αραβικό κράτος"
+     ],
+     [
+      "#d9a441",
+      "Βρετανική Εντολή"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (IW Πρόλογος· χάρτης 3 του βιβλίου). Δεν δείχνουν ακριβή σύνορα."
+   },
+   "imgs": [
+    {
+     "commons": "Peel map pd.png",
+     "caption": "Χάρτης: η πρόταση διχοτόμησης της Επιτροπής Πιλ, 1937",
+     "creator": "Ynhockey",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτης",
+     "url": "https://commons.wikimedia.org/wiki/File:Peel_map_pd.png",
+     "file": "img/s08_1.png"
+    },
+    {
+     "commons": "Palestine Disturbances. Lord Peel & the Right Hon. Sir Horace Rumbold, Chairman & Vice Chairman of the Palestine Royal Commission leaving the offices after taking evidence from Arab Higher LOC matpc.18255.jpg",
+     "file": "../tainies/e12/img/b19.jpg",
+     "caption": "Ο λόρδος Πιλ και ο σερ Χόρας Ράμπολντ, 1937",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_Disturbances._Lord_Peel_&_the_Right_Hon._Sir_Horace_Rumbold,_Chairman_&_Vice_Chairman_of_the_Palestine_Royal_Commission_leaving_the_offices_after_taking_evidence_from_Arab_Higher_LOC_matpc.18255.jpg"
+    },
+    {
+     "commons": "Jewish protest demonstrations against Palestine White Paper, May 18, 1939. King George Ave, Jerusalem.jpg",
+     "file": "../tainies/e12/img/b21.jpg",
+     "caption": "Διαδήλωση κατά της Λευκής Βίβλου, Ιερουσαλήμ, 18/05/1939",
+     "creator": "Matson Photo Service, photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Jewish_protest_demonstrations_against_Palestine_White_Paper,_May_18,_1939._King_George_Ave,_Jerusalem.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1939–1946",
+   "t": "Ο Β΄ Παγκόσμιος Πόλεμος, το Ολοκαύτωμα και το πρόγραμμα του Μπιλτμόρ",
+   "place": "Νέα Υόρκη, Ιερουσαλήμ, Τελ Αβίβ",
+   "pages": "IW Πρόλογος · SAN",
+   "regs": [
+    "zion",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    826,
+    840
+   ],
+   "pts": [
+    [
+     "Νέα Υόρκη",
+     -74.0,
+     40.71
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hotel King David, crash of (hotel) on Monday July 22, 1946 LOC matpc.21945.jpg",
+     "file": "../tainies/e13/img/b06.jpg",
+     "caption": "Ιερουσαλήμ, ο χώρος γύρω από το ξενοδοχείο Κινγκ Ντέιβιντ μετά την έκρηξη, 22/07/1946",
+     "creator": "Matson Collection",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hotel_King_David,_crash_of_(hotel)_on_Monday_July_22,_1946_LOC_matpc.21945.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 1,
+   "d": "1947",
+   "t": "1947: η Βρετανία αποχωρεί, το Ψήφισμα 181",
+   "place": "Λονδίνο, Νέα Υόρκη, Ιερουσαλήμ, Γιάφα",
+   "pages": "IW κεφ. 1 · ΓΝ",
+   "regs": [
+    "dipl",
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275,
+    826,
+    840
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Νέα Υόρκη",
+     -74.0,
+     40.71
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γιάφα",
+     34.75,
+     32.05
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1947: το σχέδιο διχοτόμησης του ΟΗΕ (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.6,
+        32.6
+       ],
+       [
+        34.8,
+        32.2
+       ],
+       [
+        34.7,
+        31.8
+       ]
+      ],
+      "#6a8fd0",
+      "Εβραϊκό κράτος: παράκτια πεδιάδα"
+     ],
+     [
+      [
+       [
+        35.6,
+        33.1
+       ],
+       [
+        35.5,
+        32.8
+       ],
+       [
+        35.55,
+        32.5
+       ]
+      ],
+      "#6a8fd0",
+      "Εβραϊκό κράτος: ανατολική Γαλιλαία"
+     ],
+     [
+      [
+       [
+        34.9,
+        31.0
+       ],
+       [
+        34.95,
+        30.5
+       ],
+       [
+        34.95,
+        29.7
+       ]
+      ],
+      "#6a8fd0",
+      "Εβραϊκό κράτος: Νέγκεβ"
+     ],
+     [
+      [
+       [
+        35.5,
+        32.4
+       ],
+       [
+        35.25,
+        32.1
+       ],
+       [
+        35.1,
+        31.5
+       ]
+      ],
+      "#7fbf7a",
+      "Αραβικό κράτος: ορεινή ενδοχώρα"
+     ],
+     [
+      [
+       [
+        34.6,
+        31.6
+       ],
+       [
+        34.45,
+        31.45
+       ],
+       [
+        34.3,
+        31.3
+       ]
+      ],
+      "#7fbf7a",
+      "Αραβικό κράτος: Γάζα"
+     ],
+     [
+      [
+       [
+        35.1,
+        32.9
+       ],
+       [
+        35.2,
+        32.8
+       ],
+       [
+        35.3,
+        32.75
+       ]
+      ],
+      "#7fbf7a",
+      "Αραβικό κράτος: δυτική Γαλιλαία"
+     ],
+     [
+      [
+       [
+        35.4,
+        31.9
+       ],
+       [
+        35.3,
+        31.8
+       ],
+       [
+        35.23,
+        31.78
+       ]
+      ],
+      "#e0e0e0",
+      "Ιερουσαλήμ: διεθνές καθεστώς"
+     ]
+    ],
+    "leg": [
+     [
+      "#6a8fd0",
+      "Εβραϊκό κράτος"
+     ],
+     [
+      "#7fbf7a",
+      "Αραβικό κράτος"
+     ],
+     [
+      "#e0e0e0",
+      "Διεθνής ζώνη"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (Ψήφισμα 181, 29/11/1947· IW κεφ. 1). Δεν δείχνουν ακριβή σύνορα."
+   },
+   "imgs": [
+    {
+     "commons": "UN Palestine Partition Versions 1947.jpg",
+     "file": "../tainies/e13/img/b08.jpg",
+     "caption": "Οι εκδοχές του σχεδίου διχοτόμησης, 1947",
+     "creator": "Zero0000 A/RES/181(II)",
+     "kind": "χάρτης",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:UN_Palestine_Partition_Versions_1947.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1947–1949",
+   "t": "Ο πόλεμος του 1947–1949",
+   "place": "Τελ Αβίβ, Ιερουσαλήμ, Γάζα, Ιεριχώ, Ρόδος",
+   "pages": "IW κεφ. 1 · SAN",
+   "regs": [
+    "war",
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275,
+    818,
+    400,
+    760,
+    422,
+    368
+   ],
+   "pts": [
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ],
+    [
+     "Ρόδος",
+     28.22,
+     36.43
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1949: οι γραμμές ανακωχής (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.8,
+        32.8
+       ],
+       [
+        34.9,
+        32.0
+       ],
+       [
+        34.85,
+        30.5
+       ]
+      ],
+      "#6a8fd0",
+      "Ισραήλ: περίπου 79% της Εντολής"
+     ],
+     [
+      [
+       [
+        35.93,
+        31.95
+       ],
+       [
+        35.6,
+        31.9
+       ],
+       [
+        35.25,
+        32.0
+       ]
+      ],
+      "#c08ad0",
+      "Ιορδανία: Δυτική Όχθη και ανατολική Ιερουσαλήμ"
+     ],
+     [
+      [
+       [
+        33.8,
+        31.1
+       ],
+       [
+        34.1,
+        31.3
+       ],
+       [
+        34.4,
+        31.45
+       ]
+      ],
+      "#e07a6a",
+      "Αίγυπτος: Λωρίδα της Γάζας"
+     ]
+    ],
+    "leg": [
+     [
+      "#6a8fd0",
+      "Ισραήλ"
+     ],
+     [
+      "#c08ad0",
+      "Ιορδανία"
+     ],
+     [
+      "#e07a6a",
+      "Αίγυπτος"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (IW κεφ. 1: από 55% σε 79%). Δεν δείχνουν ακριβή σύνορα."
+   },
+   "imgs": [
+    {
+     "commons": "Members of Israeli Delegation to Armistice talks in Rhodes, January 1949.jpg",
+     "file": "../tainies/e13/img/b11.jpg",
+     "caption": "Η ισραηλινή αντιπροσωπεία στη Ρόδο, Ιανουάριος 1949",
+     "creator": "Israeli GPO photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Members_of_Israeli_Delegation_to_Armistice_talks_in_Rhodes,_January_1949.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1948–1950",
+   "t": "Οι πρόσφυγες και το ψήφισμα 194",
+   "place": "Γάζα, Δυτική Όχθη, Λίβανος, Ιορδανία, Συρία",
+   "pages": "IW κεφ. 1–2 · BAU · SAY",
+   "regs": [
+    "ref",
+    "pal"
+   ],
+   "cc": [
+    275,
+    422,
+    400,
+    760,
+    376
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Δυτική Όχθη",
+     35.25,
+     32.0
+    ],
+    [
+     "Λίβανος",
+     35.6,
+     33.6
+    ],
+    [
+     "Ιορδανία",
+     36.2,
+     31.4
+    ],
+    [
+     "Συρία",
+     36.8,
+     34.0
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Palestine refugees initially displaced to Beach camp in Gaza board boats to Lebanon or Egypt during the 1948 war..jpg",
+     "file": "../tainies/e13/img/b10.jpg",
+     "caption": "Πρόσφυγες στη Γάζα επιβιβάζονται σε βάρκες, 1948",
+     "creator": "Hrant Nakashian",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0 IGO",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_refugees_initially_displaced_to_Beach_camp_in_Gaza_board_boats_to_Lebanon_or_Egypt_during_the_1948_war..jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1948–1953",
+   "t": "Το νέο κράτος",
+   "place": "Τελ Αβίβ, Ιερουσαλήμ, Χάιφα, Μπερ Σεβά",
+   "pages": "IW κεφ. 2 · DRO",
+   "regs": [
+    "zion"
+   ],
+   "cc": [
+    376
+   ],
+   "pts": [
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ],
+    [
+     "Μπερ Σεβά",
+     34.79,
+     31.25
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flickr - Government Press Office (GPO) - David Ben Gurion reading the Declaration of Independence.jpg",
+     "file": "../tainies/e13/img/b09.jpg",
+     "caption": "Ο Μπεν Γκουριόν διαβάζει τη Διακήρυξη, 14/05/1948",
+     "creator": "Rudi Weissenstein",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_David_Ben_Gurion_reading_the_Declaration_of_Independence.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "1949–1956",
+   "t": "Συνοριακοί πόλεμοι και αντίποινα",
+   "place": "Γάζα, Κίμπια, Καλκίλια, Ιερουσαλήμ",
+   "pages": "IW κεφ. 2–4",
+   "regs": [
+    "war",
+    "ref"
+   ],
+   "cc": [
+    376,
+    275,
+    400,
+    818
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Κίμπια",
+     34.98,
+     31.98
+    ],
+    [
+     "Καλκίλια",
+     34.97,
+     32.19
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "King Hussein of Jordan with Egyptian President Gamal Abdel Nasser in mid 1950s.jpg",
+     "file": "../tainies/e13/img/b28.jpg",
+     "caption": "Ο βασιλιάς Χουσεΐν με τον Νάσερ, μέσα δεκαετίας 1950",
+     "creator": "Royal Hashemite Court staff",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_of_Jordan_with_Egyptian_President_Gamal_Abdel_Nasser_in_mid_1950s.jpg"
+    },
+    {
+     "commons": "Nasser and Naguib, 1954.jpg",
+     "file": "../tainies/e13/img/b22.jpg",
+     "caption": "Ο Νάσερ και ο Ναγκίμπ, 1954",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Naguib,_1954.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 2,
+   "d": "1956–1957",
+   "t": "Ο πόλεμος του Σουέζ",
+   "place": "Σινά, Σουέζ, Σαρμ ελ-Σέιχ, Γάζα, Σεβρ",
+   "pages": "IW κεφ. 4",
+   "regs": [
+    "war",
+    "pow"
+   ],
+   "cc": [
+    376,
+    818,
+    826,
+    250,
+    275
+   ],
+   "pts": [
+    [
+     "Σινά",
+     33.8,
+     29.9
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Σαρμ ελ-Σέιχ",
+     34.33,
+     27.92
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Σεβρ",
+     2.21,
+     48.82
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Suez Crisis (operation Musketeer) 1956 MH23500.jpg",
+     "file": "../tainies/e13/img/b27.jpg",
+     "caption": "Πορτ Σάιντ στην επιχείρηση «Μουσκετοφόρος», Νοέμβριος 1956",
+     "creator": "Royal Navy official photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Suez_Crisis_(operation_Musketeer)_1956_MH23500.jpg"
+    },
+    {
+     "commons": "Nationalization of Suez canal 26-7-1956.jpg",
+     "caption": "Η εθνικοποίηση της διώρυγας του Σουέζ, 26/07/1956",
+     "creator": "Άγνωστος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "file": "../ellinotourkika/img/s43_1.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Nationalization_of_Suez_canal_26-7-1956.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b27a.mp4",
+     "caption": "Η εθνικοποίηση της διώρυγας (Universal Newsreel), 30/07/1956",
+     "creator": "Universal Studios (Universal Newsreel)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "../tainies/e13/video/arx_e13_b27b.mp4",
+     "caption": "Βρετανικά και γαλλικά πολεμικά πλοία (Universal Newsreel), 06/08/1956",
+     "creator": "Universal (Universal Newsreel)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 2,
+   "d": "1959–1966",
+   "t": "Φατάχ και PLO",
+   "place": "Κουβέιτ, Κάιρο, Ιερουσαλήμ, Δαμασκός",
+   "pages": "SAY · BAU · IW κεφ. 5–6",
+   "regs": [
+    "pal"
+   ],
+   "cc": [
+    275,
+    414,
+    818,
+    760,
+    400
+   ],
+   "pts": [
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yasser Arafat, ds.03056.jpg",
+     "file": "../tainies/e15/img/b09_2.jpg",
+     "caption": "Ο Γιασέρ Αραφάτ",
+     "creator": "Bernard Gotfryd",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat,_ds.03056.jpg"
+    },
+    {
+     "commons": "Salah Jadid and Yasser Arafat, 1969.jpg",
+     "file": "../tainies/e14/img/b26.jpg",
+     "caption": "Ο Σαλάχ Τζαντίντ με τον Γιασέρ Αραφάτ, 1969",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Salah_Jadid_and_Yasser_Arafat,_1969.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "1967",
+   "t": "Ο πόλεμος του 1967 και το Ψήφισμα 242",
+   "place": "Σινά, Γάζα, Ιερουσαλήμ, Δυτική Όχθη, Γκολάν, Χαρτούμ",
+   "pages": "IW κεφ. 6 · ΓΝ",
+   "regs": [
+    "war",
+    "ref",
+    "dipl"
+   ],
+   "cc": [
+    376,
+    275,
+    818,
+    400,
+    760
+   ],
+   "pts": [
+    [
+     "Σινά",
+     33.8,
+     29.9
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Δυτική Όχθη",
+     35.25,
+     32.0
+    ],
+    [
+     "Γκολάν",
+     35.78,
+     33.0
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1967: τα εδάφη που κατέλαβε το Ισραήλ (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.6,
+        31.0
+       ],
+       [
+        34.0,
+        30.4
+       ],
+       [
+        33.6,
+        29.6
+       ]
+      ],
+      "#e07a6a",
+      "Σινά (από την Αίγυπτο)"
+     ],
+     [
+      [
+       [
+        34.6,
+        31.0
+       ],
+       [
+        34.5,
+        31.3
+       ],
+       [
+        34.4,
+        31.45
+       ]
+      ],
+      "#e07a6a",
+      "Λωρίδα της Γάζας (από την Αίγυπτο)"
+     ],
+     [
+      [
+       [
+        34.9,
+        32.1
+       ],
+       [
+        35.1,
+        31.95
+       ],
+       [
+        35.3,
+        31.9
+       ]
+      ],
+      "#c08ad0",
+      "Δυτική Όχθη και ανατολική Ιερουσαλήμ (από την Ιορδανία)"
+     ],
+     [
+      [
+       [
+        35.55,
+        32.9
+       ],
+       [
+        35.65,
+        33.0
+       ],
+       [
+        35.8,
+        33.05
+       ]
+      ],
+      "#e0b070",
+      "Γκολάν (από τη Συρία)"
+     ]
+    ],
+    "leg": [
+     [
+      "#e07a6a",
+      "από την Αίγυπτο"
+     ],
+     [
+      "#c08ad0",
+      "από την Ιορδανία"
+     ],
+     [
+      "#e0b070",
+      "από τη Συρία"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (IW κεφ. 6· χάρτης 8 του βιβλίου)."
+   },
+   "imgs": [
+    {
+     "commons": "Six Day War. Israeli troops rolling into Rafa. June 1967. D326-032.jpg",
+     "file": "../tainies/e14/img/b19_2.jpg",
+     "caption": "Ισραηλινά τανκς στη Ράφα, Ιούνιος 1967",
+     "creator": "David Rubinger",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg"
+    },
+    {
+     "commons": "Six Day War. Army chief chaplain rabbi Shlomo Goren, who is surrounded by IDF soldiers, blows the shofar in front of the western wall in Jerusalem. June 1967. D327-043.jpg",
+     "file": "../tainies/e14/img/b19.jpg",
+     "caption": "Ο ραβίνος Γκόρεν στο Τείχος των Δακρύων, Ιούνιος 1967",
+     "creator": "David Rubinger",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Army_chief_chaplain_rabbi_Shlomo_Goren,_who_is_surrounded_by_IDF_soldiers,_blows_the_shofar_in_front_of_the_western_wall_in_Jerusalem._June_1967._D327-043.jpg"
+    },
+    {
+     "commons": "Khartoum Arab Summit, 1967.jpg",
+     "file": "../tainies/e14/img/b20.jpg",
+     "caption": "Η αραβική σύνοδος του Χαρτούμ, 1967",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Khartoum_Arab_Summit,_1967.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e14/video/arx_e14_b19b.mp4",
+     "caption": "Το Συμβούλιο Ασφαλείας του ΟΗΕ συζητά την εκεχειρία, Ιούνιος 1967",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "1967–1987",
+   "t": "Οι εποικισμοί και το «ηγεμονικό σχέδιο»",
+   "place": "Ιερουσαλήμ, Χεβρώνα, Ιεριχώ, Ναμπλούς, Γάζα",
+   "pages": "LUS · IW κεφ. 6–8",
+   "regs": [
+    "ref",
+    "zion"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ],
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ],
+    [
+     "Ναμπλούς",
+     35.26,
+     32.22
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flickr - Israel Defense Forces - Standing Guard in Nablus.jpg",
+     "file": "../tainies/e17/img/b20.jpg",
+     "caption": "Ισραηλινός στρατιώτης στη Ναμπλούς",
+     "creator": "Israel Defense Forces",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Standing_Guard_in_Nablus.jpg"
+    },
+    {
+     "commons": "Ruins of the evacuated Israeli settlement of Yamit, Northern Sinai, 1983.jpg",
+     "file": "../tainies/e16/img/b09.jpg",
+     "caption": "Τα ερείπια του οικισμού Γιαμίτ στο Σινά, 1983",
+     "creator": "Evdpnl",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_evacuated_Israeli_settlement_of_Yamit,_Northern_Sinai,_1983.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "1968–1975",
+   "t": "Καράμε, Μαύρος Σεπτέμβρης, Λίβανος",
+   "place": "Καράμε, Αμμάν, Βηρυτός, Μόναχο",
+   "pages": "SAY · IW κεφ. 7",
+   "regs": [
+    "pal",
+    "war"
+   ],
+   "cc": [
+    275,
+    400,
+    422,
+    376
+   ],
+   "pts": [
+    [
+     "Καράμε",
+     35.58,
+     31.95
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Μόναχο",
+     11.58,
+     48.14
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "King Hussein - Battle of Karameh.jpg",
+     "file": "../tainies/e14/img/b23.jpg",
+     "caption": "Ο βασιλιάς Χουσεΐν στο Καράμε, 1968",
+     "creator": "The original uploader was NJT1 at Arabic Wikipedia .",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_-_Battle_of_Karameh.jpg"
+    },
+    {
+     "commons": "Yasser Arafat at the funeral of Gamal Abdel Nasser, 1970.jpg",
+     "file": "../tainies/e14/img/b30_2.jpg",
+     "caption": "Ο Αραφάτ στην κηδεία του Νάσερ, 1970",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat_at_the_funeral_of_Gamal_Abdel_Nasser,_1970.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e14/video/arx_e14_b29.mp4",
+     "caption": "Ο βασιλιάς Χουσεΐν της Ιορδανίας, 1970",
+     "creator": "National Archives",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 3,
+   "d": "Οκτώβριος 1973",
+   "t": "Ο πόλεμος του 1973",
+   "place": "Σουέζ, Σινά, Γκολάν, Γενεύη",
+   "pages": "IW κεφ. 7",
+   "regs": [
+    "war",
+    "dipl"
+   ],
+   "cc": [
+    376,
+    818,
+    760,
+    840
+   ],
+   "pts": [
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.9
+    ],
+    [
+     "Γκολάν",
+     35.78,
+     33.0
+    ],
+    [
+     "Γενεύη",
+     6.14,
+     46.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Yom Kippur War. XXXVII.jpg",
+     "file": "../tainies/e15/img/b05_2.jpg",
+     "caption": "Ισραηλινοί στρατηγοί πάνω από χάρτη, πόλεμος του Οκτωβρίου 1973",
+     "creator": "Bamahane photographer",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Yom_Kippur_War._XXXVII.jpg"
+    },
+    {
+     "commons": "US Secretary of State Henry Kissinger arrived in Israel after speaking with Syrian President Assad to discuss the Peace agreements with Syria with the Israeli government (FL45755675).jpg",
+     "file": "../tainies/e15/img/b07.jpg",
+     "caption": "Ο Κίσινγκερ φτάνει στο Ισραήλ από τη Δαμασκό, 1974",
+     "creator": "Dan Hadani",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:US_Secretary_of_State_Henry_Kissinger_arrived_in_Israel_after_speaking_with_Syrian_President_Assad_to_discuss_the_Peace_agreements_with_Syria_with_the_Israeli_government_(FL45755675).jpg"
+    },
+    {
+     "commons": "Arafat-ONU-1974.png",
+     "file": "../tainies/e15/img/b09.png",
+     "caption": "Ο Αραφάτ στη Γενική Συνέλευση του ΟΗΕ, 13/11/1974",
+     "creator": "UN Services",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Arafat-ONU-1974.png"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b05.mp4",
+     "caption": "Η Γκόλντα Μέιρ με στρατιώτες στο μέτωπο του Σινά, 1973",
+     "creator": "IDF Spokesperson's Unit",
+     "license": "CC BY-SA 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 3,
+   "d": "1977–1979",
+   "t": "Λικούντ, Σαντάτ και Καμπ Ντέιβιντ",
+   "place": "Ιερουσαλήμ, Κάιρο, Καμπ Ντέιβιντ, Σινά",
+   "pages": "IW κεφ. 8–9",
+   "regs": [
+    "dipl",
+    "zion"
+   ],
+   "cc": [
+    376,
+    818,
+    840
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Καμπ Ντέιβιντ",
+     -77.46,
+     39.65
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Menachem Begin.jpg",
+     "file": "../tainies/e15/img/b17.jpg",
+     "caption": "Ο Μεναχέμ Μπεγκίν",
+     "creator": "Fitz-Patrick, Bill, photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Menachem_Begin.jpg"
+    },
+    {
+     "commons": "Sadat knesset 1977.jpg",
+     "file": "../tainies/e15/img/b18.jpg",
+     "caption": "Ο Σαντάτ στην Κνέσετ, 20/11/1977",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sadat_knesset_1977.jpg"
+    },
+    {
+     "commons": "Anwar Sadat Jimmy Carter Menachem Begin sign Camp David Accords-1978.jpg",
+     "file": "../tainies/e15/img/b21_2.jpg",
+     "caption": "Η υπογραφή των Συμφωνιών του Καμπ Ντέιβιντ, 17/09/1978",
+     "creator": "Not know or unknown",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat_Jimmy_Carter_Menachem_Begin_sign_Camp_David_Accords-1978.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b21b.mp4",
+     "caption": "Κάρτερ, Σαντάτ και Μπεγκίν ανακοινώνουν τις Συμφωνίες του Καμπ Ντέιβιντ, 17/09/1978",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    },
+    {
+     "file": "../tainies/e15/video/arx_e15_b23a.mp4",
+     "caption": "Ο Μεναχέμ Μπεγκίν φτάνει στην Ουάσιγκτον για την υπογραφή της συνθήκης, Μάρτιος 1979",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 3,
+   "d": "1982",
+   "t": "Ο πόλεμος του Λιβάνου",
+   "place": "Βηρυτός, Σιδώνα, Τύρος, Τύνιδα",
+   "pages": "IW κεφ. 10",
+   "regs": [
+    "war",
+    "pal",
+    "ref"
+   ],
+   "cc": [
+    422,
+    376,
+    275,
+    760,
+    840,
+    788
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Σιδώνα",
+     35.37,
+     33.56
+    ],
+    [
+     "Τύρος",
+     35.2,
+     33.27
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "USMC-Lebanon82-9.jpg",
+     "file": "../tainies/e16/img/b10.jpg",
+     "caption": "Αμερικανοί πεζοναύτες στη Βηρυτό, 1982",
+     "creator": "U.S. Navy Photo by PH3 R. P. Fitzgerald",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:USMC-Lebanon82-9.jpg"
+    },
+    {
+     "commons": "South Lebanon Security Belt 1.jpg",
+     "file": "../tainies/e16/img/b15.jpg",
+     "caption": "Η ισραηλινή «ζώνη ασφαλείας» στον νότιο Λίβανο",
+     "creator": "Bamahane / שלמה ערד",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:South_Lebanon_Security_Belt_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "1987–1993",
+   "t": "Η πρώτη Ιντιφάντα και η Χαμάς",
+   "place": "Τζαμπαλίγια, Γάζα, Ναμπλούς, Ραμάλα",
+   "pages": "IW κεφ. 11 · BAU · SA",
+   "regs": [
+    "pal",
+    "ref"
+   ],
+   "cc": [
+    275,
+    376
+   ],
+   "pts": [
+    [
+     "Τζαμπαλίγια",
+     34.49,
+     31.53
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ναμπλούς",
+     35.26,
+     32.22
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Intifada in Gaza Strip, 1987 III Dan Hadani Archive.jpg",
+     "file": "../tainies/e16/img/b18.jpg",
+     "caption": "Ισραηλινοί στρατιώτες και Παλαιστίνιοι διαδηλωτές στη Γάζα, 1987",
+     "creator": "Efi Sharir",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_III_Dan_Hadani_Archive.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "1988",
+   "t": "1988: η στροφή της PLO",
+   "place": "Αλγέρι, Αμμάν, Γενεύη, Τύνιδα",
+   "pages": "IW κεφ. 11 · SAY",
+   "regs": [
+    "pal",
+    "dipl"
+   ],
+   "cc": [
+    275,
+    12,
+    400,
+    788
+   ],
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Γενεύη",
+     6.14,
+     46.2
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Arafat by Yaakov Saar.jpg",
+     "file": "../tainies/e16/img/b21.jpg",
+     "caption": "Ο Γιασέρ Αραφάτ",
+     "creator": "Saar Yaacov, GPO",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Arafat_by_Yaakov_Saar.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 4,
+   "d": "1991",
+   "t": "Η Διάσκεψη της Μαδρίτης",
+   "place": "Μαδρίτη, Κουβέιτ, Ουάσιγκτον",
+   "pages": "IW κεφ. 12",
+   "regs": [
+    "dipl",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    760,
+    422,
+    400,
+    840,
+    414,
+    368
+   ],
+   "pts": [
+    [
+     "Μαδρίτη",
+     -3.7,
+     40.42
+    ],
+    [
+     "Κουβέιτ",
+     47.98,
+     29.37
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Bush addresses the Middle East Peace Conference at the Royal Palace in Madrid, Spain - NARA - 186439.tif",
+     "file": "../tainies/e17/img/b01.jpg",
+     "caption": "Ο Μπους στη Διάσκεψη της Μαδρίτης, 30/10/1991",
+     "creator": "David Valdez",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Bush_addresses_the_Middle_East_Peace_Conference_at_the_Royal_Palace_in_Madrid,_Spain_-_NARA_-_186439.tif"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e16/video/arx_e16_b26.mp4",
+     "caption": "Ο Τζορτζ Μπους ανακοινώνει την αποστολή δυνάμεων στη Σαουδική Αραβία, 08/08/1990",
+     "creator": "George H. W. Bush Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 4,
+   "d": "1993–1995",
+   "t": "Οι Συμφωνίες του Όσλο",
+   "place": "Όσλο, Ουάσιγκτον, Γάζα, Ιεριχώ, Ραμάλα",
+   "pages": "IW κεφ. 13 · SA",
+   "regs": [
+    "dipl",
+    "pal",
+    "zion"
+   ],
+   "cc": [
+    376,
+    275,
+    400,
+    840,
+    578
+   ],
+   "pts": [
+    [
+     "Όσλο",
+     10.75,
+     59.91
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1995: οι ζώνες του Όσλο ΙΙ (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        35.5,
+        32.5
+       ],
+       [
+        35.3,
+        32.3
+       ],
+       [
+        35.26,
+        32.22
+       ]
+      ],
+      "#7fbf7a",
+      "Ζώνη Α: οι μεγάλες πόλεις (π.χ. Ναμπλούς)"
+     ],
+     [
+      [
+       [
+        35.6,
+        32.1
+       ],
+       [
+        35.35,
+        31.95
+       ],
+       [
+        35.2,
+        31.9
+       ]
+      ],
+      "#d9a441",
+      "Ζώνη Β: χωριά, κοινός έλεγχος"
+     ],
+     [
+      [
+       [
+        35.7,
+        31.6
+       ],
+       [
+        35.5,
+        31.75
+       ],
+       [
+        35.45,
+        31.9
+       ]
+      ],
+      "#6a8fd0",
+      "Ζώνη C: το μεγαλύτερο μέρος, ισραηλινός έλεγχος"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fbf7a",
+      "Ζώνη Α"
+     ],
+     [
+      "#d9a441",
+      "Ζώνη Β"
+     ],
+     [
+      "#6a8fd0",
+      "Ζώνη C"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (IW κεφ. 13· χάρτης 12 του βιβλίου). Δεν δείχνουν τα όρια των ζωνών."
+   },
+   "imgs": [
+    {
+     "commons": "Bill Clinton, Yitzhak Rabin, Yasser Arafat at the White House 1993-09-13.jpg",
+     "file": "../tainies/e17/img/b03.jpg",
+     "caption": "Ο Ράμπιν και ο Αραφάτ με τον Κλίντον, 13/09/1993",
+     "creator": "Vince Musi / The White House",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin,_Yasser_Arafat_at_the_White_House_1993-09-13.jpg"
+    },
+    {
+     "commons": "With Chairman Yasser Arafat in Gaza 1994.jpg",
+     "file": "../tainies/e17/img/b05.jpg",
+     "caption": "Ο Αραφάτ στη Γάζα, 1994",
+     "creator": "Samirshawa",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:With_Chairman_Yasser_Arafat_in_Gaza_1994.jpg"
+    },
+    {
+     "commons": "Bill Clinton, Yitzhak Rabin and Hussein of Jordan during the signing of the 1994 Israel-Jordan peace treaty.jpg",
+     "file": "../tainies/e17/img/b06_2.jpg",
+     "caption": "Ο Κλίντον, ο Ράμπιν και ο Χουσεΐν, 1994",
+     "creator": "Gideon Markowiz",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin_and_Hussein_of_Jordan_during_the_signing_of_the_1994_Israel-Jordan_peace_treaty.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b03.mp4",
+     "caption": "Η υπογραφή της Διακήρυξης Αρχών στον Λευκό Οίκο, 13/09/1993",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    },
+    {
+     "file": "../tainies/e17/video/arx_e17_b07.mp4",
+     "caption": "Η υπογραφή της Ενδιάμεσης Συμφωνίας (Όσλο ΙΙ), 28/09/1995",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 4,
+   "d": "1994–1996",
+   "t": "Η δολοφονία του Ράμπιν",
+   "place": "Τελ Αβίβ, Χεβρώνα, Ιερουσαλήμ",
+   "pages": "IW κεφ. 14",
+   "regs": [
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hebron Cave of the Patriarchs.jpg",
+     "file": "../tainies/e17/img/b04.jpg",
+     "caption": "Το Σπήλαιο των Πατριαρχών στη Χεβρώνα",
+     "creator": "Utilisateur:Djampa - User:Djampa",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Hebron_Cave_of_the_Patriarchs.jpg"
+    },
+    {
+     "commons": "Rabin-Assassination-memorial stone.jpg",
+     "file": "../tainies/e17/img/b08.jpg",
+     "caption": "Η μνημειακή πλάκα στο σημείο της δολοφονίας του Ράμπιν",
+     "creator": "http://www.republicdomain.com/photos/wallpaper/Rabin-Assassination/",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Rabin-Assassination-memorial_stone.jpg"
+    },
+    {
+     "commons": "Benjamin Netanyahu official portrait 1996.jpg",
+     "file": "../tainies/e17/img/b09.jpg",
+     "caption": "Ο Βενιαμίν Νετανιάχου, 1996",
+     "creator": "Yaakov Saar",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Benjamin_Netanyahu_official_portrait_1996.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b08a.mp4",
+     "caption": "Ο Κλίντον για τη δολοφονία του Ράμπιν, 04/11/1995",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 4,
+   "d": "1996–2000",
+   "t": "Νετανιάχου, Γουάι, Καμπ Ντέιβιντ 2000",
+   "place": "Χεβρώνα, Γουάι, Καμπ Ντέιβιντ, Ιερουσαλήμ",
+   "pages": "IW κεφ. 15–17",
+   "regs": [
+    "dipl"
+   ],
+   "cc": [
+    376,
+    275,
+    840
+   ],
+   "pts": [
+    [
+     "Χεβρώνα",
+     35.1,
+     31.53
+    ],
+    [
+     "Γουάι",
+     -76.1,
+     38.9
+    ],
+    [
+     "Καμπ Ντέιβιντ",
+     -77.46,
+     39.65
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Clinton walks with Prime Minister Ehud Barak of Israel and Yasser Arafat of the Palestinian Authority on the grounds of Camp David - DPLA - 0810914d4d68fc753b34c9e36003daa1.jpg",
+     "file": "../tainies/e17/img/b19.jpg",
+     "caption": "Ο Κλίντον με τον Μπαράκ και τον Αραφάτ στο Καμπ Ντέιβιντ, Ιούλιος 2000",
+     "creator": "President (1993-2001 : Clinton). White House Photograph Office. 1/20/1993-1/20/2001",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Clinton_walks_with_Prime_Minister_Ehud_Barak_of_Israel_and_Yasser_Arafat_of_the_Palestinian_Authority_on_the_grounds_of_Camp_David_-_DPLA_-_0810914d4d68fc753b34c9e36003daa1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b19.mp4",
+     "caption": "Ο Κλίντον με τον Μπαράκ και τον Αραφάτ στο Καμπ Ντέιβιντ, 11/07/2000",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 5,
+   "d": "2000–2004",
+   "t": "Η δεύτερη Ιντιφάντα και το φράγμα",
+   "place": "Ιερουσαλήμ, Τζενίν, Ραμάλα, Καλκίλια",
+   "pages": "IW κεφ. 17–18 · ICJ 2004",
+   "regs": [
+    "war",
+    "pal",
+    "ref"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Τζενίν",
+     35.3,
+     32.46
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ],
+    [
+     "Καλκίλια",
+     34.97,
+     32.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ariel Sharon 2001-03-19.jpg",
+     "file": "../tainies/e17/img/b22.jpg",
+     "caption": "Ο Αριέλ Σαρόν, 19/03/2001",
+     "creator": "Robert D. Ward",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ariel_Sharon_2001-03-19.jpg"
+    },
+    {
+     "commons": "Israeli West Bank Barrier.jpg",
+     "file": "../tainies/e17/img/b25.jpg",
+     "caption": "Το τείχος στη Δυτική Όχθη",
+     "creator": "Justin McIntosh",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Israeli_West_Bank_Barrier.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 5,
+   "d": "2003–2005",
+   "t": "Η αποχώρηση από τη Γάζα",
+   "place": "Γάζα, Ράφα, Χαν Γιούνις, Τζενίν",
+   "pages": "IW κεφ. 19",
+   "regs": [
+    "zion",
+    "ref"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ράφα",
+     34.25,
+     31.29
+    ],
+    [
+     "Χαν Γιούνις",
+     34.3,
+     31.35
+    ],
+    [
+     "Τζενίν",
+     35.3,
+     32.46
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flickr - Israel Defense Forces - IDF Forces Leave Gaza (1).jpg",
+     "file": "../tainies/e18/img/b07.jpg",
+     "caption": "Ισραηλινές δυνάμεις φεύγουν από τη Γάζα, 2005",
+     "creator": "Israel Defense Forces",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_IDF_Forces_Leave_Gaza_(1).jpg"
+    },
+    {
+     "commons": "Flickr - Israel Defense Forces - Israeli Civilians Leave Gaza (1).jpg",
+     "file": "../tainies/e18/img/b07_2.jpg",
+     "caption": "Ισραηλινοί έποικοι φεύγουν από τη Γάζα, 2005",
+     "creator": "Israel Defense Forces",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Israel_Defense_Forces_-_Israeli_Civilians_Leave_Gaza_(1).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 5,
+   "d": "2006–2007",
+   "t": "Οι εκλογές του 2006 και ο διχασμός",
+   "place": "Γάζα, Ραμάλα, Μέκκα",
+   "pages": "IW κεφ. 19 και Επίλογος · BAU",
+   "regs": [
+    "pal"
+   ],
+   "cc": [
+    275,
+    376,
+    682
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Palestinian legislative election 2006.png",
+     "file": "../tainies/e18/img/b09.png",
+     "caption": "Χάρτης: οι παλαιστινιακές εκλογές του 2006",
+     "creator": "Kermanshahi",
+     "kind": "χάρτης",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestinian_legislative_election_2006.png"
+    },
+    {
+     "commons": "Mahmoud Abbas May 2017.jpg",
+     "file": "../tainies/e18/img/b05_n.jpg",
+     "caption": "Ο Μαχμούντ Αμπάς, 2017",
+     "creator": "Kremlin.ru",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Abbas_May_2017.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 5,
+   "d": "2006",
+   "t": "Ο δεύτερος πόλεμος του Λιβάνου",
+   "place": "Βηρυτός, Τύρος, Χάιφα, Λιτάνι",
+   "pages": "IW Επίλογος",
+   "regs": [
+    "war"
+   ],
+   "cc": [
+    422,
+    376,
+    364,
+    760
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Τύρος",
+     35.2,
+     33.27
+    ],
+    [
+     "Χάιφα",
+     34.99,
+     32.79
+    ],
+    [
+     "Λιτάνι",
+     35.3,
+     33.33
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Damaged buildings in Beirut after the 2006 Lebanon war.jpg",
+     "file": "../tainies/e18/img/b11.jpg",
+     "caption": "Κατεστραμμένα κτίρια στη Βηρυτό, 2006",
+     "creator": "David Karvala",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Damaged_buildings_in_Beirut_after_the_2006_Lebanon_war.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b11.mp4",
+     "caption": "Χάρτης: τα πλήγματα στις υποδομές του Λιβάνου, 2006",
+     "creator": "Sabrina Schneider & Can D. Kissling",
+     "license": "CC BY 2.5",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 18.0
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 5,
+   "d": "2008–2014",
+   "t": "Οι πόλεμοι της Γάζας",
+   "place": "Γάζα, Σντερότ, Ράφα, Ασκελόν",
+   "pages": "IW Επίλογος",
+   "regs": [
+    "war",
+    "ref"
+   ],
+   "cc": [
+    275,
+    376,
+    818
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Σντερότ",
+     34.6,
+     31.52
+    ],
+    [
+     "Ράφα",
+     34.25,
+     31.29
+    ],
+    [
+     "Ασκελόν",
+     34.57,
+     31.67
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2007 Gaza - 5323908000.jpg",
+     "file": "../tainies/e18/img/b14.jpg",
+     "caption": "Το λιμάνι της Γάζας, 2007",
+     "creator": "Marcin Monko",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2007_Gaza_-_5323908000.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b15.mp4",
+     "caption": "Η αγορά της Γάζας, Ιανουάριος 2009",
+     "creator": "Al Jazeera",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 6,
+   "d": "2017–2023",
+   "t": "Το σχέδιο Τραμπ και οι Συμφωνίες του Αβραάμ",
+   "place": "Ιερουσαλήμ, Ουάσιγκτον, Αμπού Ντάμπι, Μανάμα, Ριάντ",
+   "pages": "",
+   "regs": [
+    "dipl",
+    "pow"
+   ],
+   "cc": [
+    376,
+    275,
+    840,
+    784,
+    48,
+    682
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ],
+    [
+     "Αμπού Ντάμπι",
+     54.37,
+     24.45
+    ],
+    [
+     "Μανάμα",
+     50.59,
+     26.22
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Trump and The First Lady Participate in an Abraham Accords Signing Ceremony (cropped).jpg",
+     "caption": "Η υπογραφή των Συμφωνιών του Αβραάμ στον Λευκό Οίκο, 15/09/2020",
+     "creator": "Shealah Craighead (Λευκός Οίκος)",
+     "license": "Κοινό κτήμα (έργο της κυβέρνησης των ΗΠΑ)",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Trump_and_The_First_Lady_Participate_in_an_Abraham_Accords_Signing_Ceremony_%28cropped%29.jpg",
+     "file": "img/s34_1.jpg"
+    },
+    {
+     "commons": "UN vote non-member state of Palestine.png",
+     "file": "../tainies/e18/img/b27.png",
+     "caption": "Χάρτης: η ψηφοφορία του ΟΗΕ για την Παλαιστίνη, 29/11/2012",
+     "creator": "Peace01234",
+     "kind": "χάρτης",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:UN_vote_non-member_state_of_Palestine.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 6,
+   "d": "2023–2025",
+   "t": "7 Οκτωβρίου 2023 και ο πόλεμος στη Γάζα",
+   "place": "Γάζα, Μπεερί, Ρέιμ, Ράφα, Χάγη",
+   "pages": "Ισραηλινή κυβέρνηση μέσω NPR (13/10/2025) · Υπ. Υγείας Γάζας μέσω NPR/AP · ICJ (26/01/2024)",
+   "regs": [
+    "war",
+    "ref"
+   ],
+   "cc": [
+    275,
+    376,
+    818,
+    710
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Μπεερί",
+     34.49,
+     31.42
+    ],
+    [
+     "Ρέιμ",
+     34.47,
+     31.39
+    ],
+    [
+     "Ράφα",
+     34.25,
+     31.29
+    ],
+    [
+     "Χάγη",
+     4.3,
+     52.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Gaza City.JPG",
+     "file": "../tainies/e18/img/b15.jpg",
+     "caption": "Η πόλη της Γάζας πριν από τον πόλεμο",
+     "creator": "OneArmedMan",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 6,
+   "d": "2023–2026",
+   "t": "Ο πόλεμος απλώνεται: Λίβανος και Ιράν",
+   "place": "Βηρυτός, Τεχεράνη, Νατάνζ, Ορμούζ, Σανάα",
+   "pages": "",
+   "regs": [
+    "war",
+    "pow"
+   ],
+   "cc": [
+    422,
+    364,
+    376,
+    887,
+    840,
+    634
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Νατάνζ",
+     51.92,
+     33.72
+    ],
+    [
+     "Ορμούζ",
+     56.25,
+     26.57
+    ],
+    [
+     "Σανάα",
+     44.21,
+     15.37
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "2023–2026: ο πόλεμος απλώνεται (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        35.6,
+        33.3
+       ],
+       [
+        35.5,
+        33.15
+       ],
+       [
+        35.4,
+        33.05
+       ]
+      ],
+      "#e07a6a",
+      "Χεζμπολάχ: μέτωπο του Λιβάνου, από 08/10/2023"
+     ],
+     [
+      [
+       [
+        44.2,
+        15.4
+       ],
+       [
+        42.5,
+        15.0
+       ],
+       [
+        41.5,
+        15.5
+       ]
+      ],
+      "#e0b070",
+      "Χούθι: επιθέσεις στην Ερυθρά Θάλασσα"
+     ],
+     [
+      [
+       [
+        51.4,
+        35.7
+       ],
+       [
+        44,
+        33.5
+       ],
+       [
+        35.2,
+        31.8
+       ]
+      ],
+      "#c08ad0",
+      "Ιράν–Ισραήλ: πλήγματα 2024, 2025, 2026"
+     ],
+     [
+      [
+       [
+        54,
+        26.3
+       ],
+       [
+        55.5,
+        26.4
+       ],
+       [
+        56.3,
+        26.6
+       ]
+      ],
+      "#d9a441",
+      "Στενά του Ορμούζ: διαταραχές, 2026"
+     ]
+    ],
+    "leg": [
+     [
+      "#e07a6a",
+      "Λίβανος"
+     ],
+     [
+      "#e0b070",
+      "Υεμένη"
+     ],
+     [
+      "#c08ad0",
+      "Ιράν"
+     ],
+     [
+      "#d9a441",
+      "Κόλπος"
+     ]
+    ],
+    "note": "Σχηματικά βέλη. Δείχνουν μέτωπα, όχι διαδρομές ή ζώνες ελέγχου."
+   },
+   "imgs": [],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 6,
+   "d": "2025–2026",
+   "t": "Εκεχειρία και αβέβαιο μέλλον",
+   "place": "Γάζα, Νέα Υόρκη, Κάιρο, Ιερουσαλήμ, Ραμάλα",
+   "pages": "S/RES/2803 · OCHA · AP · Times of Israel",
+   "regs": [
+    "dipl",
+    "ref",
+    "zion"
+   ],
+   "cc": [
+    275,
+    376,
+    818,
+    840,
+    634,
+    792
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Νέα Υόρκη",
+     -74.0,
+     40.71
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Από 10/10/2025: η «κίτρινη γραμμή» στη Γάζα (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.56,
+        31.55
+       ],
+       [
+        34.5,
+        31.45
+       ],
+       [
+        34.42,
+        31.38
+       ]
+      ],
+      "#e0e0e0",
+      "«Κίτρινη γραμμή» οριοθέτησης"
+     ],
+     [
+      [
+       [
+        34.7,
+        31.6
+       ],
+       [
+        34.6,
+        31.45
+       ],
+       [
+        34.5,
+        31.3
+       ]
+      ],
+      "#6a8fd0",
+      "Περιοχές υπό ισραηλινό έλεγχο: περίπου 53%"
+     ],
+     [
+      [
+       [
+        34.1,
+        31.6
+       ],
+       [
+        34.3,
+        31.5
+       ],
+       [
+        34.4,
+        31.45
+       ]
+      ],
+      "#7fbf7a",
+      "Δυτική πλευρά: ο περισσότερος πληθυσμός"
+     ]
+    ],
+    "leg": [
+     [
+      "#e0e0e0",
+      "Γραμμή οριοθέτησης"
+     ],
+     [
+      "#6a8fd0",
+      "Ισραηλινός έλεγχος"
+     ],
+     [
+      "#7fbf7a",
+      "Δυτική πλευρά"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ποσοστό κατά The Week και FDD Long War Journal, 12/2025). Δεν δείχνουν την ακριβή γραμμή."
+   },
+   "imgs": [
+    {
+     "commons": "Gadi Eisenkot (cropped).jpg",
+     "caption": "Ο Γκαντί Αϊζενκότ, 08/02/2024",
+     "creator": "Chuck Kennedy (Υπουργείο Εξωτερικών των ΗΠΑ)",
+     "license": "Κοινό κτήμα (έργο της κυβέρνησης των ΗΠΑ)",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Gadi_Eisenkot_%28cropped%29.jpg",
+     "file": "img/s37_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 7,
+   "d": "1881–2026",
+   "t": "Επίλογος: μια γη, δύο λαοί",
+   "place": "Ιερουσαλήμ, Τελ Αβίβ, Γάζα, Ραμάλα, Ιεριχώ",
+   "pages": "IW Επίλογος",
+   "regs": [
+    "zion",
+    "pal"
+   ],
+   "cc": [
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ραμάλα",
+     35.2,
+     31.9
+    ],
+    [
+     "Ιεριχώ",
+     35.44,
+     31.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Jaffa Gate, Jerusalem, Holy Land-LCCN2002724999.jpg",
+     "file": "../tainies/e10/img/b01_3.jpg",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Jaffa_Gate,_Jerusalem,_Holy_Land-LCCN2002724999.jpg"
+    },
+    {
+     "commons": "Rishon LeZion2 (before 1899).jpg",
+     "file": "../tainies/e10/img/b01_2.jpg",
+     "caption": "Ρισόν λε-Τσιόν, πριν το 1899",
+     "creator": "Από βιβλίο του 1899",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Rishon_LeZion2_(before_1899).jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e10/video/arx_e10_b08.mp4",
+     "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, Απρίλιος 1897",
+     "creator": "Alexandre Promio (Lumière)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "A. Shlaim, The Iron Wall: Israel and the Arab World, 2η έκδ., W. W. Norton, 2014",
+  "A. Shlaim, «The Balfour Declaration and its consequences», στο W. R. Louis (επιμ.), Yet More Adventures with Britannia, I.B. Tauris, 2005",
+  "J. Renton, «The Historiography of the Balfour Declaration», Journal of Israeli History, 1998 · D. Gutwein, «The Politics of the Balfour Declaration», Journal of Israeli History, 2016 · W. M. Mathew, «War-Time Contingency and the Balfour Declaration of 1917», Journal of Palestine Studies, 2011",
+  "T. Swedenburg, «The Role of the Palestinian Peasantry in the Great Revolt (1936–1939)», στο E. Burke & I. Lapidus (επιμ.), Islam, Politics, and Social Movements, 1988",
+  "Y. Sandler, «Ethnic Conflict and the Jewish Yishuv in Mandatory Palestine», 1997 · Z. Drory, Israel's Reprisal Policy, 1953–1956 / The Israeli Defence Force and the Foundation of Israel, Routledge, 2005–2006",
+  "Y. Sayigh, Armed Struggle and the Search for State: The Palestinian National Movement, 1949–1993, Oxford University Press, 1997",
+  "H. Baumgarten, «The Three Faces/Phases of Palestinian Nationalism, 1948–2005», Journal of Palestine Studies, 2005",
+  "I. Lustick, Unsettled States, Disputed Lands: Britain and Ireland, France and Algeria, Israel and the West Bank–Gaza, Cornell University Press, 1993",
+  "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010 · A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University)",
+  "Κεφάλαιο VI: ΟΗΕ (S/RES/2803, 17/11/2025· OCHA 2025–2026), Διεθνές Δικαστήριο (διάταξη 26/01/2024· γνωμοδότηση 19/07/2024), NPR, AP, Times of Israel, Al Jazeera, Dawn, CFR, Human Rights Watch, Ευρωπαϊκή Υπηρεσία Εξωτερικής Δράσης (2023–2026)"
+ ]
+}
