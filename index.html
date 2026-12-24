@@ -77,6 +77,13 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .pst .fb{position:absolute;z-index:2;top:36px;right:10px;font-size:10.5px;font-weight:700;letter-spacing:1px;padding:3px 6px;border-radius:4px;background:var(--gold);color:#111}
 .chip.soon{opacity:.55}
 .chip:not(.soon):hover{border-color:var(--gold)}
+.films{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:26px 22px;padding:14px 4vw 0;max-width:1500px}
+.film{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#dfe3e8}
+.film img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442;transition:transform .2s,box-shadow .2s}
+.film:hover img,.film:focus-visible img{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.6);border-color:#c9a45c}
+.film span{font-size:15px;line-height:1.4}
+.film b{display:block;font-size:10.5px;letter-spacing:1.5px;color:#c9a45c;margin-bottom:2px}
+.film small{display:block;color:#8b98a8;font-size:12.5px;margin-top:3px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:10px 4vw 0}
 .chip{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--bg2);border:1px solid #2b3442;font-size:14.5px;text-decoration:none;color:#dfe3e8}
 .chip b{display:block;font-size:11px;letter-spacing:1px;color:var(--mute);font-weight:700;text-transform:uppercase}
@@ -115,29 +122,19 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
     <div class="chips" id="tags"></div></section>
   <section class="row" id="dyn"><h2>Κατά δυναστεία <small id="dynn">χαλιφάτα, δυναστείες και αυτοκρατορίες</small></h2><span class="bar" style="background:#8b98a8"></span>
     <div class="chips"><a class="chip" href="dynasteies/"><b>Ευρετήριο</b>Όλες οι δυναστείες με χρονολογίες και γεγονότα →</a></div></section>
-  <section class="row" id="afr" style="opacity:.8"><h2>Εκτός σειράς <small>ανεξάρτητες ταινίες-ντοκιμαντέρ</small></h2><span class="bar" style="background:#5b6470"></span>
-    <div class="chips" style="padding-top:14px"><a href="afriki/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8" aria-label="Ταινία-ντοκιμαντέρ: Αφρική">
-      <img src="afriki/poster.jpg" alt="Αφίσα της ταινίας «Αφρική» με χάρτη της Αφρικής του 1890" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Αφρική<br><small style="color:#8b98a8">Η Αφρική και οι άλλοι, από το δουλεμπόριο ως το 2015 →</small></span></a>
-      <a href="ellinotourkika/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8;margin-left:28px" aria-label="Ταινία-ντοκιμαντέρ: Ελληνοτουρκικά">
-      <img src="ellinotourkika/poster.jpg" alt="Αφίσα της ταινίας «Ελληνοτουρκικά»" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Ελληνοτουρκικά<br><small style="color:#8b98a8">Ελληνοτουρκικές σχέσεις και ελληνική εξωτερική πολιτική, 1922 – σήμερα →</small></span></a>
-      <a href="aigyptos/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8;margin-left:28px" aria-label="Ταινία-ντοκιμαντέρ: Αίγυπτος">
-      <img src="aigyptos/poster.jpg" alt="Αφίσα της ταινίας «Αίγυπτος»" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Αίγυπτος<br><small style="color:#8b98a8">Από τους φαραώ στο πραξικόπημα του 2013 →</small></span></a>
-      <a href="iran/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8;margin-left:28px" aria-label="Ταινία-ντοκιμαντέρ: Ιράν">
-      <img src="iran/poster.jpg" alt="Αφίσα της ταινίας «Ιράν»" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Ιράν<br><small style="color:#8b98a8">Από τον Κύρο στην Ισλαμική Δημοκρατία →</small></span></a>
-      <a href="tourkia/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8;margin-left:28px" aria-label="Ταινία-ντοκιμαντέρ: Τουρκία">
-      <img src="tourkia/poster.jpg" alt="Αφίσα της ταινίας «Τουρκία»" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Τουρκία<br><small style="color:#8b98a8">Από την Οθωμανική Αυτοκρατορία στη Δημοκρατία →</small></span></a>
-      <a href="levante/" style="display:inline-flex;gap:18px;align-items:flex-end;text-decoration:none;color:#dfe3e8;margin-left:28px" aria-label="Ταινία-ντοκιμαντέρ: Λεβάντε">
-      <img src="levante/poster.jpg" alt="Αφίσα της ταινίας «Λεβάντε»" loading="lazy" style="width:170px;height:255px;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442">
-      <span style="font-size:14.5px;line-height:1.5;padding-bottom:6px"><b style="display:block;font-size:11px;letter-spacing:1px;color:#c9a45c">ΤΑΙΝΙΑ</b>Λεβάντε<br><small style="color:#8b98a8">Συρία, Λίβανος, Ιορδανία, 1516 – σήμερα →</small></span></a></div></section>
+  <section class="row" id="afr"><h2>Εκτός σειράς <small>ανεξάρτητες ταινίες-ντοκιμαντέρ</small></h2><span class="bar" style="background:#c9a45c"></span>
+    <div class="films">
+    <a class="film" href="afriki/" aria-label="Ταινία-ντοκιμαντέρ: Αφρική"><img src="afriki/poster.jpg" alt="Αφίσα της ταινίας «Αφρική» με χάρτη της Αφρικής του 1890" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Αφρική<small>Η Αφρική και οι άλλοι, από το δουλεμπόριο ως το 2015</small></span></a>
+    <a class="film" href="ellinotourkika/" aria-label="Ταινία-ντοκιμαντέρ: Ελληνοτουρκικά"><img src="ellinotourkika/poster.jpg" alt="Αφίσα της ταινίας «Ελληνοτουρκικά»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Ελληνοτουρκικά<small>Ελληνοτουρκικές σχέσεις και ελληνική εξωτερική πολιτική, 1922 – σήμερα</small></span></a>
+    <a class="film" href="aigyptos/" aria-label="Ταινία-ντοκιμαντέρ: Αίγυπτος"><img src="aigyptos/poster.jpg" alt="Αφίσα της ταινίας «Αίγυπτος»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Αίγυπτος<small>Από τους φαραώ στο πραξικόπημα του 2013</small></span></a>
+    <a class="film" href="iran/" aria-label="Ταινία-ντοκιμαντέρ: Ιράν"><img src="iran/poster.jpg" alt="Αφίσα της ταινίας «Ιράν»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Ιράν<small>Από τον Κύρο στην Ισλαμική Δημοκρατία</small></span></a>
+    <a class="film" href="tourkia/" aria-label="Ταινία-ντοκιμαντέρ: Τουρκία"><img src="tourkia/poster.jpg" alt="Αφίσα της ταινίας «Τουρκία»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Τουρκία<small>Από την Οθωμανική Αυτοκρατορία στη Δημοκρατία</small></span></a>
+    <a class="film" href="levante/" aria-label="Ταινία-ντοκιμαντέρ: Λεβάντε"><img src="levante/poster.jpg" alt="Αφίσα της ταινίας «Λεβάντε»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Λεβάντε<small>Συρία, Λίβανος, Ιορδανία, 1516 – σήμερα</small></span></a>
+    </div></section>
 </main>
 <footer id="about">
   <b>Πηγές της σειράς:</b> Susser &amp; Atlas (2017) · Goldschmidt &amp; Davidson (2010) · Hourani (2010) · «From Tribes to Empires» (Tel Aviv University) · Χουρχούλης (Κάλλιπος) · Σταματόπουλος, <i>Έθνος και Αυτοκρατορία</i> (Κάλλιπος).<br>
-  Οι χάρτες των αφισών είναι σχηματικοί. Προσωπικό εκπαιδευτικό έργο.
+  Οι χάρτες των αφισών είναι σχηματικοί. Οι φωτογραφίες στις αφίσες των ταινιών είναι από το Wikimedia Commons (κοινό κτήμα). Προσωπικό εκπαιδευτικό έργο.
 </footer>
 <script src="engine/geo.js"></script>
 <script src="views.js" onerror="window.VIDX=null"></script>
