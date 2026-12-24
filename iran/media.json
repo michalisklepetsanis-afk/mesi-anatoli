@@ -1,0 +1,2952 @@
+{
+ "title": "Ιράν",
+ "sub": "Από τον Κύρο στην Ισλαμική Δημοκρατία",
+ "years": "559 π.Χ. – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Η χώρα των Αρίων",
+   "r": "559 π.Χ.–1501",
+   "hl": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Σαφαβίδες",
+   "r": "1501–1796",
+   "hl": [
+    7,
+    8
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Κατζάροι και Μεγάλες Δυνάμεις",
+   "r": "1796–1921",
+   "hl": [
+    9
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Ρεζά Σαχ",
+   "r": "1921–1941",
+   "hl": [
+    10
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Μοσαντέκ",
+   "r": "1941–1953",
+   "hl": [
+    10
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Ο σάχης",
+   "r": "1953–1977",
+   "hl": [
+    10
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Η επανάσταση",
+   "r": "1977–1981",
+   "hl": [
+    10,
+    11
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Η Ισλαμική Δημοκρατία",
+   "r": "1980–2025",
+   "hl": [
+    11
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Το 2026",
+   "r": "2026",
+   "hl": [
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "arx",
+   "Αρχαιότητα"
+  ],
+  [
+   "thr",
+   "Θρησκεία και σιιτισμός"
+  ],
+  [
+   "pol",
+   "Κράτος και πολιτική"
+  ],
+  [
+   "dyn",
+   "Μεγάλες Δυνάμεις"
+  ],
+  [
+   "pet",
+   "Πετρέλαιο"
+  ],
+  [
+   "rev",
+   "Επανάσταση του 1979"
+  ],
+  [
+   "war",
+   "Πόλεμοι και περιφέρεια"
+  ],
+  [
+   "nuc",
+   "Πυρηνικό πρόγραμμα"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "559–330 π.Χ.",
+   "t": "Κύρος και Αχαιμενίδες",
+   "place": "Φαρς, Πασαργάδες, Περσέπολη → Βαβυλώνα, Σάρδεις",
+   "pages": "EIr Cyrus, Achaemenid ii, Darius I, Alexander · ΓΝ κεφ. 2",
+   "regs": [
+    "arx"
+   ],
+   "cc": [
+    364,
+    368,
+    792
+   ],
+   "pts": [
+    [
+     "Πασαργάδες",
+     53.17,
+     30.19
+    ],
+    [
+     "Περσέπολη",
+     52.89,
+     29.94
+    ],
+    [
+     "Σούσα",
+     48.25,
+     32.19
+    ],
+    [
+     "Βαβυλώνα",
+     44.42,
+     32.54
+    ],
+    [
+     "Σάρδεις",
+     28.04,
+     38.49
+    ],
+    [
+     "Μπεχιστούν",
+     47.44,
+     34.39
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Η αυτοκρατορία του Κύρου (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        53.17,
+        30.19
+       ],
+       [
+        49.5,
+        31.5
+       ],
+       [
+        44.42,
+        32.54
+       ]
+      ],
+      "#d9a441",
+      "Βαβυλώνα, 539 π.Χ."
+     ],
+     [
+      [
+       [
+        53.17,
+        30.19
+       ],
+       [
+        46,
+        36.5
+       ],
+       [
+        38,
+        38.5
+       ],
+       [
+        28.04,
+        38.49
+       ]
+      ],
+      "#d9a441",
+      "Λυδία (Σάρδεις)"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Εκστρατείες του Κύρου"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (EIr Cyrus). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Tomb of Cyrus the Great.jpg",
+     "caption": "Ο τάφος του Κύρου στις Πασαργάδες",
+     "creator": "Mohammad Reza Domiri Ganji",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Cyrus_the_Great.jpg",
+     "file": "img/s01_1.jpg"
+    },
+    {
+     "commons": "2018-09-21 Iran, Persepolis, Apadana Palace (from the Eastern Staircase).jpg",
+     "caption": "Η Περσέπολη: το Απαντάνα από την ανατολική κλίμακα",
+     "creator": "Laurens R. Krol",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:2018-09-21_Iran%2C_Persepolis%2C_Apadana_Palace_%28from_the_Eastern_Staircase%29.jpg",
+     "file": "img/s01_2.jpg"
+    },
+    {
+     "commons": "Bisotun Iran Relief Achamenid Period.JPG",
+     "caption": "Το ανάγλυφο του Δαρείου στο Μπεχιστούν",
+     "creator": "Άγνωστος δημιουργός (για τον Δαρείο Α΄)",
+     "license": "Κοινό κτήμα",
+     "kind": "ανάγλυφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Bisotun_Iran_Relief_Achamenid_Period.JPG",
+     "file": "img/s01_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "330 π.Χ.–224 μ.Χ.",
+   "t": "Σελευκίδες και Πάρθοι",
+   "place": "Σελεύκεια, Κτησιφών, Κάρρες",
+   "pages": "EIr Arsacids ii · ΓΝ κεφ. 2",
+   "regs": [
+    "arx"
+   ],
+   "cc": [
+    364,
+    368,
+    792,
+    760,
+    795
+   ],
+   "pts": [
+    [
+     "Σελεύκεια",
+     44.52,
+     33.1
+    ],
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ],
+    [
+     "Κάρρες",
+     39.03,
+     36.87
+    ],
+    [
+     "Μερβ",
+     61.84,
+     37.66
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Silver Tetradrachm of Vologases IV of Parthia, Seleuceia ad Tigrim, 155–156. 1944.100.83458 (Obverse and reverse).jpg",
+     "caption": "Τετράδραχμο του Πάρθου βασιλιά Βολογαίσου Δ΄, Σελεύκεια, 155–156",
+     "creator": "American Numismatic Society",
+     "license": "Κοινό κτήμα",
+     "kind": "νόμισμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Silver_Tetradrachm_of_Vologases_IV_of_Parthia%2C_Seleuceia_ad_Tigrim%2C_155%E2%80%93156._1944.100.83458_%28Obverse_and_reverse%29.jpg",
+     "file": "img/s02_1.jpg"
+    },
+    {
+     "commons": "Sculptured head of a warrior, Old Nisa, 2nd C. BCE.jpg",
+     "caption": "Κεφαλή πολεμιστή από την Παλαιά Νίσα, 2ος αι. π.Χ.",
+     "creator": "Hans Birger Nilsen",
+     "license": "CC BY 2.5",
+     "kind": "αρχαίο αντικείμενο",
+     "url": "https://commons.wikimedia.org/wiki/File:Sculptured_head_of_a_warrior%2C_Old_Nisa%2C_2nd_C._BCE.jpg",
+     "file": "img/s02_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "224–651",
+   "t": "Οι Σασανίδες",
+   "place": "Ιστάχρ, Κτησιφών, Κάρρες, Ιερουσαλήμ",
+   "pages": "EIr Sasanian · ΓΝ κεφ. 2, 3",
+   "regs": [
+    "arx",
+    "thr"
+   ],
+   "cc": [
+    364,
+    368,
+    792,
+    760,
+    376,
+    818
+   ],
+   "pts": [
+    [
+     "Ιστάχρ",
+     52.91,
+     29.98
+    ],
+    [
+     "Κτησιφών",
+     44.58,
+     33.09
+    ],
+    [
+     "Κάρρες",
+     39.03,
+     36.87
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.21,
+     31.77
+    ],
+    [
+     "Χαλκηδόνα",
+     29.03,
+     40.99
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The Arch of Ctesiphon (Taq Kasra), capital of the Sassanids.jpg",
+     "caption": "Η καμάρα της Κτησιφώντας (Ταγκ-ε Κασρά)",
+     "creator": "Tesiyeyodish",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Arch_of_Ctesiphon_%28Taq_Kasra%29%2C_capital_of_the_Sassanids.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "Naqsh- e Rostam VI relief Shapur Ist.jpg",
+     "caption": "Νακς-ε Ρουστάμ: ο Σαπώρ Α΄ και ο ηττημένος Βαλεριανός",
+     "creator": "Pentocelo",
+     "license": "CC BY-SA 3.0",
+     "kind": "ανάγλυφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Naqsh-_e_Rostam_VI_relief_Shapur_Ist.jpg",
+     "file": "img/s03_2.jpg"
+    },
+    {
+     "commons": "Taq Kasra - 1934.jpg",
+     "caption": "Η Κτησιφών το 1934",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Taq_Kasra_-_1934.jpg",
+     "file": "img/s03_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 0,
+   "d": "637–1501",
+   "t": "Από την αραβική κατάκτηση ως τους Τιμουρίδες",
+   "place": "Καντισίγια, Νιχαβέντ, Μπουχάρα, Τους, Ταμπρίζ, Σαμαρκάνδη",
+   "pages": "EIr Arab ii, Iran ii(2) σελ. 1–3, Ferdowsi, Mongols · ΓΝ κεφ. 3, 7",
+   "regs": [
+    "arx",
+    "thr"
+   ],
+   "cc": [
+    364,
+    368,
+    4,
+    860,
+    795
+   ],
+   "pts": [
+    [
+     "Καντισίγια",
+     44.43,
+     31.7
+    ],
+    [
+     "Νιχαβέντ",
+     48.37,
+     34.19
+    ],
+    [
+     "Μερβ",
+     61.84,
+     37.66
+    ],
+    [
+     "Μπουχάρα",
+     64.42,
+     39.77
+    ],
+    [
+     "Τους",
+     59.21,
+     36.49
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Σαμαρκάνδη",
+     66.96,
+     39.65
+    ],
+    [
+     "Χεράτ",
+     62.2,
+     34.35
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tomb of Ferdowsi Tus, Iran.jpg",
+     "caption": "Το μαυσωλείο του Φερντοουσί στην Τους",
+     "creator": "Arashk rp2",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tomb_of_Ferdowsi_Tus%2C_Iran.jpg",
+     "file": "img/s04_1.jpg"
+    },
+    {
+     "commons": "\"Firdausi's Parable of the Ship of Shi'ism\", Folio 18v from the Shahnama (Book of Kings) of Shah Tahmasp MET DP107118.jpg",
+     "caption": "Σελίδα από το Σαχναμέ του σάχη Ταχμάσπ, 16ος αι. (Μητροπολιτικό Μουσείο)",
+     "creator": "Μιρζά Αλί",
+     "license": "CC0",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:%22Firdausi%27s_Parable_of_the_Ship_of_Shi%27ism%22%2C_Folio_18v_from_the_Shahnama_%28Book_of_Kings%29_of_Shah_Tahmasp_MET_DP107118.jpg",
+     "file": "img/s04_2.jpg"
+    },
+    {
+     "commons": "Вечерний Гур-Эмир.jpg",
+     "caption": "Το Γκουρ-ε Αμίρ, ο τάφος του Τιμούρ στη Σαμαρκάνδη",
+     "creator": "Arina Pan",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%B5%D1%87%D0%B5%D1%80%D0%BD%D0%B8%D0%B9_%D0%93%D1%83%D1%80-%D0%AD%D0%BC%D0%B8%D1%80.jpg",
+     "file": "img/s04_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 1,
+   "d": "1501–1555",
+   "t": "Ο Ισμαήλ και ο σιιτισμός",
+   "place": "Αρνταμπίλ, Ταμπρίζ, Τσαλντιράν, Καζβίν, Αμάσεια",
+   "pages": "EIr Safavid · ΓΝ κεφ. 9",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    364,
+    792,
+    31
+   ],
+   "pts": [
+    [
+     "Αρνταμπίλ",
+     48.29,
+     38.25
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Τσαλντιράν",
+     44.38,
+     39.06
+    ],
+    [
+     "Καζβίν",
+     50.0,
+     36.27
+    ],
+    [
+     "Αμάσεια",
+     35.83,
+     40.65
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Shah Ismail I.jpg",
+     "caption": "Ο σάχης Ισμαήλ Α΄, πορτρέτο του Cristofano dell'Altissimo",
+     "creator": "Cristofano dell'Altissimo",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Shah_Ismail_I.jpg",
+     "file": "img/s05_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1587–1629",
+   "t": "Ο Αββάς ο Μέγας και το Ισφαχάν",
+   "place": "Ισφαχάν, Νέα Τζούλφα, Ορμούζ, Καύκασος",
+   "pages": "EIr Safavid · ΓΝ κεφ. 9",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    364,
+    268,
+    51,
+    31
+   ],
+   "pts": [
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Ορμούζ",
+     56.46,
+     27.1
+    ],
+    [
+     "Γεωργία",
+     44.79,
+     41.72
+    ],
+    [
+     "Αρμενία",
+     44.51,
+     40.18
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Naqsh-e Jahan Square Panorama.jpg",
+     "caption": "Η πλατεία Νακς-ε Τζαχάν στο Ισφαχάν",
+     "creator": "Monfie · επεξεργασία Colin",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Naqsh-e_Jahan_Square_Panorama.jpg",
+     "file": "img/s06_1.jpg"
+    },
+    {
+     "commons": "Shah Abbas I.jpg",
+     "caption": "Ο σάχης Αββάς Α΄",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Shah_Abbas_I.jpg",
+     "file": "img/s06_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1722–1796",
+   "t": "Η πτώση, ο Ναντίρ Σαχ και οι Ζαντ",
+   "place": "Γκουλναμπάντ, Ισφαχάν, Μογάν, Δελχί, Σιράζ",
+   "pages": "EIr Safavid, Nader Shah, Zand · ΓΝ κεφ. 9",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    364,
+    4,
+    356
+   ],
+   "pts": [
+    [
+     "Γκουλναμπάντ",
+     52.65,
+     32.98
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Μογάν",
+     48.0,
+     39.5
+    ],
+    [
+     "Δελχί",
+     77.21,
+     28.61
+    ],
+    [
+     "Σιράζ",
+     52.53,
+     29.59
+    ],
+    [
+     "Κερμάν",
+     57.08,
+     30.28
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Nader Shah Afshar.jpg",
+     "caption": "Ο Ναντίρ Σαχ",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Nader_Shah_Afshar.jpg",
+     "file": "img/s07_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 2,
+   "d": "1786–1857",
+   "t": "Ένας «δεσπότης» χωρίς κράτος",
+   "place": "Τεχεράνη, Καύκασος, Χεράτ, Κόλπος",
+   "pages": "Αμπ18 κεφ. 1 (The Qajar State, Qajar Society), κεφ. 2 (Roots of Revolution)",
+   "regs": [
+    "pol",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    31,
+    51,
+    268,
+    643,
+    4
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Γκιουλιστάν",
+     46.27,
+     40.53
+    ],
+    [
+     "Τουρκμαντσάι",
+     47.62,
+     37.92
+    ],
+    [
+     "Χεράτ",
+     62.2,
+     34.35
+    ],
+    [
+     "Περσικός Κόλπος",
+     51.0,
+     27.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Portraet-af-Fath-Ali-Shah-Qajar.jpg",
+     "caption": "Ο Φατχ Αλί Σαχ Κατζάρ",
+     "creator": "Αχμάντ, πιθανότατα μαθητής του Μιχρ Αλί",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Portraet-af-Fath-Ali-Shah-Qajar.jpg",
+     "file": "img/s08_1.jpg"
+    },
+    {
+     "commons": "Golestan Palace.jpg",
+     "caption": "Το ανάκτορο Γκολεστάν στην Τεχεράνη",
+     "creator": "anitzsche (Flickr)",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Golestan_Palace.jpg",
+     "file": "img/s08_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "1848–1896",
+   "t": "Ο Νασερεντίν Σαχ, οι παραχωρήσεις και ο καπνός",
+   "place": "Τεχεράνη, Ταμπρίζ, Ισφαχάν, Σαμάρα",
+   "pages": "Αμπ18 κεφ. 2 (Roots of Revolution) · ΓΝ κεφ. 11, 12",
+   "regs": [
+    "pol",
+    "dyn",
+    "thr"
+   ],
+   "cc": [
+    364,
+    368,
+    826,
+    643
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Σαμάρα",
+     43.88,
+     34.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Nasser al-Din Shah Louvre MAO776-Edit.jpg",
+     "file": "../tainies/e09/img/b05.jpg",
+     "caption": "Ο Νασιρεντίν Σαχ, 1857",
+     "creator": "Πορτρέτο εποχής · Λούβρο",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_al-Din_Shah_Louvre_MAO776-Edit.jpg"
+    },
+    {
+     "commons": "Naser al-Din Shah Qajar, close up, with slight smile by Nadar.jpg",
+     "file": "../tainies/e09/img/b25.jpg",
+     "caption": "Ο Νασιρεντίν Σαχ στην Ευρώπη",
+     "creator": "Nadar",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Naser_al-Din_Shah_Qajar,_close_up,_with_slight_smile_by_Nadar.jpg"
+    },
+    {
+     "commons": "Dar ul-Funun.jpg",
+     "caption": "Το Νταρ ολ-Φονούν, το πρώτο πολυτεχνείο της Τεχεράνης",
+     "creator": "Mostafa Azizi",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Dar_ul-Funun.jpg",
+     "file": "img/s09_1.jpg"
+    },
+    {
+     "commons": "Tobacco Protest Fatwa issued by Mirza Mohammed Hassan Husseini Shirazi - 1890.jpg",
+     "file": "../tainies/e10/img/b06.jpg",
+     "caption": "Η φετβά του Σιραζί για τον καπνό, 1890",
+     "creator": "Έγγραφο εποχής",
+     "kind": "έγγραφο",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Tobacco_Protest_Fatwa_issued_by_Mirza_Mohammed_Hassan_Husseini_Shirazi_-_1890.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "1905–1907",
+   "t": "Η Συνταγματική Επανάσταση",
+   "place": "Τεχεράνη, Κομ, Μασχάντ, Κερμάν",
+   "pages": "Αμπ18 κεφ. 2 (Coming of the Revolution, The Constitution) · ΓΝ κεφ. 12",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ],
+    [
+     "Κερμάν",
+     57.08,
+     30.28
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "First Majlis MPs.jpg",
+     "caption": "Βουλευτές του πρώτου Μετζλίς, 1906–1907",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:First_Majlis_MPs.jpg",
+     "file": "img/s10_1.jpg"
+    },
+    {
+     "commons": "Antoin-Sevruguin-Sipahsalar-Moschee-in-Teheran-im-Bau-mit-Arbeitern-Museum-Rietberg-2023.00010.73.jpg",
+     "file": "../tainies/e10/img/b06_2.jpg",
+     "caption": "Το τέμενος Σεπαχσαλάρ στην Τεχεράνη υπό κατασκευή",
+     "creator": "Antoin Sevruguin · Museum Rietberg",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Antoin-Sevruguin-Sipahsalar-Moschee-in-Teheran-im-Bau-mit-Arbeitern-Museum-Rietberg-2023.00010.73.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1907–1914",
+   "t": "Εμφύλιος, ζώνες επιρροής και πετρέλαιο",
+   "place": "Ταμπρίζ, Ραστ, Ισφαχάν → Τεχεράνη, Αμπαντάν",
+   "pages": "Αμπ18 κεφ. 2 (Civil War, Institutional Dilemma) · ΓΝ κεφ. 12 · Αμπ18 χρονολόγιο",
+   "regs": [
+    "pol",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    643,
+    826
+   ],
+   "pts": [
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Ραστ",
+     49.58,
+     37.28
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sattar Khan.jpg",
+     "caption": "Ο Σατάρ Χαν, ηγέτης της αντίστασης της Ταμπρίζ",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Sattar_Khan.jpg",
+     "file": "img/s11_1.jpg"
+    },
+    {
+     "commons": "FirstoildrillingMIS.jpg",
+     "caption": "Η πρώτη γεώτρηση στο Μαστζέντ-ε Σολεϊμάν",
+     "creator": "National Iranian Oil Company",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:FirstoildrillingMIS.jpg",
+     "file": "img/s11_2.jpg"
+    },
+    {
+     "commons": "Cheragh Bargh Street c. 1910.jpg",
+     "file": "../tainies/e10/img/b19_2.jpg",
+     "caption": "Η οδός Τσεράγκ Μπαργκ στην Τεχεράνη, περ. 1910",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Cheragh_Bargh_Street_c._1910.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1914–1921",
+   "t": "Ο Μεγάλος Πόλεμος και η συμφωνία του 1919",
+   "place": "Κερμανσάχ, Ταμπρίζ, Γκιλάν, Αμπαντάν",
+   "pages": "Αμπ18 κεφ. 2 (Institutional Dilemma) · Αμπ18 Who's Who (Κέρζον, Βοσούκ)",
+   "regs": [
+    "dyn",
+    "pol"
+   ],
+   "cc": [
+    364,
+    643,
+    826,
+    792
+   ],
+   "pts": [
+    [
+     "Κερμανσάχ",
+     47.07,
+     34.31
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Ραστ",
+     49.58,
+     37.28
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "AhmadShahQajar2.jpg",
+     "file": "../tainies/e11/img/b15.jpg",
+     "caption": "Ο Αχμάντ Σαχ Κατζάρ, περ. 1916",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:AhmadShahQajar2.jpg"
+    },
+    {
+     "commons": "Jangal Titel.jpg",
+     "caption": "Η εφημερίδα «Τζανγκάλ» του κινήματος του Κουτσάκ Χαν",
+     "creator": "Μιρζά Κουτσάκ Χαν (κατά τη σελίδα του αρχείου)",
+     "license": "Κοινό κτήμα",
+     "kind": "έντυπο",
+     "url": "https://commons.wikimedia.org/wiki/File:Jangal_Titel.jpg",
+     "file": "img/s12_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 3,
+   "d": "1921–1926",
+   "t": "Ο Κοζάκος που έγινε σάχης",
+   "place": "Καζβίν → Τεχεράνη",
+   "pages": "Αμπ18 κεφ. 3 (The Coup) · ΧΡ 104–105 · SA εβδ. 4 · ΣΜ 2",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Καζβίν",
+     50.0,
+     36.27
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ραστ",
+     49.58,
+     37.28
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "RezaShahSardarSepah.jpg",
+     "file": "../tainies/e11/img/b22.jpg",
+     "caption": "Ο Ρεζά Χαν, 1921",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:RezaShahSardarSepah.jpg"
+    },
+    {
+     "commons": "Sardâr Sepah (Reza Khan Sardar Sepah, futur Shah d'Iran Reza Shah Palavi), 1er ministre de Perse (CNews) - btv1b53120902d.jpg",
+     "file": "../tainies/e11/img/b22_2.jpg",
+     "caption": "Ο Ρεζά Χαν ως πρωθυπουργός, 1923",
+     "creator": "BnF",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sardâr_Sepah_(Reza_Khan_Sardar_Sepah,_futur_Shah_d'Iran_Reza_Shah_Palavi),_1er_ministre_de_Perse_(CNews)_-_btv1b53120902d.jpg"
+    },
+    {
+     "commons": "Reza shah coronation.jpg",
+     "file": "../tainies/e12/img/b03.jpg",
+     "caption": "Η στέψη του Ρεζά Σαχ, 1926",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Reza_shah_coronation.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 3,
+   "d": "1921–1941",
+   "t": "Το κράτος του Ρεζά Σαχ",
+   "place": "Μπαντάρ Σαχ – Τεχεράνη – Αχβάζ, Ταμπρίζ, Μασχάντ, Σιράζ",
+   "pages": "Αμπ18 κεφ. 3 (State-Building) · ΧΡ 105–107",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Μπαντάρ Σαχ",
+     54.03,
+     36.97
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Αχβάζ",
+     48.69,
+     31.32
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ],
+    [
+     "Σιράζ",
+     52.53,
+     29.59
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Trans-Iranian Railway and Road Tehran - Safi (42078261825).jpg",
+     "caption": "Ο Υπεριρανικός Σιδηρόδρομος",
+     "creator": "Ninara (Flickr)",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Trans-Iranian_Railway_and_Road_Tehran_-_Safi_%2842078261825%29.jpg",
+     "file": "img/s14_1.jpg"
+    },
+    {
+     "commons": "Reza Shah Pahlavi portrait (1938).jpg",
+     "file": "../tainies/e12/img/b14.jpg",
+     "caption": "Ο Ρεζά Σαχ, 1938",
+     "creator": "Samuel Johnson Woolf",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Reza_Shah_Pahlavi_portrait_(1938).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1925–1936",
+   "t": "Εκσυγχρονισμός από τα πάνω",
+   "place": "Τεχεράνη, Κομ, Μασχάντ",
+   "pages": "Αμπ18 κεφ. 3 (State-Building, State and Society) · ΧΡ 106–107 · ΣΜ 2",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Reza Shah Pahlavi portrait (1938).jpg",
+     "file": "../tainies/e12/img/b14.jpg",
+     "caption": "Ο Ρεζά Σαχ",
+     "creator": "Samuel Johnson Woolf",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Reza_Shah_Pahlavi_portrait_(1938).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "1933–1941",
+   "t": "Πετρέλαιο, Γερμανία και η εισβολή του 1941",
+   "place": "Αμπαντάν, Ταμπρίζ, Τεχεράνη",
+   "pages": "Αμπ18 κεφ. 3 (τέλος), κεφ. 4 (Notables Reemerge) · ΧΡ 107, 172–173 · ΣΜ 1–2",
+   "regs": [
+    "dyn"
+   ],
+   "cc": [
+    364,
+    643,
+    826,
+    368
+   ],
+   "pts": [
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Αύγουστος 1941: η εισβολή (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        46.3,
+        40.2
+       ],
+       [
+        46.29,
+        38.08
+       ],
+       [
+        48.5,
+        36.5
+       ]
+      ],
+      "#e07a6a",
+      "Σοβιετικοί από βορρά"
+     ],
+     [
+      [
+       [
+        49.6,
+        38.6
+       ],
+       [
+        49.58,
+        37.28
+       ],
+       [
+        50.3,
+        36.4
+       ]
+      ],
+      "#e07a6a",
+      ""
+     ],
+     [
+      [
+       [
+        48.6,
+        29.4
+       ],
+       [
+        48.3,
+        30.34
+       ],
+       [
+        48.69,
+        31.32
+       ]
+      ],
+      "#7fb3e0",
+      "Βρετανοί από νότο"
+     ],
+     [
+      [
+       [
+        45.5,
+        33.8
+       ],
+       [
+        47.07,
+        34.31
+       ]
+      ],
+      "#7fb3e0",
+      ""
+     ]
+    ],
+    "leg": [
+     [
+      "#e07a6a",
+      "Σοβιετικές δυνάμεις"
+     ],
+     [
+      "#7fb3e0",
+      "Βρετανικές δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (Αμπ18 κεφ. 3–4 · ΧΡ 172–173). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Abadan invasion of Iran.jpg",
+     "file": "../tainies/e12/img/b25_2.jpg",
+     "caption": "Αμπαντάν, Αύγουστος 1941",
+     "creator": "Geoffrey Keating",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abadan_invasion_of_Iran.jpg"
+    },
+    {
+     "commons": "Soviet tankmen of the 6th Armoured Division drive through the streets of Tabriz (2).jpg",
+     "file": "../tainies/e12/img/b25.jpg",
+     "caption": "Σοβιετικά τανκς στην Ταμπρίζ, 1941",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Soviet_tankmen_of_the_6th_Armoured_Division_drive_through_the_streets_of_Tabriz_(2).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 4,
+   "d": "1941–1946",
+   "t": "Κατοχή, Τουντέχ και η κρίση του Αζερμπαϊτζάν",
+   "place": "Ταμπρίζ, Μαχαμπάντ, Τεχεράνη",
+   "pages": "Αμπ18 κεφ. 4 (Notables Reemerge, The Tudeh Party) · ΧΡ 173–177",
+   "regs": [
+    "dyn",
+    "pol"
+   ],
+   "cc": [
+    364,
+    643,
+    826,
+    840
+   ],
+   "pts": [
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Μαχαμπάντ",
+     45.72,
+     36.76
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Teheran conference-1943.jpg",
+     "caption": "Στάλιν, Ρούζβελτ και Τσόρτσιλ στη Διάσκεψη της Τεχεράνης, 1943",
+     "creator": "U.S. Signal Corps",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Teheran_conference-1943.jpg",
+     "file": "img/s17_1.jpg"
+    },
+    {
+     "commons": "Təbriz qadınları nümayişdə - 1946-cı il.jpg",
+     "file": "../tainies/e13/img/b04.jpg",
+     "caption": "Διαδήλωση γυναικών στην Ταμπρίζ, 1946",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Təbriz_qadınları_nümayişdə_-_1946-cı_il.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 4,
+   "d": "1949–1951",
+   "t": "Ο Μοσαντέκ και η εθνικοποίηση του πετρελαίου",
+   "place": "Αμπαντάν, Χουζεστάν, Τεχεράνη, Λονδίνο",
+   "pages": "Αμπ01 185–187 · Αμπ18 κεφ. 4 (The Nationalist Movement) · ΧΡ 188–189 · ΣΜ 3",
+   "regs": [
+    "pet"
+   ],
+   "cc": [
+    364,
+    826
+   ],
+   "pts": [
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Αχβάζ",
+     48.69,
+     31.32
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dr Mohammad Mosaddeq.jpg",
+     "file": "../tainies/e13/img/b18.jpg",
+     "caption": "Ο Μοχαμμάντ Μοσαντέκ",
+     "creator": "International News Photos",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Dr_Mohammad_Mosaddeq.jpg"
+    },
+    {
+     "commons": "Workers in Abadan expressing their support for Dr. Mosaddegh.jpg",
+     "file": "../tainies/e13/img/b18_2.jpg",
+     "caption": "Εργάτες του Αμπαντάν υπέρ του Μοσαντέκ",
+     "creator": "Staff of the magazine",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Workers_in_Abadan_expressing_their_support_for_Dr._Mosaddegh.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b18.mp4",
+     "caption": "Η επιτροπή του πετρελαίου στην Τεχεράνη (ιταλικό επίκαιρο), 21/06/1951",
+     "creator": "Archivio Luce Cinecittà",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 4,
+   "d": "1951–1953",
+   "t": "Εμπάργκο και η 30ή Τιρ",
+   "place": "Αμπαντάν, Κόλπος, Νέα Υόρκη, Χάγη, Τεχεράνη",
+   "pages": "Αμπ18 κεφ. 4 · Αμπ01 190–196 · ΧΡ 189–191 · ΣΜ 3",
+   "regs": [
+    "pet",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    826,
+    840
+   ],
+   "pts": [
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Περσικός Κόλπος",
+     51.0,
+     27.5
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Prime Minister Mohammed Mossadegh of Iran speaking with Dean Acheson.jpg",
+     "file": "../tainies/e13/img/b18_3.jpg",
+     "caption": "Ο Μοσαντέκ με τον Ντιν Άτσεσον",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Mohammed_Mossadegh_of_Iran_speaking_with_Dean_Acheson.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 4,
+   "d": "1952–1953",
+   "t": "Το πραξικόπημα του Αυγούστου 1953",
+   "place": "Λονδίνο, Ουάσιγκτον, Τεχεράνη, Βαγδάτη",
+   "pages": "Αμπ01 196–210 · Αμπ18 κεφ. 4 (The Coup) · ΧΡ 191–192 · ΣΜ 3",
+   "regs": [
+    "pet",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    826,
+    840,
+    368
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Operationajax.jpg",
+     "file": "../tainies/e13/img/b21.jpg",
+     "caption": "Πλήθος πάνω σε άρμα στην Τεχεράνη, Αύγουστος 1953",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Operationajax.jpg"
+    },
+    {
+     "commons": "1953 Iranian coup d'état by Stephen Langlie (1).png",
+     "file": "../tainies/e13/img/b21_2.png",
+     "caption": "Άρματα στους δρόμους της Τεχεράνης, Αύγουστος 1953",
+     "creator": "Stephen Langlie USAF/MAAG",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:1953_Iranian_coup_d'état_by_Stephen_Langlie_(1).png"
+    },
+    {
+     "commons": "Fazlollah Zahedi.jpg",
+     "caption": "Ο στρατηγός Φαζλολάχ Ζαχεντί",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Fazlollah_Zahedi.jpg",
+     "file": "img/s20_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b21.mp4",
+     "caption": "Η Τεχεράνη μετά το πραξικόπημα (ιταλικό επίκαιρο), 02/09/1953",
+     "creator": "Istituto Luce",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 4,
+   "d": "1953–1955",
+   "t": "Η κοινοπραξία, η καταστολή και ο «Βόρειος Ιμάντας»",
+   "place": "Τεχεράνη, Αμπαντάν, Βαγδάτη, Άγκυρα, Καράτσι",
+   "pages": "Αμπ01 211–213 · Αμπ18 κεφ. 4 (τέλος) · ΧΡ 192–193 · ΓΙΜΑ Δ1",
+   "regs": [
+    "pet",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    368,
+    792,
+    586,
+    826,
+    840
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Καράτσι",
+     67.01,
+     24.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hossein Ala', Baghdad Pact.png",
+     "caption": "Ο Ιρανός πρωθυπουργός Χοσεΐν Αλά στο Σύμφωνο της Βαγδάτης",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Hossein_Ala%27%2C_Baghdad_Pact.png",
+     "file": "img/s21_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 5,
+   "d": "1953–1977",
+   "t": "Τρεις πυλώνες και το πετρέλαιο",
+   "place": "Τεχεράνη, Αμπαντάν, Κόλπος",
+   "pages": "Αμπ18 κεφ. 5 (State Expansion) · Αμπ80 21–22 · ΓΙΜΑ Δ1 · ΣΜ 5",
+   "regs": [
+    "pol",
+    "pet"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Περσικός Κόλπος",
+     51.0,
+     27.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mohammad Reza Pahlavi in 1973.jpg",
+     "caption": "Ο Μοχαμμάντ Ρεζά Παχλαβί, 1973",
+     "creator": "Βασιλική Αυλή του Ιράν",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Mohammad_Reza_Pahlavi_in_1973.jpg",
+     "file": "img/s22_1.jpg"
+    },
+    {
+     "commons": "Mohammad-Reza Shah Pahlavi and the Royal Family at Persian Senate, Tehran, 1975..jpg",
+     "file": "../tainies/e15/img/b16.jpg",
+     "caption": "Ο σάχης με τη βασιλική οικογένεια στη Γερουσία, 1975",
+     "creator": "Kayhan Inc.",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mohammad-Reza_Shah_Pahlavi_and_the_Royal_Family_at_Persian_Senate,_Tehran,_1975..jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b16a.mp4",
+     "caption": "Ο σάχης στο Μπαντάρ-ε Παχλαβί, 1970",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 5,
+   "d": "1962–1964",
+   "t": "Η Λευκή Επανάσταση και ο Χομεϊνί",
+   "place": "Τεχεράνη, Κομ, Νατζάφ",
+   "pages": "Αμπ18 κεφ. 5 (Social Transformations) · Αμπ80 23–24 · SA εβδ. 9 · ΣΜ 4",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Νατζάφ",
+     44.34,
+     32.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Iranian women voting during White Revolution.jpg",
+     "file": "../tainies/e14/img/b10.jpg",
+     "caption": "Ιρανές ψηφίζουν στη Λευκή Επανάσταση, 1963",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_women_voting_during_White_Revolution.jpg"
+    },
+    {
+     "commons": "The annual celebration of the White Revolution in front of the Iranian Senate.jpg",
+     "file": "../tainies/e14/img/b10_2.jpg",
+     "caption": "Γιορτή της Λευκής Επανάστασης μπροστά στη Γερουσία",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_annual_celebration_of_the_White_Revolution_in_front_of_the_Iranian_Senate.jpg"
+    },
+    {
+     "commons": "Ruhollah Khomeini speaking to his followers against capitulation day 1964.jpg",
+     "file": "../tainies/e14/img/b11.jpg",
+     "caption": "Ο Χομεϊνί μιλά κατά των «συνθηκολογήσεων», 1964",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_speaking_to_his_followers_against_capitulation_day_1964.jpg"
+    },
+    {
+     "commons": "Ruhollah Khomeini 1964 portrait.jpg",
+     "file": "../tainies/e14/img/b11_2.jpg",
+     "caption": "Ο Ρουχολάχ Χομεϊνί, 1964",
+     "creator": "Derived from a postcard",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_1964_portrait.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 5,
+   "d": "1963–1977",
+   "t": "Πλούτος και ανισότητα",
+   "place": "Τεχεράνη, Ισφαχάν, Χουζεστάν, Μπουσέρ",
+   "pages": "Αμπ18 κεφ. 5 (Social Transformations, Social Tensions) · Αμπ80 22–23 · ΣΜ 4–5 · SA εβδ. 9",
+   "regs": [
+    "pol",
+    "pet"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Αχβάζ",
+     48.69,
+     31.32
+    ],
+    [
+     "Μπουσέρ",
+     50.84,
+     28.97
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tentcitypersepolis.jpg",
+     "caption": "Η «πόλη των σκηνών» στην Περσέπολη για τους εορτασμούς του 1971",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Tentcitypersepolis.jpg",
+     "file": "img/s24_1.jpg"
+    },
+    {
+     "commons": "Azadi Tower.jpg",
+     "caption": "Ο πύργος Αζαντί (αρχικά Σαχιάντ) στην Τεχεράνη, 1971",
+     "creator": "Frode Ramone",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Azadi_Tower.jpg",
+     "file": "img/s24_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "1975–1977",
+   "t": "Το κόμμα Ραστάχιζ, το παζάρι και ο κλήρος",
+   "place": "Τεχεράνη, Κομ, Μασχάντ",
+   "pages": "Αμπ18 κεφ. 5 (One-Party State) · Αμπ80 24–26 · SA εβδ. 9",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Queen Farah of Persia Egyption President Anwar Sadat Mohammad Reza Shah Pahlavi of Persia 1975.jpg",
+     "file": "../tainies/e15/img/b16_2.jpg",
+     "caption": "Η Φαράχ, ο Σαντάτ και ο σάχης, 1975",
+     "creator": "Kayhan Int.",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Queen_Farah_of_Persia_Egyption_President_Anwar_Sadat_Mohammad_Reza_Shah_Pahlavi_of_Persia_1975.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b16b.mp4",
+     "caption": "Πορεία για την επέτειο της «Λευκής Επανάστασης» στην Τεχεράνη, 26/01/1978",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 5,
+   "d": "1964–1977",
+   "t": "Η αντιπολίτευση: Σαριατί, Χομεϊνί, αντάρτες",
+   "place": "Μασχάντ, Τεχεράνη, Νατζάφ, Παρίσι",
+   "pages": "Αμπ18 κεφ. 5 (Political Tensions) · ΣΜ 6",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    364,
+    368,
+    250
+   ],
+   "pts": [
+    [
+     "Μασχάντ",
+     59.61,
+     36.3
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Νατζάφ",
+     44.34,
+     32.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dr Ali Shariati.jpg",
+     "caption": "Ο Αλί Σαριατί",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Dr_Ali_Shariati.jpg",
+     "file": "img/s26_1.jpg"
+    },
+    {
+     "commons": "Ruhollah Khomeini 1964 portrait.jpg",
+     "file": "../tainies/e14/img/b11_2.jpg",
+     "caption": "Ο Χομεϊνί",
+     "creator": "Derived from a postcard",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_1964_portrait.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 6,
+   "d": "1977–1978",
+   "t": "Από την Κομ στην Ασούρα",
+   "place": "Κομ, Ταμπρίζ, Γιαζντ, Ισφαχάν, Αμπαντάν, Τεχεράνη",
+   "pages": "Αμπ18 κεφ. 6 (The Islamic Revolution) · ΧΡ 411–415 · ΓΙΜΑ Δ2 · SA εβδ. 9",
+   "regs": [
+    "rev"
+   ],
+   "cc": [
+    364,
+    368
+   ],
+   "pts": [
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ],
+    [
+     "Γιαζντ",
+     54.37,
+     31.9
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Pro-Khomeini demonstration in Mashhad - 1978.jpg",
+     "file": "../tainies/e15/img/b19.jpg",
+     "caption": "Διαδήλωση υπέρ του Χομεϊνί στη Μασχάντ, 1978",
+     "creator": "iichs.ir (unknown photographer)",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Pro-Khomeini_demonstration_in_Mashhad_-_1978.jpg"
+    },
+    {
+     "commons": "Iranian revolution in Rasht.jpg",
+     "file": "../tainies/e15/img/b19_2.jpg",
+     "caption": "Η επανάσταση στη Ραστ",
+     "creator": "Masood",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_revolution_in_Rasht.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b19.mp4",
+     "caption": "Ο σάχης μιλά για την Ημέρα της Γυναίκας, 27/02/1978",
+     "creator": "National Iranian Radio and Television",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 6,
+   "d": "Ιανουάριος–Φεβρουάριος 1979",
+   "t": "Η φυγή του σάχη και η επιστροφή του Χομεϊνί",
+   "place": "Τεχεράνη, Παρίσι",
+   "pages": "Αμπ18 κεφ. 6 · ΧΡ 415, 419 · SA εβδ. 9 · ΣΜ 7",
+   "regs": [
+    "rev"
+   ],
+   "cc": [
+    364,
+    250
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Khomeini returning.jpg",
+     "file": "../tainies/e15/img/b22.jpg",
+     "caption": "Η επιστροφή του Χομεϊνί, 01/02/1979",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Khomeini_returning.jpg"
+    },
+    {
+     "commons": "Khomeini in Mehrabad.jpg",
+     "file": "../tainies/e15/img/b22_2.jpg",
+     "caption": "Ο Χομεϊνί στο αεροδρόμιο Μεχραμπάντ, 1979",
+     "creator": "(photographer) Abbas attar",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Khomeini_in_Mehrabad.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b22.mp4",
+     "caption": "Ο Χομεϊνί κατεβαίνει από το αεροπλάνο στην Τεχεράνη, 01/02/1979",
+     "creator": "emam.com",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 6,
+   "d": "1979–1981",
+   "t": "Το Σύνταγμα, οι όμηροι και η πτώση του Μπανισαντρ",
+   "place": "Τεχεράνη, Κομ",
+   "pages": "Αμπ18 κεφ. 6 (The Islamic Constitution, Consolidation), χρονολόγιο, Who's Who · ΧΡ 419–423 · ΣΜ 7–8",
+   "regs": [
+    "rev",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    840
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mehdi Bazargan.jpg",
+     "caption": "Ο Μεχντί Μπαζαργκάν",
+     "creator": "μη διαθέσιμος στη σελίδα του αρχείου",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Mehdi_Bazargan.jpg",
+     "file": "img/s29_1.jpg"
+    },
+    {
+     "commons": "Abolhassan Banisadr - 1979.jpg",
+     "caption": "Ο Αμπολχασάν Μπανισαντρ, 1979",
+     "creator": "Κυβέρνηση του Ιράν",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Abolhassan_Banisadr_-_1979.jpg",
+     "file": "img/s29_2.jpg"
+    },
+    {
+     "commons": "Iran hostage crisis - Iraninan students comes up U.S. embassy in Tehran.jpg",
+     "file": "../tainies/e16/img/b02.jpg",
+     "caption": "Φοιτητές στην αμερικανική πρεσβεία της Τεχεράνης, 1979",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Iran_hostage_crisis_-_Iraninan_students_comes_up_U.S._embassy_in_Tehran.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e16/video/arx_e16_b02.mp4",
+     "caption": "Διαδηλωτές στην Τεχεράνη, Νοέμβριος 1979",
+     "creator": "U.S. Information Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 7,
+   "d": "1980–1988",
+   "t": "Ο πόλεμος Ιράν–Ιράκ",
+   "place": "Σατ αλ-Αράμπ, Χοραμσάχρ, Αμπαντάν, Βασόρα",
+   "pages": "Αμπ18 (PDF 233–234, 244) · ΧΡ 446–457 · ΣΑΡ25 17 · ΣΑΡ21",
+   "regs": [
+    "war"
+   ],
+   "cc": [
+    364,
+    368,
+    414,
+    682
+   ],
+   "pts": [
+    [
+     "Σατ αλ-Αράμπ",
+     48.4,
+     30.2
+    ],
+    [
+     "Χοραμσάχρ",
+     48.17,
+     30.44
+    ],
+    [
+     "Αμπαντάν",
+     48.3,
+     30.34
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Αχβάζ",
+     48.69,
+     31.32
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Σεπτέμβριος 1980: η ιρακινή εισβολή (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        47.6,
+        30.6
+       ],
+       [
+        48.17,
+        30.44
+       ]
+      ],
+      "#b48ad8",
+      "Χοραμσάχρ"
+     ],
+     [
+      [
+       [
+        47.3,
+        31.4
+       ],
+       [
+        48.0,
+        31.5
+       ],
+       [
+        48.69,
+        31.32
+       ]
+      ],
+      "#b48ad8",
+      "προς Αχβάζ"
+     ],
+     [
+      [
+       [
+        45.6,
+        33.9
+       ],
+       [
+        46.4,
+        34.0
+       ]
+      ],
+      "#b48ad8",
+      ""
+     ]
+    ],
+    "leg": [
+     [
+      "#b48ad8",
+      "Ιρακινές δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΧΡ 446–449). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Iran Iraq War Start Attack on Tehran Airport 1980-09-22.jpg",
+     "file": "../tainies/e16/img/b04.jpg",
+     "caption": "Καπνός από το αεροδρόμιο της Τεχεράνης, 22/09/1980",
+     "creator": "Mhsheikholeslami",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Iran_Iraq_War_Start_Attack_on_Tehran_Airport_1980-09-22.jpg"
+    },
+    {
+     "commons": "Saddam Hussein 1987.jpg",
+     "file": "../tainies/e15/img/b24.jpg",
+     "caption": "Ο Σαντάμ Χουσεΐν (1987)",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Saddam_Hussein_1987.jpg"
+    },
+    {
+     "commons": "USS Hawes (FFG-53), USS William H. Standley (CG-32) and USS Guadalcanal (LPH-7) escort tanker Gas King in the Persian Gullf on 21 October 1987 (6432283).jpg",
+     "file": "../tainies/e16/img/b13.jpg",
+     "caption": "Συνοδεία δεξαμενόπλοιου στον Κόλπο, 21/10/1987",
+     "creator": "PH2 Elliot, U.S. Navy",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:USS_Hawes_(FFG-53),_USS_William_H._Standley_(CG-32)_and_USS_Guadalcanal_(LPH-7)_escort_tanker_Gas_King_in_the_Persian_Gullf_on_21_October_1987_(6432283).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 7,
+   "d": "1979–",
+   "t": "Πώς κυβερνάται η Ισλαμική Δημοκρατία",
+   "place": "Τεχεράνη, Κομ",
+   "pages": "Αμπ18 (PDF 229–230, 241–242, 244–245) · ΣΑΡ21 · ΓΙΜΑ Δ3",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ali Khamenei crop.jpg",
+     "caption": "Ο Αλί Χαμενεΐ",
+     "creator": "Khamenei.ir",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ali_Khamenei_crop.jpg",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 7,
+   "d": "1980–2005",
+   "t": "Λίβανος, Χεζμπολάχ και η συμμαχία με τη Δαμασκό",
+   "place": "Τεχεράνη, Δαμασκός, Μπεκάα, Βηρυτός",
+   "pages": "ΣΑΡ25 17–22 · ΣΑΡ21 · ΣΑΡσυρ 295–296 · ΧΡ 453–456",
+   "regs": [
+    "war",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    760,
+    422,
+    376
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Μπεκάα",
+     36.0,
+     33.85
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Umayyad Mosque.jpg",
+     "caption": "Το τέμενος των Ομεϋαδών στη Δαμασκό",
+     "creator": "Arabist",
+     "license": "CC BY 2.5",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque.jpg",
+     "file": "img/s32_1.jpg"
+    },
+    {
+     "commons": "President Ronald Reagan Making An Address to The Nation on The Iran-Contra Controversy in Oval Office - DPLA - 377eb8812aef48c70e41b762edfac4be.jpg",
+     "file": "../tainies/e16/img/b17.jpg",
+     "caption": "Ο Ρίγκαν μιλά για την υπόθεση Ιράν–Κόντρας, 1986",
+     "creator": "President (1981-1989 : Reagan). White House Photographic Office. 1981-1989",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Making_An_Address_to_The_Nation_on_The_Iran-Contra_Controversy_in_Oval_Office_-_DPLA_-_377eb8812aef48c70e41b762edfac4be.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e16/video/arx_e16_b17.mp4",
+     "caption": "Ο Ρίγκαν μιλά για την υπόθεση Ιράν–Κόντρας, 13/11/1986",
+     "creator": "Reagan Library",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 7,
+   "d": "1988–2005",
+   "t": "Μετά τον Χομεϊνί: ανοικοδόμηση και μεταρρύθμιση",
+   "place": "Τεχεράνη, Κομ",
+   "pages": "Αμπ18 (PDF 244–253)",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Funeral of Ruhollah Khomeini, 4 June 1989 (5).jpg",
+     "file": "../tainies/e16/img/b23.jpg",
+     "caption": "Η κηδεία του Χομεϊνί, 04/06/1989",
+     "creator": "Khamenei.ir",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Funeral_of_Ruhollah_Khomeini,_4_June_1989_(5).jpg"
+    },
+    {
+     "commons": "Akbar Hashemi Rafsanjani.jpg",
+     "caption": "Ο Ακμπάρ Χασεμί Ραφσαντζανί",
+     "creator": "Hamed Malekpour",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Akbar_Hashemi_Rafsanjani.jpg",
+     "file": "img/s33_1.jpg"
+    },
+    {
+     "commons": "Inauguration of Mohammad Khatami - August 3, 1997.jpg",
+     "file": "../tainies/e17/img/b12.jpg",
+     "caption": "Η ορκωμοσία του Χαταμί, 03/08/1997",
+     "creator": "Khamenei.ir",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Inauguration_of_Mohammad_Khatami_-_August_3,_1997.jpg"
+    },
+    {
+     "commons": "Shirin Ebadi.jpg",
+     "caption": "Η Σιρίν Εμπαντί, βραβείο Νόμπελ Ειρήνης 2003",
+     "creator": "Kingkongphoto & www.celebrity-photos.com (Flickr)",
+     "license": "CC BY-SA 2.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Shirin_Ebadi.jpg",
+     "file": "img/s33_2.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b12.mp4",
+     "caption": "Ο Αλί Χαμενεΐ στην τελετή επικύρωσης του Χαταμί, 03/08/1997",
+     "creator": "khamenei.ir",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 7,
+   "d": "2003–2011",
+   "t": "Το Ιράκ μετά το 2003: από εχθρός, στρατηγικό βάθος",
+   "place": "Βαγδάτη, Νατζάφ, Κερμπαλά, Βασόρα",
+   "pages": "ΣΑΡ25 24–25 · ΣΑΡ21 · ΣΑΡσυρ · ΓΙΜΑ Δ5",
+   "regs": [
+    "war",
+    "thr"
+   ],
+   "cc": [
+    364,
+    368,
+    760,
+    422
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Νατζάφ",
+     44.34,
+     32.03
+    ],
+    [
+     "Κερμπαλά",
+     44.03,
+     32.62
+    ],
+    [
+     "Βασόρα",
+     47.78,
+     30.51
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flag on Saddam Firdos Square Statues face 2003-04-09.jpg",
+     "file": "../tainies/e18/img/b01.jpg",
+     "caption": "Το άγαλμα του Σαντάμ στην πλατεία Φίρντος, 09/04/2003",
+     "creator": "Marine Lieutenant Tim McLaughlin",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Flag_on_Saddam_Firdos_Square_Statues_face_2003-04-09.jpg"
+    },
+    {
+     "commons": "Imam Ali Shrine, Najaf.jpg",
+     "caption": "Το ιερό του ιμάμη Αλί στη Νατζάφ",
+     "creator": "Abdullah Fayad",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Ali_Shrine%2C_Najaf.jpg",
+     "file": "img/s34_1.jpg"
+    },
+    {
+     "commons": "Imam Husayn Shrine in Karbala 2.jpg",
+     "caption": "Το ιερό του ιμάμη Χουσεΐν στην Κερμπαλά",
+     "creator": "Τμήμα Ενημέρωσης του ιερού του Χουσεΐν",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Husayn_Shrine_in_Karbala_2.jpg",
+     "file": "img/s34_2.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b01a.mp4",
+     "caption": "Ιρακινοί στους δρόμους της Βαγδάτης, 09/04/2003",
+     "creator": "Mike Scotti (USMC)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 10.0
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 7,
+   "d": "2005–2013",
+   "t": "Αχμαντινετζάντ, οι εκλογές του 2009 και το πυρηνικό πρόγραμμα",
+   "place": "Τεχεράνη, Νατάνζ, Τζαμκαράν",
+   "pages": "Αμπ18 (PDF 253–255) · ΧΡ χρονολόγιο (12/06/2009)",
+   "regs": [
+    "pol",
+    "nuc"
+   ],
+   "cc": [
+    364
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Νατάνζ",
+     51.92,
+     33.72
+    ],
+    [
+     "Τζαμκαράν",
+     50.95,
+     34.59
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mahmoud Ahmadinejad - June 25, 2005.png",
+     "file": "../tainies/e18/img/b08.png",
+     "caption": "Ο Μαχμούντ Αχμαντινετζάντ, 25/06/2005",
+     "creator": "Farzad Khorasani",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mahmoud_Ahmadinejad_-_June_25,_2005.png"
+    },
+    {
+     "commons": "Iranian presidential election, 2009, protests (2).jpg",
+     "file": "../tainies/e18/img/b16.jpg",
+     "caption": "Διαδήλωση του «Πράσινου Κινήματος», Τεχεράνη, 2009",
+     "creator": "[Protected] from Tehran, IRAN",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_presidential_election,_2009,_protests_(2).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 7,
+   "d": "2011–2017",
+   "t": "Αραβικές εξεγέρσεις και ο πόλεμος της Συρίας",
+   "place": "Δαμασκός, Χαλέπι, Χομς, Λίβανος, Ιράκ, Υεμένη",
+   "pages": "ΣΑΡ25 26 · ΣΑΡ21 · ΣΑΡσυρ · ΜΣ13 · ΣΑΡ18 · ΓΙΜΑ Δ8 · ΧΡ χρονολόγιο",
+   "regs": [
+    "war"
+   ],
+   "cc": [
+    364,
+    760,
+    422,
+    368,
+    887,
+    682
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Χομς",
+     36.72,
+     34.73
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sardar Qasem Soleimani-01.jpg",
+     "caption": "Ο Κασέμ Σουλεϊμανί",
+     "creator": "Sayyed Shahab-o-din Vajedi",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Sardar_Qasem_Soleimani-01.jpg",
+     "file": "img/s36_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 7,
+   "d": "2013–2018",
+   "t": "Ροχανί, η πυρηνική συμφωνία και η αποχώρηση των ΗΠΑ",
+   "place": "Τεχεράνη, Βιέννη, Ουάσιγκτον, Νατάνζ",
+   "pages": "Αμπ18 (PDF 255–256) · ΣΑΡ25 27 · ΧΡ χρονολόγιο",
+   "regs": [
+    "nuc",
+    "dyn"
+   ],
+   "cc": [
+    364,
+    840,
+    40
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βιέννη",
+     16.37,
+     48.21
+    ],
+    [
+     "Νατάνζ",
+     51.92,
+     33.72
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hassan Rouhani.jpg",
+     "caption": "Ο Χασάν Ροχανί",
+     "creator": "Commons (βλ. σελίδα του αρχείου)",
+     "license": "CC BY-SA 3.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Hassan_Rouhani.jpg",
+     "file": "img/s37_1.jpg"
+    },
+    {
+     "commons": "Iranian negotiators working on the nuclear deal draft (01).jpg",
+     "caption": "Η ιρανική αντιπροσωπεία δουλεύει στο κείμενο της πυρηνικής συμφωνίας",
+     "creator": "Omid Vahabzadeh",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_negotiators_working_on_the_nuclear_deal_draft_%2801%29.jpg",
+     "file": "img/s37_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s38",
+   "n": 38,
+   "ch": 7,
+   "d": "2019–2025",
+   "t": "Από τον σκιώδη πόλεμο στον Πόλεμο των Δώδεκα Ημερών",
+   "place": "Βαγδάτη, Τεχεράνη, Γάζα, Λίβανος, Ισραήλ, Νατάνζ, Φορντόου",
+   "pages": "ΣΑΡ25 27–30 · ΣΑΡ21 · ΧΡ χρονολόγιο · ΓΙΜΑ Δ8",
+   "regs": [
+    "war",
+    "nuc"
+   ],
+   "cc": [
+    364,
+    368,
+    376,
+    422,
+    760,
+    840
+   ],
+   "pts": [
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Τελ Αβίβ",
+     34.78,
+     32.08
+    ],
+    [
+     "Νατάνζ",
+     51.92,
+     33.72
+    ],
+    [
+     "Φορντόου",
+     51.0,
+     34.88
+    ],
+    [
+     "Ισφαχάν",
+     51.67,
+     32.65
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ebrahim Raisi (19.05.2024) (cropped).jpg",
+     "caption": "Ο Εμπραχίμ Ραΐσι, 19/05/2024",
+     "creator": "Γραφείο Τύπου του Προέδρου του Αζερμπαϊτζάν",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ebrahim_Raisi_%2819.05.2024%29_%28cropped%29.jpg",
+     "file": "img/s38_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s39",
+   "n": 39,
+   "ch": 8,
+   "d": "12/2025–12/2026",
+   "t": "Το 2026",
+   "place": "Τεχεράνη, Στενά του Ορμούζ, Ισλαμαμπάντ",
+   "pages": "ΧΡ 567–568 · ειδησεογραφία",
+   "regs": [
+    "war",
+    "pol"
+   ],
+   "cc": [
+    364,
+    586,
+    840,
+    376,
+    512,
+    784
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Στενά του Ορμούζ",
+     56.4,
+     26.6
+    ],
+    [
+     "Περσικός Κόλπος",
+     51.0,
+     27.5
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mojtaba Khamenei.jpg",
+     "caption": "Ο Μοτζτάμπα Χαμενεΐ",
+     "creator": "Erfan Kouchari",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Mojtaba_Khamenei.jpg",
+     "file": "img/s39_1.jpg"
+    },
+    {
+     "commons": "Masoud Pezeshkian.jpg",
+     "caption": "Ο Μασούντ Πεζεσκιάν",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Masoud_Pezeshkian.jpg",
+     "file": "img/s39_2.jpg"
+    },
+    {
+     "commons": "Strait of Hormuz.jpg",
+     "caption": "Τα Στενά του Ορμούζ από δορυφόρο",
+     "creator": "Pascal (NASA, κατά τη σελίδα του αρχείου)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Strait_of_Hormuz.jpg",
+     "file": "img/s39_3.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "E. Abrahamian, A History of Modern Iran, 2η έκδ., Cambridge University Press, 2018",
+  "E. Abrahamian, «The 1953 Coup in Iran», Science & Society 65/2 (2001)",
+  "E. Abrahamian, «Iran: The Political Challenge», MERIP Reports 86 (1980)",
+  "Encyclopaedia Iranica (iranicaonline.org): λήμματα για τους Αχαιμενίδες, τους Πάρθους, τους Σασανίδες, την αραβική κατάκτηση, τους Σαφαβίδες, τον Ναντίρ Σαχ, τους Ζαντ κ.ά.",
+  "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010",
+  "Δ. Χουρχούλης, Μέση Ανατολή και Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος, 2026 (CC BY-NC-SA 4.0)",
+  "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University)",
+  "Κ. Σαρλής, άρθρα και σημειώσεις γεωπολιτικής (2018–2025) · σημειώσεις μαθημάτων του χρήστη",
+  "Ειδησεογραφία 2026 (για τον Επίλογο), όπως σημειώνεται στο κείμενο της αφήγησης"
+ ]
+}
