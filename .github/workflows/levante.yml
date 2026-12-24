@@ -1,0 +1,42 @@
+name: Λεβάντε · αφήγηση και εικόνες
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: levante
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 180
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install edge-tts
+      - name: Git identity
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+      - name: Εικόνες από το Wikimedia Commons
+        run: |
+          python levante/fetch_images.py
+          git add levante/img; git diff --cached --quiet || (git commit -m "Λεβάντε: εικόνες από το Wikimedia Commons" && git pull --rebase && git push)
+      - name: Αφήγηση (Νέστορας)
+        run: |
+          for i in 1 2 3 4 5; do python tools/make_audio.py levante && ok=1 && break; echo "Προσπάθεια $i απέτυχε, αναμονή"; sleep 120; done
+          git add levante/audio; git diff --cached --quiet || (git commit -m "Λεβάντε: αφήγηση Νέστορα" && git pull --rebase && git push)
+          test "$ok" = 1
+      - name: Έλεγχος
+        run: |
+          python - <<'PY'
+          import json, pathlib
+          p = pathlib.Path('levante'); narr = json.loads((p/'narration.json').read_text())
+          for g in ('long', 'short'):
+              for k in narr[g]:
+                  assert (p/'audio'/g/(k+'.mp3')).stat().st_size > 0, (g, k)
+          assert (p/'audio/timings.json').stat().st_size > 0
+          print('ok')
+          PY
