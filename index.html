@@ -77,6 +77,16 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .pst .fb{position:absolute;z-index:2;top:36px;right:10px;font-size:10.5px;font-weight:700;letter-spacing:1px;padding:3px 6px;border-radius:4px;background:var(--gold);color:#111}
 .chip.soon{opacity:.55}
 .chip:not(.soon):hover{border-color:var(--gold)}
+.lb{position:fixed;inset:0;z-index:100;background:rgba(5,7,10,.86);backdrop-filter:blur(6px);display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s}
+.lb.on{opacity:1;pointer-events:auto}
+.lb figure{margin:0;display:flex;flex-direction:column;align-items:center;gap:14px;transform:scale(.92);transition:transform .25s}
+.lb.on figure{transform:none}
+.lb img{height:min(78vh,900px);max-width:88vw;aspect-ratio:2/3;object-fit:cover;border-radius:8px;box-shadow:0 20px 60px rgba(0,0,0,.7);border:1px solid #3a4352;cursor:pointer}
+.lb figcaption{display:flex;gap:12px;align-items:center;flex-wrap:wrap;justify-content:center}
+.lb .go,.lb .x{font:600 15px "Noto Sans",sans-serif;border-radius:999px;padding:10px 20px;cursor:pointer;border:1px solid #c9a45c;text-decoration:none}
+.lb .go{background:#c9a45c;color:#111}
+.lb .x{background:transparent;color:#dfe3e8;border-color:#5b6470}
+.lb .hint{color:#8b98a8;font-size:12.5px;width:100%;text-align:center}
 .films{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:26px 22px;padding:14px 4vw 0;max-width:1500px}
 .film{display:flex;flex-direction:column;gap:10px;text-decoration:none;color:#dfe3e8}
 .film img{width:100%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 8px 24px rgba(0,0,0,.5);border:1px solid #2b3442;transition:transform .2s,box-shadow .2s}
@@ -131,6 +141,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
     <a class="film" href="tourkia/" aria-label="Ταινία-ντοκιμαντέρ: Τουρκία"><img src="tourkia/poster.jpg" alt="Αφίσα της ταινίας «Τουρκία»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Τουρκία<small>Από την Οθωμανική Αυτοκρατορία στη Δημοκρατία</small></span></a>
     <a class="film" href="levante/" aria-label="Ταινία-ντοκιμαντέρ: Λεβάντε"><img src="levante/poster.jpg" alt="Αφίσα της ταινίας «Λεβάντε»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Λεβάντε<small>Συρία, Λίβανος, Ιορδανία, 1516 – σήμερα</small></span></a>
     </div></section>
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Αφίσα ταινίας" hidden><figure><img id="lbImg" alt=""><figcaption><a class="go" id="lbGo" href="#">▶ Δες την ταινία</a><button class="x" id="lbX" type="button">✕ Πίσω</button><span class="hint">Πατήστε ξανά την αφίσα για να μπείτε · Esc ή κλικ έξω για επιστροφή</span></figcaption></figure></div>
 </main>
 <footer id="about">
   <b>Πηγές της σειράς:</b> Susser &amp; Atlas (2017) · Goldschmidt &amp; Davidson (2010) · Hourani (2010) · «From Tribes to Empires» (Tel Aviv University) · Χουρχούλης (Κάλλιπος) · Σταματόπουλος, <i>Έθνος και Αυτοκρατορία</i> (Κάλλιπος).<br>
@@ -230,6 +241,20 @@ document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{con
  ev.preventDefault();showHero(n,true);
  if($h("heroin").getBoundingClientRect().top<0||$h("heroin").getBoundingClientRect().bottom<120)window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}));
 showHero(1,false);
+</script>
+<script>
+/* Αφίσες: το πρώτο πάτημα μεγεθύνει την αφίσα στο κέντρο· το δεύτερο ανοίγει την ταινία. */
+(()=>{const lb=document.getElementById("lb"),im=document.getElementById("lbImg"),go=document.getElementById("lbGo");let last=null;
+ const close=()=>{lb.classList.remove("on");setTimeout(()=>{lb.hidden=true},250);if(last)last.focus()};
+ document.querySelectorAll("a.film").forEach(a=>a.addEventListener("click",e=>{
+   if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;e.preventDefault();last=a;
+   const i=a.querySelector("img");im.src=i.src;im.alt=i.alt;go.href=a.getAttribute("href");
+   lb.hidden=false;requestAnimationFrame(()=>lb.classList.add("on"));go.focus()}));
+ im.addEventListener("click",()=>{location.href=go.href});
+ document.getElementById("lbX").onclick=close;
+ lb.addEventListener("click",e=>{if(e.target===lb)close()});
+ document.addEventListener("keydown",e=>{if(!lb.hidden&&e.key==="Escape")close()});
+})();
 </script>
 </body>
 </html>
