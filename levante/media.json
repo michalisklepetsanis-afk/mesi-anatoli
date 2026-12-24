@@ -1,0 +1,2736 @@
+{
+ "title": "Λεβάντε",
+ "sub": "Συρία, Λίβανος, Ιορδανία",
+ "years": "1516 – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Οθωμανική Συρία",
+   "r": "1516–1914",
+   "hl": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Από τον Μεγάλο Πόλεμο στις Εντολές",
+   "r": "1914–1946",
+   "hl": [
+    4,
+    5
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Ανεξαρτησία και παναραβισμός",
+   "r": "1946–1970",
+   "hl": [
+    6,
+    7
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Ο Άσαντ, ο Χουσεΐν και οι πόλεμοι του Λιβάνου",
+   "r": "1970–2000",
+   "hl": [
+    8,
+    9
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Νέοι ηγέτες και η συριακή τραγωδία",
+   "r": "1999–2024",
+   "hl": [
+    9,
+    10
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Από το 2019 ως σήμερα",
+   "r": "2019–2026",
+   "hl": [
+    10,
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "otto",
+   "Οθωμανοί και Εντολές"
+  ],
+  [
+   "state",
+   "Κράτος και στρατός"
+  ],
+  [
+   "comm",
+   "Κοινότητες και θρησκεία"
+  ],
+  [
+   "pan",
+   "Παναραβισμός"
+  ],
+  [
+   "isr",
+   "Αραβοϊσραηλινή σύγκρουση"
+  ],
+  [
+   "pow",
+   "Ξένες δυνάμεις"
+  ],
+  [
+   "ref",
+   "Πρόσφυγες"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "1516–17ος αι.",
+   "t": "1516: οι Οθωμανοί στη Συρία",
+   "place": "Χαλέπι, Δαμασκός, Τρίπολη, Σιδώνα",
+   "pages": "HOU · ΓΝ κεφ. 9 · TRB κεφ. 1",
+   "regs": [
+    "otto"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Τρίπολη",
+     35.83,
+     34.44
+    ],
+    [
+     "Σιδώνα",
+     35.37,
+     33.56
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Forteresse d'Alep LCCN2004670403.jpg",
+     "caption": "Η ακρόπολη του Χαλεπιού, 1867",
+     "creator": "Maison Bonfils (Βηρυτός)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Forteresse_d%27Alep_LCCN2004670403.jpg",
+     "file": "img/s01_1.jpg"
+    },
+    {
+     "commons": "Damascus. General view. Tomb of Saladin - Bonfils. LCCN92513478.jpg",
+     "file": "../tainies/e09/img/b13.jpg",
+     "caption": "Η Δαμασκός, περ. 1870",
+     "creator": "Félix Bonfils · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Damascus._General_view._Tomb_of_Saladin_-_Bonfils._LCCN92513478.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "1590–1840",
+   "t": "Το εμιράτο του Όρους Λιβάνου: Μαάν και Σιχάμπ",
+   "place": "Σουφ, Σιδώνα, Βηρυτός, Ντέιρ αλ-Καμάρ, Μπεϊτεντίν",
+   "pages": "TRB κεφ. 1 · HOU",
+   "regs": [
+    "otto",
+    "comm"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Σουφ",
+     35.6,
+     33.65
+    ],
+    [
+     "Σιδώνα",
+     35.37,
+     33.56
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Ντέιρ αλ-Καμάρ",
+     35.56,
+     33.7
+    ],
+    [
+     "Μπεϊτεντίν",
+     35.58,
+     33.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Courtyard at Beiteddine Palace - 2009.jpg",
+     "caption": "Η αυλή του παλατιού του Μπεϊτεντίν, έδρας του εμίρη Μπασίρ Β΄",
+     "creator": "Peripitus",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Courtyard_at_Beiteddine_Palace_-_2009.jpg",
+     "file": "img/s02_1.jpg"
+    },
+    {
+     "commons": "Deir el qamar square.jpg",
+     "caption": "Η πλατεία του Ντέιρ αλ-Καμάρ, παλιάς έδρας των εμίρηδων",
+     "creator": "Elie plus",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Deir_el_qamar_square.jpg",
+     "file": "img/s02_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "1831–1840",
+   "t": "Ο Ιμπραήμ πασάς στη Συρία",
+   "place": "Άκρα, Σιδώνα, Βηρυτός, Δαμασκός, Χαλέπι",
+   "pages": "TRB κεφ. 1 · ΓΝ κεφ. 11",
+   "regs": [
+    "otto",
+    "pow"
+   ],
+   "cc": [
+    760,
+    422,
+    818
+   ],
+   "pts": [
+    [
+     "Άκρα",
+     35.07,
+     32.93
+    ],
+    [
+     "Σιδώνα",
+     35.37,
+     33.56
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ibrahim Pasha, Larivière.jpg",
+     "caption": "Ο Ιμπραήμ πασάς, του Σαρλ-Φιλίπ Λαριβιέρ, 1846",
+     "creator": "Charles-Philippe Larivière",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ibrahim_Pasha%2C_Larivi%C3%A8re.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "View of Beirut, looking towards body of water) - Bonfils LCCN2004668094.jpg",
+     "file": "../tainies/e09/img/b14.jpg",
+     "caption": "Η Βηρυτός, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_Beirut,_looking_towards_body_of_water)_-_Bonfils_LCCN2004668094.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 0,
+   "d": "1843–1915",
+   "t": "Από τη διπλή καϊμακαμία στη Μουτασαρριφία",
+   "place": "Όρος Λίβανος, Κισραουάν, Ντέιρ αλ-Καμάρ, Δαμασκός",
+   "pages": "TRB κεφ. 2–3 · HOU · ΓΝ κεφ. 10",
+   "regs": [
+    "otto",
+    "comm",
+    "pow"
+   ],
+   "cc": [
+    422,
+    760,
+    250
+   ],
+   "pts": [
+    [
+     "Κισραουάν",
+     35.7,
+     34.03
+    ],
+    [
+     "Ντέιρ αλ-Καμάρ",
+     35.56,
+     33.7
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "The street called straight, Damascus, Holy Land, (i.e. Syria)-LCCN2002724979.jpg",
+     "file": "../tainies/e10/img/b11_3.jpg",
+     "caption": "Η «Ευθεία Οδός» στη Δαμασκό, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_street_called_straight,_Damascus,_Holy_Land,_(i.e._Syria)-LCCN2002724979.jpg"
+    },
+    {
+     "commons": "View of rooftops of Beirut, looking towards body of water) - Bonfils LCCN2003690024.jpg",
+     "file": "../tainies/e09/img/b04.jpg",
+     "caption": "Οι στέγες της Βηρυτού και ο κόλπος, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:View_of_rooftops_of_Beirut,_looking_towards_body_of_water)_-_Bonfils_LCCN2003690024.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 0,
+   "d": "1830–1914",
+   "t": "Βηρυτός και αραβική αναγέννηση",
+   "place": "Βηρυτός, Δαμασκός, Κάιρο",
+   "pages": "TRB κεφ. 2, 4 · HOU κεφ. 16–17 · ΓΝ κεφ. 12",
+   "regs": [
+    "otto",
+    "pan"
+   ],
+   "cc": [
+    422,
+    760,
+    818
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "American University. Beirut, (A.U.B.). College Hall LOC matpc.02836.jpg",
+     "caption": "Το College Hall του Αμερικανικού Πανεπιστημίου της Βηρυτού, περ. 1920",
+     "creator": "Matson Collection (Library of Congress)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:American_University._Beirut%2C_%28A.U.B.%29._College_Hall_LOC_matpc.02836.jpg",
+     "file": "img/s05_1.jpg"
+    },
+    {
+     "commons": "Al Mu'allim Butrus al-Bustani.jpg",
+     "caption": "Ο Μπούτρος αλ-Μπουστάνι (1819–1883)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Al_Mu%27allim_Butrus_al-Bustani.jpg",
+     "file": "img/s05_2.jpg"
+    },
+    {
+     "commons": "Aerial panoramic view of Beirut) - Bonfils LCCN2004668095.jpg",
+     "file": "../tainies/e09/img/b04_2.jpg",
+     "caption": "Πανόραμα της Βηρυτού, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1914–1918",
+   "t": "Ο Μεγάλος Πόλεμος στη Συρία: Τζεμάλ πασάς, λιμός, Αραβική Εξέγερση",
+   "place": "Βηρυτός, Δαμασκός, Μέκκα, Άκαμπα, Αμμάν",
+   "pages": "TRB κεφ. 4 · ΓΝ κεφ. 13 · ΧΡ 1.3",
+   "regs": [
+    "otto",
+    "pan",
+    "pow"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    682,
+    792
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Άκαμπα",
+     35.0,
+     29.53
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Djemal Pasha.png",
+     "caption": "Ο Τζεμάλ πασάς (από βιβλίο του 1911)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Djemal_Pasha.png",
+     "file": "img/s06_1.png"
+    },
+    {
+     "commons": "T E Lawrence and the Arab Revolt 1916 - 1918 Q58812.jpg",
+     "file": "../tainies/e11/img/b07.jpg",
+     "caption": "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917",
+     "creator": "Imperial War Museum",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:T_E_Lawrence_and_the_Arab_Revolt_1916_-_1918_Q58812.jpg"
+    },
+    {
+     "commons": "4ALHinDamascus.jpg",
+     "file": "../tainies/e11/img/b11.jpg",
+     "caption": "Αυστραλοί ιππείς στη Δαμασκό, Οκτώβριος 1918",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:4ALHinDamascus.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1915–1917",
+   "t": "Χουσεΐν–ΜακΜάον, Σάικς–Πικό, Μπάλφουρ",
+   "place": "Δαμασκός, Χομς, Χάμα, Χαλέπι, Κάιρο",
+   "pages": "ΧΡ 1.3.2.1 · ΓΝ κεφ. 13",
+   "regs": [
+    "pow",
+    "pan"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    376,
+    275,
+    368,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χομς",
+     36.72,
+     34.73
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1916: η Συμφωνία Σάικς–Πικό (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        35.6,
+        36.6
+       ],
+       [
+        35.9,
+        34.5
+       ],
+       [
+        35.3,
+        33.3
+       ]
+      ],
+      "#7fb3e0",
+      "Γαλλική άμεση διοίκηση: ακτή"
+     ],
+     [
+      [
+       [
+        37.2,
+        36.2
+       ],
+       [
+        38.5,
+        35
+       ],
+       [
+        42,
+        36.3
+       ]
+      ],
+      "#7fb3e0",
+      "Γαλλική ζώνη επιρροής (Α)"
+     ],
+     [
+      [
+       [
+        36.5,
+        31
+       ],
+       [
+        40,
+        32.5
+       ],
+       [
+        45,
+        31
+       ]
+      ],
+      "#d9a441",
+      "Βρετανική ζώνη επιρροής (Β)"
+     ],
+     [
+      [
+       [
+        44.4,
+        33.3
+       ],
+       [
+        46,
+        31.5
+       ],
+       [
+        47.8,
+        30.5
+       ]
+      ],
+      "#d9a441",
+      "Βρετανική άμεση διοίκηση: Μεσοποταμία"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fb3e0",
+      "Γαλλία"
+     ],
+     [
+      "#d9a441",
+      "Βρετανία"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΓΝ κεφ. 13, χάρτης 13.1). Δεν δείχνουν ακριβή σύνορα."
+   },
+   "imgs": [
+    {
+     "commons": "MPK1-426 Sykes Picot Agreement Map signed 8 May 1916.jpg",
+     "file": "../tainies/e11/img/b06.jpg",
+     "caption": "Ο χάρτης της συμφωνίας Σάικς–Πικό, υπογεγραμμένος, 8 Μαΐου 1916",
+     "creator": "The National Archives (UK)",
+     "kind": "χάρτης",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:MPK1-426_Sykes_Picot_Agreement_Map_signed_8_May_1916.jpg"
+    },
+    {
+     "commons": "McMahon–Hussein Letter 25 October 1915.jpg",
+     "caption": "Επιστολή του ΜακΜάον προς τον Χουσεΐν, Οκτώβριος 1915",
+     "creator": "Βρετανική κυβέρνηση (Henry McMahon)",
+     "license": "Κοινό κτήμα",
+     "kind": "έγγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:McMahon%E2%80%93Hussein_Letter_25_October_1915.jpg",
+     "file": "img/s07_1.jpg"
+    },
+    {
+     "commons": "Balfour declaration unmarked.jpg",
+     "file": "../tainies/e11/img/b10.jpg",
+     "caption": "Η Διακήρυξη Μπάλφουρ, 2 Νοεμβρίου 1917",
+     "creator": "Έγγραφο",
+     "kind": "έγγραφο",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Balfour_declaration_unmarked.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1918–1920",
+   "t": "Το αραβικό βασίλειο του Φαϊσάλ και το Μαϊσαλούν",
+   "place": "Δαμασκός, Μαϊσαλούν, Βηρυτός, Σαν Ρέμο",
+   "pages": "TRB κεφ. 5 · ΓΝ κεφ. 13 · ΧΡ 2.1 · MEH κεφ. 1",
+   "regs": [
+    "pow",
+    "pan"
+   ],
+   "cc": [
+    760,
+    422,
+    250
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Μαϊσαλούν",
+     36.07,
+     33.6
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Σαν Ρέμο",
+     7.78,
+     43.82
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Faisal I of Iraq at Versailles Conference in 1919 (cropped).jpg",
+     "file": "../tainies/e11/img/b12_2.jpg",
+     "caption": "Ο Φαϊσάλ στο Παρίσι, 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Faisal_I_of_Iraq_at_Versailles_Conference_in_1919_(cropped).jpg"
+    },
+    {
+     "commons": "Yusuf al-Azma.jpg",
+     "caption": "Ο Γιουσούφ αλ-Άζμα, υπουργός Αμύνης, 1920",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Yusuf_al-Azma.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e11/video/arx_e11_b12.mp4",
+     "caption": "Ο εμίρης Φαϊσάλ στη Δαμασκό (χρωματισμένο αντίγραφο), 1919",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1920–1926",
+   "t": "Ο Μεγάλος Λίβανος και το Σύνταγμα του 1926",
+   "place": "Βηρυτός, Τρίπολη, Σιδώνα, Τύρος, Μπεκάα, Μπααλμπέκ, Ακκάρ",
+   "pages": "TRB κεφ. 5–6 · ΧΡ 2.1.1–2.1.2 · ΓΝ κεφ. 15",
+   "regs": [
+    "otto",
+    "comm"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Τρίπολη",
+     35.83,
+     34.44
+    ],
+    [
+     "Σιδώνα",
+     35.37,
+     33.56
+    ],
+    [
+     "Τύρος",
+     35.2,
+     33.27
+    ],
+    [
+     "Μπεκάα",
+     36.0,
+     33.85
+    ],
+    [
+     "Μπααλμπέκ",
+     36.21,
+     34.01
+    ],
+    [
+     "Ακκάρ",
+     36.15,
+     34.53
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Proclamation of the state of Greater Lebanon.jpg",
+     "file": "../tainies/e11/img/b17.jpg",
+     "caption": "Η ανακήρυξη του Μεγάλου Λιβάνου, 1 Σεπτεμβρίου 1920",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Proclamation_of_the_state_of_Greater_Lebanon.jpg"
+    },
+    {
+     "commons": "Charles Debbas Portrait.jpg",
+     "caption": "Ο Σαρλ Ντεμπάς, πρώτος πρόεδρος της Λιβανικής Δημοκρατίας",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Charles_Debbas_Portrait.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e11/video/arx_e11_b17b.mp4",
+     "caption": "Ο στρατηγός Γκουρό φτάνει στη Βηρυτό, 21/11/1919",
+     "creator": "Lucien Le Saint · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 1,
+   "d": "1920–1939",
+   "t": "Η γαλλική Συρία: κρατίδια, Μεγάλη Εξέγερση, Αλεξανδρέττα",
+   "place": "Δαμασκός, Χαλέπι, Λατάκεια, Τζεμπέλ Ντρουζ, Αλεξανδρέττα",
+   "pages": "ΧΡ 2.1.1 · ΓΝ κεφ. 13, 15 · HIN κεφ. 2",
+   "regs": [
+    "otto",
+    "comm",
+    "pow"
+   ],
+   "cc": [
+    760,
+    792,
+    250
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Λατάκεια",
+     35.78,
+     35.52
+    ],
+    [
+     "Τζεμπέλ Ντρουζ",
+     36.6,
+     32.7
+    ],
+    [
+     "Αλεξανδρέττα",
+     36.17,
+     36.59
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sultan al-Atrash.jpg",
+     "caption": "Ο Σουλτάν αλ-Ατράς, 1925",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Sultan_al-Atrash.jpg",
+     "file": "img/s10_1.jpg"
+    },
+    {
+     "commons": "Turkish Army entered Alexandretta July 5, 1938.jpg",
+     "file": "../tainies/e12/img/b20_2.jpg",
+     "caption": "Ο τουρκικός στρατός μπαίνει στην Αλεξανδρέττα, 05/07/1938",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_Army_entered_Alexandretta_July_5,_1938.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 1,
+   "d": "1920–1946",
+   "t": "Υπεριορδανία: ο Αμπντάλα και οι Βρετανοί",
+   "place": "Μαάν, Αμμάν, Ιερουσαλήμ",
+   "pages": "MEH κεφ. 1 · ΧΡ 2.1.4 · ΓΝ κεφ. 13",
+   "regs": [
+    "otto",
+    "pow"
+   ],
+   "cc": [
+    400,
+    826
+   ],
+   "pts": [
+    [
+     "Μαάν",
+     35.73,
+     30.19
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kingabdullahbinhussein.jpg",
+     "file": "../tainies/e13/img/b15.jpg",
+     "caption": "Ο βασιλιάς Αμπντάλα",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Kingabdullahbinhussein.jpg"
+    },
+    {
+     "commons": "Glubb Pasha (1953).jpg",
+     "caption": "Ο Τζον Γκλαμπ («Γκλαμπ πασάς»), διοικητής της Αραβικής Λεγεώνας, 1953",
+     "creator": "Willem van de Poll (Nationaal Archief)",
+     "license": "CC0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Glubb_Pasha_%281953%29.jpg",
+     "file": "img/s11_1.jpg"
+    },
+    {
+     "commons": "Aerial photos, Sea of Galilee & Jerus. (i.e., Jerusalem), Jordan R. (i.e., River), Amman LOC matpc.13642.jpg",
+     "caption": "Το Αμμάν από ψηλά, στα χρόνια της Εντολής",
+     "creator": "Matson Collection (Library of Congress)",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Aerial_photos%2C_Sea_of_Galilee_%26_Jerus._%28i.e.%2C_Jerusalem%29%2C_Jordan_R._%28i.e.%2C_River%29%2C_Amman_LOC_matpc.13642.jpg",
+     "file": "img/s11_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 1,
+   "d": "1941–1946",
+   "t": "Ανεξαρτησία: Εθνικό Σύμφωνο, 1945, αποχώρηση των Γάλλων",
+   "place": "Βηρυτός, Δαμασκός, Χομς, Χάμα, Αμμάν, Λονδίνο",
+   "pages": "ΧΡ 4.1 · MEH κεφ. 1 · TRB κεφ. 6",
+   "regs": [
+    "pow",
+    "comm"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    250,
+    826
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χομς",
+     36.72,
+     34.73
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "A Free French battalion marches past at their camp near Damascus.jpg",
+     "file": "../tainies/e12/img/b24.jpg",
+     "caption": "Τάγμα Ελεύθερων Γάλλων κοντά στη Δαμασκό, 1941",
+     "creator": "Frank Hurley",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:A_Free_French_battalion_marches_past_at_their_camp_near_Damascus.jpg"
+    },
+    {
+     "commons": "Bechara El Khoury's oath.png",
+     "caption": "Η ορκωμοσία του Μπεσάρα αλ-Χούρι, 1943",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bechara_El_Khoury%27s_oath.png",
+     "file": "img/s12_1.png"
+    },
+    {
+     "commons": "Quwatli announcing Syria's independence, 1946.jpg",
+     "file": "../tainies/e13/img/b02.jpg",
+     "caption": "Ο Κουατλί ανακηρύσσει την ανεξαρτησία της Συρίας, 1946",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Quwatli_announcing_Syria's_independence,_1946.jpg"
+    },
+    {
+     "commons": "King Abdullah I of Jordan declaring independence, 25 May 1946.jpg",
+     "file": "../tainies/e13/img/b05.jpg",
+     "caption": "Ο Αμπντάλα ανακηρύσσει την ανεξαρτησία, 25/05/1946",
+     "creator": "army photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Abdullah_I_of_Jordan_declaring_independence,_25_May_1946.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1948–1950",
+   "t": "Το 1948 από τη Δαμασκό, το Αμμάν και τη Βηρυτό",
+   "place": "Ιερουσαλήμ, Δυτική Όχθη, Αμμάν, Βηρυτός, Δαμασκός",
+   "pages": "SA εβδ. 5–6 · ΧΡ 3.4 · MEH κεφ. 1",
+   "regs": [
+    "isr",
+    "ref"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    376,
+    275,
+    818
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Δυτική Όχθη",
+     35.25,
+     32.0
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1949: οι γραμμές ανακωχής (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        35.93,
+        31.95
+       ],
+       [
+        35.6,
+        31.9
+       ],
+       [
+        35.25,
+        32.0
+       ]
+      ],
+      "#d9a441",
+      "Ιορδανία: Δυτική Όχθη και Ανατολική Ιερουσαλήμ"
+     ],
+     [
+      [
+       [
+        36.3,
+        33.5
+       ],
+       [
+        35.9,
+        33.1
+       ],
+       [
+        35.7,
+        32.9
+       ]
+      ],
+      "#7fbf7a",
+      "Συρία: γραμμή στη λίμνη της Γαλιλαίας"
+     ],
+     [
+      [
+       [
+        35.5,
+        33.9
+       ],
+       [
+        35.3,
+        33.4
+       ],
+       [
+        35.2,
+        33.1
+       ]
+      ],
+      "#7fb3e0",
+      "Λίβανος: διεθνή σύνορα"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Ιορδανία"
+     ],
+     [
+      "#7fbf7a",
+      "Συρία"
+     ],
+     [
+      "#7fb3e0",
+      "Λίβανος"
+     ]
+    ],
+    "note": "Σχηματικά βέλη. Οι γραμμές του 1949 αναλύονται στην ταινία «Παλαιστίνη και Ισραήλ»."
+   },
+   "imgs": [
+    {
+     "commons": "Members of Israeli Delegation to Armistice talks in Rhodes, January 1949.jpg",
+     "file": "../tainies/e13/img/b11.jpg",
+     "caption": "Η ισραηλινή αντιπροσωπεία στη Ρόδο, Ιανουάριος 1949",
+     "creator": "Israeli GPO photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Members_of_Israeli_Delegation_to_Armistice_talks_in_Rhodes,_January_1949.jpg"
+    },
+    {
+     "commons": "Palestine refugees initially displaced to Beach camp in Gaza board boats to Lebanon or Egypt during the 1948 war..jpg",
+     "file": "../tainies/e13/img/b10.jpg",
+     "caption": "Πρόσφυγες στη Γάζα επιβιβάζονται σε βάρκες, 1948",
+     "creator": "Hrant Nakashian",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0 IGO",
+     "url": "https://commons.wikimedia.org/wiki/File:Palestine_refugees_initially_displaced_to_Beach_camp_in_Gaza_board_boats_to_Lebanon_or_Egypt_during_the_1948_war..jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "1951–1958",
+   "t": "Η δολοφονία του Αμπντάλα και ο νεαρός Χουσεΐν",
+   "place": "Ιερουσαλήμ, Αμμάν",
+   "pages": "SA εβδ. 5 · MEH κεφ. 1–2 και χρονολόγιο · ΧΡ 6.1.1",
+   "regs": [
+    "state",
+    "pan"
+   ],
+   "cc": [
+    400,
+    826,
+    818
+   ],
+   "pts": [
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "King Hussein, Glubb Pasha and Abu Nuwar.jpg",
+     "caption": "Ο βασιλιάς Χουσεΐν με τον Γκλαμπ πασά και τον Αλί Αμπού Νουάρ, 1955",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Hussein%2C_Glubb_Pasha_and_Abu_Nuwar.jpg",
+     "file": "img/s14_1.jpg"
+    },
+    {
+     "commons": "King Hussein of Jordan with Egyptian President Gamal Abdel Nasser in mid 1950s.jpg",
+     "file": "../tainies/e13/img/b28.jpg",
+     "caption": "Ο βασιλιάς Χουσεΐν με τον Νάσερ, μέσα δεκαετίας 1950",
+     "creator": "Royal Hashemite Court staff",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_of_Jordan_with_Egyptian_President_Gamal_Abdel_Nasser_in_mid_1950s.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 2,
+   "d": "1949–1954",
+   "t": "Συρία: τα πραξικοπήματα",
+   "place": "Δαμασκός, Χάμα, Χαλέπι",
+   "pages": "SA εβδ. 5 · HIN κεφ. 2",
+   "regs": [
+    "state"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Syrian general Husni al-Zaim, 1949.jpg",
+     "file": "../tainies/e13/img/b13.jpg",
+     "caption": "Ο στρατηγός Χούσνι αλ-Ζαΐμ, 1949",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Syrian_general_Husni_al-Zaim,_1949.jpg"
+    },
+    {
+     "commons": "Adib al-Shishakli.jpg",
+     "caption": "Ο Αντίμπ αλ-Σισακλί, δεκαετία 1950",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Adib_al-Shishakli.jpg",
+     "file": "img/s15_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 2,
+   "d": "1940–1958",
+   "t": "Το κόμμα Μπάαθ",
+   "place": "Δαμασκός",
+   "pages": "HIN κεφ. 2 · SA εβδ. 5",
+   "regs": [
+    "pan",
+    "state"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Michel Aflaq, 1960s.jpg",
+     "file": "../tainies/e14/img/b09_2.jpg",
+     "caption": "Ο Μισέλ Αφλάκ, ιδρυτής του Μπάαθ, δεκαετία 1960",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Michel_Aflaq,_1960s.jpg"
+    },
+    {
+     "commons": "Salah Bitar.jpg",
+     "caption": "Ο Σαλάχ αλ-Ντιν αλ-Μπιτάρ, 1966",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Salah_Bitar.jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 2,
+   "d": "1943–1958",
+   "t": "Λίβανος: η «εμπορική δημοκρατία» και το 1958",
+   "place": "Βηρυτός",
+   "pages": "TRB κεφ. 7–8 · SA εβδ. 5 · ΧΡ 6.1.2",
+   "regs": [
+    "comm",
+    "pow"
+   ],
+   "cc": [
+    422,
+    840
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Camille chamoun.jpg",
+     "caption": "Ο πρόεδρος Καμίλ Σαμούν, περ. 1952",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Camille_chamoun.jpg",
+     "file": "img/s17_1.jpg"
+    },
+    {
+     "commons": "Foxhole - Lebanon - Beirut - July 1958.jpg",
+     "file": "../tainies/e13/img/b30.jpg",
+     "caption": "Αμερικανός πεζοναύτης στη Βηρυτό, Ιούλιος 1958",
+     "creator": "Thomas J. O'Halloran, U.S. News & World Report Magazine",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Foxhole_-_Lebanon_-_Beirut_-_July_1958.jpg"
+    },
+    {
+     "commons": "Fouad Chehab 1.jpg",
+     "caption": "Ο Φουάντ Σιχάμπ",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Fouad_Chehab_1.jpg",
+     "file": "img/s17_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 2,
+   "d": "1957",
+   "t": "1957: Δόγμα Αϊζενχάουερ και κρίσεις σε Ιορδανία και Συρία",
+   "place": "Αμμάν, Δαμασκός, Ουάσιγκτον",
+   "pages": "ΧΡ 6.1.1 · MEH χρονολόγιο · HIN κεφ. 2",
+   "regs": [
+    "pow",
+    "pan"
+   ],
+   "cc": [
+    400,
+    760,
+    840,
+    792,
+    643
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg",
+     "caption": "Ο πρόεδρος Ντουάιτ Αϊζενχάουερ, 1959",
+     "creator": "Λευκός Οίκος",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower%2C_official_photo_portrait%2C_May_29%2C_1959.jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 2,
+   "d": "1958–1961",
+   "t": "Η Ηνωμένη Αραβική Δημοκρατία",
+   "place": "Κάιρο, Δαμασκός",
+   "pages": "SA εβδ. 5 · HIN κεφ. 2 · ΧΡ 6.2.1",
+   "regs": [
+    "pan"
+   ],
+   "cc": [
+    760,
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1958–1961: η Ηνωμένη Αραβική Δημοκρατία (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        31.24,
+        30.04
+       ],
+       [
+        33.8,
+        31.8
+       ],
+       [
+        36.29,
+        33.51
+       ]
+      ],
+      "#7fbf7a",
+      "Κάιρο–Δαμασκός, 02/1958"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fbf7a",
+      "Ένωση Αιγύπτου–Συρίας"
+     ]
+    ],
+    "note": "Σχηματικό βέλος (SA εβδ. 5 · HIN κεφ. 2)."
+   },
+   "imgs": [
+    {
+     "commons": "Nasser and Quwatli clasp hands.jpg",
+     "file": "../tainies/e13/img/b29.jpg",
+     "caption": "Ο Νάσερ και ο Κουατλί, 1958",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Quwatli_clasp_hands.jpg"
+    },
+    {
+     "commons": "President Gamal Abdul Nasser with Baath Party founders Michel Aflaq and Salah al-Bitar in 1958.jpg",
+     "caption": "Ο Νάσερ με τους ιδρυτές του Μπάαθ, Αφλάκ και Μπιτάρ, 1958",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Gamal_Abdul_Nasser_with_Baath_Party_founders_Michel_Aflaq_and_Salah_al-Bitar_in_1958.jpg",
+     "file": "img/s19_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b29.mp4",
+     "caption": "Η ένωση Αιγύπτου–Συρίας (Universal Newsreel), 03/02/1958",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 2,
+   "d": "1963–1970",
+   "t": "Ο Μπάαθ στην εξουσία: η «επανάσταση από τα πάνω»",
+   "place": "Δαμασκός, Χάμα, Λατάκεια",
+   "pages": "HIN κεφ. 3 · SA εβδ. 5",
+   "regs": [
+    "state",
+    "comm"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Λατάκεια",
+     35.78,
+     35.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Amin al-Hafez 1965.jpg",
+     "caption": "Ο στρατηγός Αμίν αλ-Χαφέζ, 1965",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Amin_al-Hafez_1965.jpg",
+     "file": "img/s20_1.jpg"
+    },
+    {
+     "commons": "Salah Jadid and Yasser Arafat, 1969.jpg",
+     "file": "../tainies/e14/img/b26.jpg",
+     "caption": "Ο Σαλάχ Τζαντίντ με τον Γιασέρ Αραφάτ, 1969",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Salah_Jadid_and_Yasser_Arafat,_1969.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 2,
+   "d": "1967",
+   "t": "1967: Γκολάν και Δυτική Όχθη",
+   "place": "Γκολάν, Δυτική Όχθη, Ιερουσαλήμ, Αμμάν",
+   "pages": "SA εβδ. 5, 7 · HIN χρονολόγιο · MEH χρονολόγιο",
+   "regs": [
+    "isr",
+    "ref"
+   ],
+   "cc": [
+    760,
+    400,
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Γκολάν",
+     35.8,
+     33.0
+    ],
+    [
+     "Δυτική Όχθη",
+     35.25,
+     32.0
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Landscape with Lake Kinnaret (Sea of Galilee) in Distance - From Golan Heights (5710776912).jpg",
+     "caption": "Η λίμνη της Γαλιλαίας από τα υψώματα του Γκολάν",
+     "creator": "Adam Jones",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Landscape_with_Lake_Kinnaret_%28Sea_of_Galilee%29_in_Distance_-_From_Golan_Heights_%285710776912%29.jpg",
+     "file": "img/s21_1.jpg"
+    },
+    {
+     "commons": "King Hussein - Battle of Karameh.jpg",
+     "file": "../tainies/e14/img/b23.jpg",
+     "caption": "Ο βασιλιάς Χουσεΐν στο Καράμε, 1968",
+     "creator": "The original uploader was NJT1 at Arabic Wikipedia .",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Hussein_-_Battle_of_Karameh.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 2,
+   "d": "1958–1970",
+   "t": "Ο Σεχαμπισμός και η Συμφωνία του Καΐρου",
+   "place": "Βηρυτός, νότιος Λίβανος",
+   "pages": "TRB κεφ. 9–10 · SA εβδ. 5",
+   "regs": [
+    "comm",
+    "isr"
+   ],
+   "cc": [
+    422
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "νότιος Λίβανος",
+     35.4,
+     33.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Fouad Chehab 14.jpg",
+     "caption": "Ο πρόεδρος Φουάντ Σιχάμπ",
+     "creator": "Ίδρυμα Φουάντ Σιχάμπ",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Fouad_Chehab_14.jpg",
+     "file": "img/s22_1.jpg"
+    },
+    {
+     "commons": "Yasser Arafat, ds.03056.jpg",
+     "file": "../tainies/e15/img/b09_2.jpg",
+     "caption": "Ο Γιασέρ Αραφάτ",
+     "creator": "Bernard Gotfryd",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat,_ds.03056.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 2,
+   "d": "1970–1971",
+   "t": "Ο Μαύρος Σεπτέμβρης",
+   "place": "Αμμάν, Ιρμπίντ, Τζεράς",
+   "pages": "SA εβδ. 5, 7 · ΧΡ 9.2 · MEH χρονολόγιο · HIN χρονολόγιο",
+   "regs": [
+    "isr",
+    "state"
+   ],
+   "cc": [
+    400,
+    760
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Ιρμπίντ",
+     35.85,
+     32.56
+    ],
+    [
+     "Τζεράς",
+     35.9,
+     32.28
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "PFLP patrol in Amman, Jordan, 12 June 1970.png",
+     "file": "../tainies/e14/img/b29.png",
+     "caption": "Περίπολος του PFLP στο Αμμάν, 12/06/1970",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:PFLP_patrol_in_Amman,_Jordan,_12_June_1970.png"
+    },
+    {
+     "commons": "Amman downtown 1970.jpg",
+     "file": "../tainies/e14/img/b29_2.jpg",
+     "caption": "Το κέντρο του Αμμάν, 1970",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Amman_downtown_1970.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e14/video/arx_e14_b29.mp4",
+     "caption": "Ο βασιλιάς Χουσεΐν της Ιορδανίας, 1970",
+     "creator": "National Archives",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 3,
+   "d": "1970–2000",
+   "t": "Ο Χαφέζ αλ-Άσαντ: στρατός, κόμμα, κράτος",
+   "place": "Δαμασκός, Καρνταχά",
+   "pages": "HIN κεφ. 4–5 · SA εβδ. 5",
+   "regs": [
+    "state"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Καρνταχά",
+     35.98,
+     35.46
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Portrait of Lieutenant General of the Syrian Air Force Hafez al-Assad, 1966–67.jpg",
+     "file": "../tainies/e14/img/b16_2.jpg",
+     "caption": "Ο Χαφέζ αλ-Άσαντ, διοικητής της αεροπορίας, 1966–67",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Portrait_of_Lieutenant_General_of_the_Syrian_Air_Force_Hafez_al-Assad,_1966–67.jpg"
+    },
+    {
+     "commons": "Hafez al-Assad official portrait.jpg",
+     "caption": "Επίσημο πορτρέτο του Χαφέζ αλ-Άσαντ, δεκαετία 1980",
+     "creator": "Κυβέρνηση της Συρίας",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Hafez_al-Assad_official_portrait.jpg",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 3,
+   "d": "1973–1974",
+   "t": "Οκτώβριος 1973 και η απεμπλοκή στο Γκολάν",
+   "place": "Γκολάν",
+   "pages": "SA εβδ. 5, 8 · HIN κεφ. 7 · MEH χρονολόγιο",
+   "regs": [
+    "isr",
+    "pow"
+   ],
+   "cc": [
+    760,
+    376,
+    400,
+    840
+   ],
+   "pts": [
+    [
+     "Γκολάν",
+     35.8,
+     33.0
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hafez Assad in a trench on the Golan heights during Yom Kippur War, 1973.jpg",
+     "file": "../tainies/e15/img/b05.jpg",
+     "caption": "Ο Άσαντ σε χαράκωμα στο Γκολάν, 1973",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hafez_Assad_in_a_trench_on_the_Golan_heights_during_Yom_Kippur_War,_1973.jpg"
+    },
+    {
+     "commons": "US Secretary of State Henry Kissinger arrived in Israel after speaking with Syrian President Assad to discuss the Peace agreements with Syria with the Israeli government (FL45755675).jpg",
+     "file": "../tainies/e15/img/b07.jpg",
+     "caption": "Ο Κίσινγκερ φτάνει στο Ισραήλ από τη Δαμασκό, 1974",
+     "creator": "Dan Hadani",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:US_Secretary_of_State_Henry_Kissinger_arrived_in_Israel_after_speaking_with_Syrian_President_Assad_to_discuss_the_Peace_agreements_with_Syria_with_the_Israeli_government_(FL45755675).jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b07.mp4",
+     "caption": "Η Κουνέιτρα στα υψίπεδα του Γκολάν, 1974",
+     "creator": "National Archives",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 18.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 3,
+   "d": "1975–1976",
+   "t": "Ο εμφύλιος του Λιβάνου και η συριακή επέμβαση",
+   "place": "Βηρυτός, Αΐν αλ-Ρουμάνε",
+   "pages": "TRB κεφ. 10–11 και χρονολόγιο · SA εβδ. 5 · ΧΡ 9.3 · HIN κεφ. 7",
+   "regs": [
+    "comm",
+    "isr",
+    "pow"
+   ],
+   "cc": [
+    422,
+    760
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Αΐν αλ-Ρουμάνε",
+     35.53,
+     33.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Musa al-Sadr (1).jpg",
+     "caption": "Ο ιμάμης Μούσα αλ-Σαντρ, 1970",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Musa_al-Sadr_%281%29.jpg",
+     "file": "img/s26_1.jpg"
+    },
+    {
+     "commons": "A group of Lebanese Arab Army soldiers.jpg",
+     "file": "../tainies/e15/img/b12.jpg",
+     "caption": "Στρατιώτες του Αραβικού Στρατού του Λιβάνου, 1976",
+     "creator": "Haya Ma'amari",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:A_group_of_Lebanese_Arab_Army_soldiers.jpg"
+    },
+    {
+     "commons": "Syrian army military trucks enter Lebanon, 1976.gif",
+     "file": "../tainies/e15/img/b15.gif",
+     "caption": "Συριακά στρατιωτικά οχήματα μπαίνουν στον Λίβανο, 1976",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Syrian_army_military_trucks_enter_Lebanon,_1976.gif"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 3,
+   "d": "1976–1982",
+   "t": "Η ισλαμική εξέγερση και η Χάμα",
+   "place": "Χάμα, Χαλέπι",
+   "pages": "HIN κεφ. 5 · SA εβδ. 9",
+   "regs": [
+    "state",
+    "comm"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "After Hama Massacre 30 - Jabiriya Waterwheel.jpg",
+     "file": "../tainies/e16/img/b08.jpg",
+     "caption": "Ο τροχός Τζαμπιρίγια στον Ορόντη, στη Χάμα",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:After_Hama_Massacre_30_-_Jabiriya_Waterwheel.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 3,
+   "d": "1982–1985",
+   "t": "1982: η ισραηλινή εισβολή και η γέννηση της Χεζμπολάχ",
+   "place": "Βηρυτός, νότιος Λίβανος, Μπεκάα",
+   "pages": "TRB κεφ. 12–13 · SA εβδ. 5, 8 · ΧΡ 13.1",
+   "regs": [
+    "isr",
+    "comm",
+    "pow"
+   ],
+   "cc": [
+    422,
+    376,
+    760,
+    364
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "νότιος Λίβανος",
+     35.4,
+     33.2
+    ],
+    [
+     "Μπεκάα",
+     36.0,
+     33.85
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bachir While Giving A Speech.jpg",
+     "caption": "Ο Μπασίρ Τζεμαγιέλ",
+     "creator": "Georges Hayek",
+     "license": "CC BY 3.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Bachir_While_Giving_A_Speech.jpg",
+     "file": "img/s28_1.jpg"
+    },
+    {
+     "commons": "USMC-Lebanon82-9.jpg",
+     "file": "../tainies/e16/img/b10.jpg",
+     "caption": "Αμερικανοί πεζοναύτες στη Βηρυτό, 1982",
+     "creator": "U.S. Navy Photo by PH3 R. P. Fitzgerald",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:USMC-Lebanon82-9.jpg"
+    },
+    {
+     "commons": "South Lebanon Security Belt 1.jpg",
+     "file": "../tainies/e16/img/b15.jpg",
+     "caption": "Η ισραηλινή «ζώνη ασφαλείας» στον νότιο Λίβανο",
+     "creator": "Bamahane / שלמה ערד",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:South_Lebanon_Security_Belt_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 3,
+   "d": "1985–1991",
+   "t": "Από την «τάξη του πολέμου» στην Ταΐφ",
+   "place": "Ταΐφ, Βηρυτός, Μπααμπντά",
+   "pages": "TRB κεφ. 13–14 · SA εβδ. 5 · HIN κεφ. 7 και χρονολόγιο",
+   "regs": [
+    "comm",
+    "pow"
+   ],
+   "cc": [
+    422,
+    760,
+    682
+   ],
+   "pts": [
+    [
+     "Ταΐφ",
+     40.41,
+     21.27
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Μπααμπντά",
+     35.55,
+     33.83
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Taif, Saudi Arabia (1985) - 51155990583.jpg",
+     "caption": "Η Ταΐφ, 1985",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Taif%2C_Saudi_Arabia_%281985%29_-_51155990583.jpg",
+     "file": "img/s29_1.jpg"
+    },
+    {
+     "commons": "Michel Aoun - 1988.jpg",
+     "caption": "Ο στρατηγός Μισέλ Αούν, 1988",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Michel_Aoun_-_1988.jpg",
+     "file": "img/s29_2.jpg"
+    },
+    {
+     "commons": "BeirutParliament.jpg",
+     "file": "../tainies/e16/img/b24.jpg",
+     "caption": "Το κοινοβούλιο του Λιβάνου στη Βηρυτό",
+     "creator": "Heretiq",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:BeirutParliament.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 3,
+   "d": "1988–1999",
+   "t": "Ιορδανία: αποδέσμευση, άνοιγμα, ειρήνη",
+   "place": "Αμμάν, Ουάσιγκτον, Άκαμπα",
+   "pages": "SA εβδ. 5, 8 · MEH κεφ. 2, 4 και χρονολόγιο",
+   "regs": [
+    "isr",
+    "state"
+   ],
+   "cc": [
+    400,
+    376,
+    840
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ],
+    [
+     "Άκαμπα",
+     35.0,
+     29.53
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Flickr - Government Press Office (GPO) - PM YITZHAK RABIN AND JORDAN'S KING HUSSEIN SIGN THE PEACE TREATY.jpg",
+     "file": "../tainies/e17/img/b06.jpg",
+     "caption": "Ο Ράμπιν και ο βασιλιάς Χουσεΐν υπογράφουν την ειρήνη, 26/10/1994",
+     "creator": "Yaakov Saar",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_PM_YITZHAK_RABIN_AND_JORDAN'S_KING_HUSSEIN_SIGN_THE_PEACE_TREATY.jpg"
+    },
+    {
+     "commons": "Bill Clinton, Yitzhak Rabin and Hussein of Jordan during the signing of the 1994 Israel-Jordan peace treaty.jpg",
+     "file": "../tainies/e17/img/b06_2.jpg",
+     "caption": "Ο Κλίντον, ο Ράμπιν και ο Χουσεΐν, 1994",
+     "creator": "Gideon Markowiz",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Bill_Clinton,_Yitzhak_Rabin_and_Hussein_of_Jordan_during_the_signing_of_the_1994_Israel-Jordan_peace_treaty.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b16.mp4",
+     "caption": "Η κηδεία του βασιλιά Χουσεΐν στο Αμμάν, 08/02/1999",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 3,
+   "d": "1986–2000",
+   "t": "Η συριακή οικονομία και οι διαπραγματεύσεις με το Ισραήλ",
+   "place": "Δαμασκός, Γκολάν, Μαδρίτη",
+   "pages": "HIN κεφ. 6–7 και χρονολόγιο",
+   "regs": [
+    "state",
+    "isr"
+   ],
+   "cc": [
+    760,
+    376
+   ],
+   "pts": [
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Γκολάν",
+     35.8,
+     33.0
+    ],
+    [
+     "Μαδρίτη",
+     -3.7,
+     40.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Al-Hamidiyah Souq 02.jpg",
+     "caption": "Η αγορά Χαμιντίγια στη Δαμασκό, 2010",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Al-Hamidiyah_Souq_02.jpg",
+     "file": "img/s31_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 4,
+   "d": "1999–2005",
+   "t": "Ο Αμπντάλα Β΄ και ο Μπασάρ αλ-Άσαντ",
+   "place": "Αμμάν, Δαμασκός",
+   "pages": "MEH κεφ. 2, 5 και χρονολόγιο · HIN Επίμετρο · SA εβδ. 5",
+   "regs": [
+    "state"
+   ],
+   "cc": [
+    400,
+    760
+   ],
+   "pts": [
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abdullah II in 1999.jpg",
+     "file": "../tainies/e17/img/b16.jpg",
+     "caption": "Ο Αμπντάλα Β΄, 1999",
+     "creator": "Robert D. Ward",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdullah_II_in_1999.jpg"
+    },
+    {
+     "commons": "Bashar al-Assad in 2001.jpg",
+     "caption": "Ο Μπασάρ αλ-Άσαντ, 2001",
+     "creator": "khamenei.ir",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Bashar_al-Assad_in_2001.jpg",
+     "file": "img/s32_1.jpg"
+    },
+    {
+     "commons": "Hundreds and thousands of Syrian Republican Guard soldiers demonstrate their loyalty to President Hafez al-Assad after his death, and loyalty to his son Bashar, 2000.jpg",
+     "file": "../tainies/e17/img/b18.jpg",
+     "caption": "Στρατιώτες της Δημοκρατικής Φρουράς δηλώνουν πίστη στον Μπασάρ, 2000",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hundreds_and_thousands_of_Syrian_Republican_Guard_soldiers_demonstrate_their_loyalty_to_President_Hafez_al-Assad_after_his_death,_and_loyalty_to_his_son_Bashar,_2000.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 4,
+   "d": "2005–2008",
+   "t": "Λίβανος: Χαρίρι, «Επανάσταση των Κέδρων», πόλεμος του 2006",
+   "place": "Βηρυτός, νότιος Λίβανος, Λιτάνι",
+   "pages": "SA εβδ. 5 · **[+]**",
+   "regs": [
+    "comm",
+    "pow",
+    "isr"
+   ],
+   "cc": [
+    422,
+    760,
+    376
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "νότιος Λίβανος",
+     35.4,
+     33.2
+    ],
+    [
+     "Λιτάνι",
+     35.3,
+     33.33
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Rafic Hariri in 2001.jpg",
+     "file": "../tainies/e18/img/b06_2.jpg",
+     "caption": "Ο Ραφίκ Χαρίρι, 2001",
+     "creator": "Helene C. Stikkel",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Rafic_Hariri_in_2001.jpg"
+    },
+    {
+     "commons": "Cedar Revolution Demonstrators.jpg",
+     "caption": "Διαδηλωτές της «Επανάστασης των Κέδρων», Βηρυτός, 14/03/2005",
+     "creator": "Elie Ghobeira",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cedar_Revolution_Demonstrators.jpg",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 4,
+   "d": "2011–2012",
+   "t": "2011: η εξέγερση στη Συρία",
+   "place": "Ντεράα, Χομς, Χάμα, Μπανιάς, Δαμασκός",
+   "pages": "SA εβδ. 9 · **[+]**",
+   "regs": [
+    "state",
+    "comm"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Ντεράα",
+     36.1,
+     32.62
+    ],
+    [
+     "Χομς",
+     36.72,
+     34.73
+    ],
+    [
+     "Χάμα",
+     36.75,
+     35.13
+    ],
+    [
+     "Μπανιάς",
+     35.94,
+     35.18
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Syrian Demonstration Douma Damascus 08-04-2011.jpg",
+     "file": "../tainies/e18/img/b23.jpg",
+     "caption": "Διαδήλωση στη Ντούμα της Δαμασκού, 08/04/2011",
+     "creator": "shamsnn",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Syrian_Demonstration_Douma_Damascus_08-04-2011.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b23a.mp4",
+     "caption": "Αντικυβερνητική διαδήλωση στην πλατεία Άσι της Χάμα, 2011",
+     "creator": "Syrian Revolution Network",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 4,
+   "d": "2012–2020",
+   "t": "Ο πόλεμος διεθνοποιείται",
+   "place": "Χαλέπι, Ράκα, Ιντλίμπ, Κομπάνι, Λατάκεια",
+   "pages": "**[+]** · SA εβδ. 9",
+   "regs": [
+    "pow",
+    "comm"
+   ],
+   "cc": [
+    760,
+    368,
+    792,
+    364,
+    643,
+    840
+   ],
+   "pts": [
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Ράκα",
+     39.0,
+     35.95
+    ],
+    [
+     "Ιντλίμπ",
+     36.63,
+     35.93
+    ],
+    [
+     "Κομπάνι",
+     38.4,
+     36.89
+    ],
+    [
+     "Λατάκεια",
+     35.78,
+     35.52
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "2012–2020: οι ξένοι παίκτες (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        51.4,
+        35.7
+       ],
+       [
+        44,
+        34
+       ],
+       [
+        36.5,
+        33.6
+       ]
+      ],
+      "#c08ad0",
+      "Ιράν και Χεζμπολάχ: στήριξη του καθεστώτος"
+     ],
+     [
+      [
+       [
+        34,
+        35.6
+       ],
+       [
+        35.2,
+        35.5
+       ],
+       [
+        35.95,
+        35.4
+       ]
+      ],
+      "#e07a6a",
+      "Ρωσία: αεροπορικές επιδρομές από 30/09/2015"
+     ],
+     [
+      [
+       [
+        32.9,
+        39.9
+       ],
+       [
+        36,
+        37.6
+       ],
+       [
+        37.2,
+        36.6
+       ]
+      ],
+      "#6a8fd0",
+      "Τουρκία: στήριξη της αντιπολίτευσης"
+     ],
+     [
+      [
+       [
+        43,
+        34.5
+       ],
+       [
+        40.5,
+        35.5
+       ],
+       [
+        39,
+        35.95
+       ]
+      ],
+      "#d9a441",
+      "ΗΠΑ: επιδρομές κατά του ΙΚ από 23/09/2014"
+     ]
+    ],
+    "leg": [
+     [
+      "#c08ad0",
+      "Ιράν"
+     ],
+     [
+      "#e07a6a",
+      "Ρωσία"
+     ],
+     [
+      "#6a8fd0",
+      "Τουρκία"
+     ],
+     [
+      "#d9a441",
+      "ΗΠΑ"
+     ]
+    ],
+    "note": "Σχηματικά βέλη. Δείχνουν ποιος παρενέβη, όχι ζώνες ελέγχου ή διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Aleppo Citadel 25.jpg",
+     "caption": "Η ακρόπολη του Χαλεπιού, 2010, πριν τον πόλεμο",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Aleppo_Citadel_25.jpg",
+     "file": "img/s35_1.jpg"
+    },
+    {
+     "commons": "Roman theatre of Palmyra 02.jpg",
+     "caption": "Το ρωμαϊκό θέατρο της Παλμύρας, 2010",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Roman_theatre_of_Palmyra_02.jpg",
+     "file": "img/s35_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 4,
+   "d": "2011–2024",
+   "t": "Οι πρόσφυγες στον Λίβανο και στην Ιορδανία",
+   "place": "Ζαάταρι, Μαφράκ, Μπεκάα, Αμμάν",
+   "pages": "**[+]** · MEH (υπόβαθρο)",
+   "regs": [
+    "ref"
+   ],
+   "cc": [
+    400,
+    422,
+    760
+   ],
+   "pts": [
+    [
+     "Ζαάταρι",
+     36.32,
+     32.29
+    ],
+    [
+     "Μαφράκ",
+     36.21,
+     32.34
+    ],
+    [
+     "Μπεκάα",
+     36.0,
+     33.85
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "An Aerial View of the Za'atri Refugee Camp.jpg",
+     "caption": "Ο καταυλισμός του Ζαάταρι από ψηλά, 18/07/2013",
+     "creator": "Υπουργείο Εξωτερικών των ΗΠΑ",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:An_Aerial_View_of_the_Za%27atri_Refugee_Camp.jpg",
+     "file": "img/s36_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s37",
+   "n": 37,
+   "ch": 5,
+   "d": "2019–2026",
+   "t": "Η κατάρρευση του Λιβάνου, η πτώση του Άσαντ και η Λεβάντε σήμερα",
+   "place": "Βηρυτός, Δαμασκός, Χαλέπι, Σουέιντα, Αμμάν",
+   "pages": "**[+]**",
+   "regs": [
+    "state",
+    "comm",
+    "pow",
+    "ref"
+   ],
+   "cc": [
+    760,
+    422,
+    400,
+    376,
+    364
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Σουέιντα",
+     36.57,
+     32.71
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Beirut protests 2019 - 1.jpg",
+     "caption": "Διαδηλώσεις στη Βηρυτό, 19/10/2019",
+     "creator": "Shahen Araboghlian",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Beirut_protests_2019_-_1.jpg",
+     "file": "img/s37_1.jpg"
+    },
+    {
+     "commons": "Ahmed al-Sharaa 2025 (cropped).jpg",
+     "caption": "Ο μεταβατικός πρόεδρος της Συρίας Αχμέντ αλ-Σαράα, 2025",
+     "creator": "Υπουργείο Εξωτερικών των ΗΠΑ",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ahmed_al-Sharaa_2025_%28cropped%29.jpg",
+     "file": "img/s37_2.jpg"
+    },
+    {
+     "commons": "Official Portrait of the President of the Republic of Lebanon.jpg",
+     "caption": "Ο πρόεδρος του Λιβάνου Ζοζέφ Αούν, 2025",
+     "creator": "Δημοκρατία του Λιβάνου",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Official_Portrait_of_the_President_of_the_Republic_of_Lebanon.jpg",
+     "file": "img/s37_3.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "F. Traboulsi, A History of Modern Lebanon, 2η έκδ., Pluto Press, 2012 (ανοιχτή πρόσβαση, OAPEN, CC BY-NC-ND 4.0)",
+  "R. Hinnebusch, Syria: Revolution from Above, Routledge, 2002",
+  "B. Milton-Edwards & P. Hinchcliffe, Jordan: A Hashemite Legacy, 2η έκδ., Routledge, 2009",
+  "Δ. Χουρχούλης, Μέση Ανατολή και Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος, 2026",
+  "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University), εβδ. 4–9",
+  "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, 2η έκδ., 2003",
+  "Κεφάλαιο IV και Επίλογος: UNHCR, OHCHR/UN News, Human Rights Watch, International IDEA, Carnegie, House of Commons Library, CRS, Al Jazeera, AP, CSIS, EUAA (2005–2026)"
+ ]
+}
