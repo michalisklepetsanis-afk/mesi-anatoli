@@ -732,7 +732,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Bosphorus_(i.e.,_Bosporus),_view_from_Kuleli,_Constantinople,_Turkey-LCCN2001699444.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b07_2.mp4",
+     "caption": "Το λιμάνι της Μπαλακλάβα, 1855",
+     "creator": "Roger Fenton · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1855 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s10",
@@ -801,7 +810,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Kara-Keui_(Galata)_bridge,_Constantinople,_Turkey-LCCN2001699426.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e10/video/e10_b23_1.mp4",
+     "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
+     "dur": 9.0
+    }
+   ]
   },
   {
    "id": "s11",
@@ -998,7 +1016,16 @@
      "file": "img/s13_2.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e11/video/e11_b03_1.mp4",
+     "caption": "Ο όρμος Άνζακ, 25 Απριλίου 1915",
+     "creator": "Φωτογραφία εποχής",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1915 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s14",
@@ -1145,7 +1172,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:VI_Mehmet_Vahidettin.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e11/video/e11_b14_1.mp4",
+     "caption": "Η απόβαση του ελληνικού στρατού στη Σμύρνη, 15 Μαΐου 1919",
+     "creator": "Imperial War Museum",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1919 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s15",
