@@ -93,6 +93,7 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .film:hover img,.film:focus-visible img{transform:translateY(-4px);box-shadow:0 14px 30px rgba(0,0,0,.6);border-color:#c9a45c}
 .film span{font-size:15px;line-height:1.4}
 .film b{display:block;font-size:10.5px;letter-spacing:1.5px;color:#c9a45c;margin-bottom:2px}
+.film{position:relative}.film i.nb{position:absolute;top:8px;right:8px;z-index:2;font-style:normal;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 7px;border-radius:4px;background:var(--gold);color:#111;pointer-events:none}
 .film small{display:block;color:#8b98a8;font-size:12.5px;margin-top:3px}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:10px 4vw 0}
 .chip{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--bg2);border:1px solid #2b3442;font-size:14.5px;text-decoration:none;color:#dfe3e8}
@@ -207,7 +208,9 @@ function mapSVG(box,W,H,o){
 <script>
 const FILMS={"ep": {"9": {"url": "tainies/e09/", "long": 40, "short": 16, "clips": 8}, "10": {"url": "tainies/e10/", "long": 36, "short": 15, "clips": 9}, "11": {"url": "tainies/e11/", "long": 36, "short": 15, "clips": 13}, "12": {"url": "tainies/e12/", "long": 36, "short": 16, "clips": 10}, "13": {"url": "tainies/e13/", "long": 36, "short": 16, "clips": 10}, "14": {"url": "tainies/e14/", "long": 33, "short": 16, "clips": 6}, "15": {"url": "tainies/e15/", "long": 29, "short": 12, "clips": 14}, "16": {"url": "tainies/e16/", "long": 29, "short": 14, "clips": 6}, "17": {"url": "tainies/e17/", "long": 26, "short": 13, "clips": 10}, "18": {"url": "tainies/e18/", "long": 29, "short": 15, "clips": 13}}, "reg": [["egy", 43, 19, 14, "img/poster-egy.jpg", "Ιστιοφόρο στον Νείλο, Κάιρο, 1890"], ["ana", 42, 18, 11, "img/poster-ana.jpg", "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900"], ["lev", 37, 16, 17, "img/poster-lev.jpg", "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900"], ["pal", 36, 16, 10, "img/poster-pal.jpg", "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900"], ["mag", 21, 10, 6, "img/poster-mag.jpg", "Το λιμάνι του Αλγερίου, 19ος αι."], ["irq", 21, 10, 8, "img/poster-irq.jpg", "Η παλιά Βαγδάτη από ψηλά, 1920–1934"], ["irn", 18, 9, 2, "img/poster-irn.jpg", "Η οδός Τσεράγκ Μπαργκ στην Τεχεράνη, περ. 1910"], ["bal", 16, 8, 1, "img/poster-bal.jpg", "Το λιμάνι της Θεσσαλονίκης, 1915"], ["ara", 12, 6, 2, "img/poster-ara.jpg", "Στρατόπεδο της Αραβικής Επανάστασης, Ιανουάριος 1917"]], "reg2": [["pal", 44, 20, 16, "e17/img/b03.jpg", "Ράμπιν, Κλίντον και Αραφάτ, 13/09/1993"], ["egy", 26, 12, 13, "e18/img/b20.jpg", "Η πλατεία Ταχρίρ, Φεβρουάριος 2011"], ["lev", 26, 12, 8, "e18/img/b06.jpg", "Η «Επανάσταση των Κέδρων» στη Βηρυτό, 2005"], ["irq", 25, 12, 7, "e18/img/b01.jpg", "Η πλατεία Φίρντος στη Βαγδάτη, 09/04/2003"], ["ara", 19, 10, 3, "e15/img/b02.jpg", "Η ίδρυση των Ηνωμένων Αραβικών Εμιράτων, 1971"], ["irn", 18, 9, 8, "e15/img/b22.jpg", "Η επιστροφή του Χομεϊνί, 01/02/1979"], ["mag", 9, 5, 4, "e15/img/b14.jpg", "Η Πράσινη Πορεία, Νοέμβριος 1975"], ["cas", 8, 4, 2, "e16/img/b22.jpg", "Η αποχώρηση των σοβιετικών από το Αφγανιστάν, 1988–89"], ["ana", 7, 4, 1, "e17/img/b26.jpg", "Ο Ερντογάν στην Κοπεγχάγη, 2002"]]};
 const P_OPT=e=>({land:"#4d3f2a",sea:"#0f2238",glow:eraOf(e.e).c,dot:"#fff",pts:e.p.map(k=>CT[k])});
-const NEWEST=Math.max(...EPS.filter(e=>e.ok).map(e=>e.n));
+/* ΝΕΟ: μόνο στο τελευταίο που ανέβηκε, επεισόδιο ("ep:18") ή ταινία ("film:φάκελος"). Αλλάζει σε κάθε νέα ανάρτηση. */
+const NEW_ITEM="film:politiko_islam";
+const NEWEST=NEW_ITEM.startsWith("ep:")?+NEW_ITEM.slice(3):-1;
 let SEL=1; /* προεπιλογή: το πρώτο επεισόδιο· το σήμα «ΝΕΟ» μένει στο νεότερο */
 const $h=id=>document.getElementById(id);
 function heroBox(e){if(e.hbox)return e.hbox;const[l,r,t,b]=e.box,cx=(l+r)/2,cy=(t+b)/2,w=(r-l)*1.7,h=(t-b)*1.4;return[cx-w/2,cx+w/2,cy+h/2,cy-h/2]}
@@ -248,6 +251,7 @@ showHero(1,false);
 /* Αφίσες: το πρώτο πάτημα μεγεθύνει την αφίσα στο κέντρο· το δεύτερο ανοίγει την ταινία. */
 (()=>{const lb=document.getElementById("lb"),im=document.getElementById("lbImg"),go=document.getElementById("lbGo");let last=null;
  const close=()=>{lb.classList.remove("on");setTimeout(()=>{lb.hidden=true},250);if(last)last.focus()};
+ if(NEW_ITEM.startsWith("film:")){const nf=document.querySelector(`a.film[href="${NEW_ITEM.slice(5)}/"]`);if(nf)nf.insertAdjacentHTML("afterbegin",'<i class="nb">ΝΕΟ</i>');}
  document.querySelectorAll("a.film").forEach(a=>a.addEventListener("click",e=>{
    if(e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0)return;e.preventDefault();last=a;
    const i=a.querySelector("img");im.src=i.src;im.alt=i.alt;go.href=a.getAttribute("href");
