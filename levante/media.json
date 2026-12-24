@@ -353,7 +353,24 @@
      "url": "https://commons.wikimedia.org/wiki/File:View_of_rooftops_of_Beirut,_looking_towards_body_of_water)_-_Bonfils_LCCN2003690024.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b13_1.mp4",
+     "caption": "Η Δαμασκός, περ. 1870",
+     "creator": "Félix Bonfils · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία, περ. 1870 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    },
+    {
+     "file": "../tainies/e09/video/e09_b04_2.mp4",
+     "caption": "Οι στέγες της Βηρυτού και ο κόλπος, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s05",
@@ -419,7 +436,24 @@
      "url": "https://commons.wikimedia.org/wiki/File:Aerial_panoramic_view_of_Beirut)_-_Bonfils_LCCN2004668095.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b14_1.mp4",
+     "caption": "Η Βηρυτός, 1867",
+     "creator": "Félix Bonfils · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1867 · όχι αρχειακό φιλμ",
+     "dur": 3.0
+    },
+    {
+     "file": "../tainies/e10/video/e10_b11_1.mp4",
+     "caption": "Η Δαμασκός και ο μιναρές της Νύφης, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
+     "dur": 10.0
+    }
+   ]
   },
   {
    "id": "s06",
@@ -739,6 +773,14 @@
      "note": "Αρχειακό φιλμ εποχής",
      "arx": 1,
      "dur": 14.0
+    },
+    {
+     "file": "../tainies/e11/video/e11_b11_1.mp4",
+     "caption": "Αυστραλοί ιππείς στη Δαμασκό, Οκτώβριος 1918",
+     "creator": "Φωτογραφία εποχής",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 1918 · όχι αρχειακό φιλμ",
+     "dur": 8.0
     }
    ]
   },
