@@ -1,0 +1,2727 @@
+{
+ "title": "Αίγυπτος",
+ "sub": "Από τους φαραώ στο πραξικόπημα του 2013",
+ "years": "περ. 3150 π.Χ. – 2014",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Πέντε χιλιάδες χρόνια πριν",
+   "r": "περ. 3150 π.Χ.–1250",
+   "hl": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Μαμελούκοι και Οθωμανοί",
+   "r": "1250–1798",
+   "hl": [
+    6,
+    7
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Από τον Ναπολέοντα στη βρετανική κατοχή",
+   "r": "1798–1882",
+   "hl": [
+    8
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Βρετανοί, μονάρχες και εθνικιστές",
+   "r": "1882–1952",
+   "hl": [
+    9
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Νάσερ",
+   "r": "1952–1970",
+   "hl": [
+    10
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Σαντάτ",
+   "r": "1970–1981",
+   "hl": [
+    10
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Μουμπάρακ και η επανάσταση",
+   "r": "1981–2013",
+   "hl": [
+    10,
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "arx",
+   "Αρχαιότητα"
+  ],
+  [
+   "thr",
+   "Θρησκεία και Ισλάμ"
+  ],
+  [
+   "pol",
+   "Κράτος και πολιτική"
+  ],
+  [
+   "brit",
+   "Βρετανοί και διώρυγα"
+  ],
+  [
+   "isr",
+   "Αραβοϊσραηλινή σύγκρουση"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "περ. 3150–2950 π.Χ.",
+   "t": "Ο Νείλος και οι δύο χώρες",
+   "place": "Ο Νείλος από το Ασουάν ως το Δέλτα",
+   "pages": "Β 3–6 · UEE Chronology",
+   "regs": [
+    "arx"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Ασουάν",
+     32.9,
+     24.09
+    ],
+    [
+     "Θήβα (Λούξορ)",
+     32.64,
+     25.7
+    ],
+    [
+     "Μέμφις",
+     31.25,
+     29.85
+    ],
+    [
+     "Δέλτα",
+     31.0,
+     30.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Satellite picture of the Nile Delta, Egypt.jpg",
+     "caption": "Το Δέλτα του Νείλου από δορυφόρο",
+     "creator": "NASA",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Satellite_picture_of_the_Nile_Delta%2C_Egypt.jpg",
+     "file": "img/s01_1.jpg"
+    },
+    {
+     "commons": "Narmer palette (obverse).jpg",
+     "caption": "Η παλέτα του Νάρμερ, περ. 3100 π.Χ. (Αιγυπτιακό Μουσείο Καΐρου)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "αρχαίο αντικείμενο",
+     "url": "https://commons.wikimedia.org/wiki/File:Narmer_palette_%28obverse%29.jpg",
+     "file": "img/s01_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "περ. 2670–1086 π.Χ.",
+   "t": "Βασίλεια και αυτοκρατορία",
+   "place": "Γκίζα, Θήβα, Αμάρνα, Αμπού Σιμπέλ",
+   "pages": "UEE Chronology · Β 6",
+   "regs": [
+    "arx"
+   ],
+   "cc": [
+    818,
+    729,
+    760
+   ],
+   "pts": [
+    [
+     "Γκίζα",
+     31.13,
+     29.98
+    ],
+    [
+     "Αμάρνα",
+     30.9,
+     27.65
+    ],
+    [
+     "Θήβα (Λούξορ)",
+     32.64,
+     25.7
+    ],
+    [
+     "Αμπού Σιμπέλ",
+     31.63,
+     22.34
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Great Pyramid of Giza - Pyramid of Khufu.jpg",
+     "caption": "Η Μεγάλη Πυραμίδα του Χέοπα στη Γκίζα",
+     "creator": "Douwe C. van der Zee",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg",
+     "file": "img/s02_1.jpg"
+    },
+    {
+     "commons": "Wilhelm Hammerschmidt (German, 1869) - View of Karnak Temple, Hypostyle Hall - 2019.102 - Cleveland Museum of Art.jpg",
+     "caption": "Η υπόστυλη αίθουσα του Καρνάκ, περ. 1869",
+     "creator": "Wilhelm Hammerschmidt · Cleveland Museum of Art",
+     "license": "CC0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Wilhelm_Hammerschmidt_%28German%2C_1869%29_-_View_of_Karnak_Temple%2C_Hypostyle_Hall_-_2019.102_-_Cleveland_Museum_of_Art.jpg",
+     "file": "img/s02_2.jpg"
+    },
+    {
+     "commons": "Relief of Akhenaten, Nefertiti and three daughers beneath the Aten (Ägyptisches Museum Berlin).jpg",
+     "caption": "Ο Ακενατών, η Νεφερτίτη και οι κόρες τους κάτω από τον Ατόν, περ. 1340 π.Χ. (Βερολίνο)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "αρχαίο αντικείμενο",
+     "url": "https://commons.wikimedia.org/wiki/File:Relief_of_Akhenaten%2C_Nefertiti_and_three_daughers_beneath_the_Aten_%28%C3%84gyptisches_Museum_Berlin%29.jpg",
+     "file": "img/s02_3.jpg"
+    },
+    {
+     "commons": "Templo de Ramsés II, Abu Simbel, Egipto, 2022-04-02, DD 03.jpg",
+     "caption": "Ο ναός του Ραμσή Β΄ στο Αμπού Σιμπέλ",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Templo_de_Rams%C3%A9s_II%2C_Abu_Simbel%2C_Egipto%2C_2022-04-02%2C_DD_03.jpg",
+     "file": "img/s02_4.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "525–30 π.Χ.",
+   "t": "Πέρσες, Αλέξανδρος, Πτολεμαίοι",
+   "place": "Μέμφις, Σάις, Αλεξάνδρεια",
+   "pages": "UEE Klotz · UEE Chronology · Β 14",
+   "regs": [
+    "arx"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Μέμφις",
+     31.25,
+     29.85
+    ],
+    [
+     "Σάις",
+     30.77,
+     30.97
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Ηλιούπολη",
+     31.31,
+     30.13
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Gold coin of Ptolemy I Soter.jpg",
+     "caption": "Χρυσό νόμισμα του Πτολεμαίου Α΄ Σωτήρα",
+     "creator": "Classical Numismatic Group",
+     "license": "CC BY-SA 2.5",
+     "kind": "νόμισμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Gold_coin_of_Ptolemy_I_Soter.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "Alexandria of Egypt- General View, Left Part, No. 1 (SM stf547a).png",
+     "file": "../tainies/e09/img/b15.png",
+     "caption": "Η Αλεξάνδρεια, περ. 1860–1870",
+     "creator": "Wilhelm Hammerschmidt",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα (PDM)",
+     "url": "https://commons.wikimedia.org/wiki/File:Alexandria_of_Egypt-_General_View,_Left_Part,_No._1_(SM_stf547a).png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 0,
+   "d": "30 π.Χ.–641",
+   "t": "Ρωμαϊκή και βυζαντινή Αίγυπτος",
+   "place": "Αλεξάνδρεια, Θηβαΐδα, έρημοι των μοναχών",
+   "pages": "UEE Ruffini · Β 14–15",
+   "regs": [
+    "arx",
+    "thr"
+   ],
+   "cc": [
+    818,
+    792
+   ],
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Θηβαΐδα",
+     32.0,
+     26.5
+    ],
+    [
+     "Μονή Αγ. Αντωνίου",
+     32.35,
+     28.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Fayum mummy portrait (c. 100-120 AD) - British museum, EA29772.jpg",
+     "caption": "Πορτρέτο του Φαγιούμ, περ. 100–120 (Βρετανικό Μουσείο)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Fayum_mummy_portrait_%28c._100-120_AD%29_-_British_museum%2C_EA29772.jpg",
+     "file": "img/s04_1.jpg"
+    },
+    {
+     "commons": "St. Anthony's Monastery 2006.jpg",
+     "caption": "Η Μονή του Αγίου Αντωνίου στην Ανατολική Έρημο",
+     "creator": "Tentoila",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:St._Anthony%27s_Monastery_2006.jpg",
+     "file": "img/s04_2.jpg"
+    },
+    {
+     "commons": "Coptic Liturgical Codex MET DP100664.jpg",
+     "caption": "Κοπτικός λειτουργικός κώδικας, 17ος–18ος αι. (Μητροπολιτικό Μουσείο)",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC0",
+     "kind": "χειρόγραφο",
+     "url": "https://commons.wikimedia.org/wiki/File:Coptic_Liturgical_Codex_MET_DP100664.jpg",
+     "file": "img/s04_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 0,
+   "d": "639–1250",
+   "t": "Από την αραβική κατάκτηση στον Σαλαντίν",
+   "place": "Γάζα, Πηλούσιο, Φουστάτ, Κάιρο",
+   "pages": "Β 11, 13–20 · Χρ 40 · UEE Ruffini",
+   "regs": [
+    "arx",
+    "thr"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Πηλούσιο",
+     32.57,
+     31.04
+    ],
+    [
+     "Φουστάτ",
+     31.23,
+     30.01
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mosque of Amr ibn al-As 005.JPG",
+     "caption": "Το τζαμί του Αμρ ιμπν αλ-Ας στη Φουστάτ",
+     "creator": "Λα Ρούσα (Commons)",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosque_of_Amr_ibn_al-As_005.JPG",
+     "file": "img/s05_1.jpg"
+    },
+    {
+     "commons": "Kairo Ibn Tulun Moschee BW 4.jpg",
+     "caption": "Το τζαμί του Ιμπν Τουλούν στο Κάιρο",
+     "creator": "Berthold Werner",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Kairo_Ibn_Tulun_Moschee_BW_4.jpg",
+     "file": "img/s05_2.jpg"
+    },
+    {
+     "commons": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+     "caption": "Το τζαμί και το πανεπιστήμιο αλ-Αζχάρ",
+     "creator": "Daniel Mayer",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+     "file": "img/s05_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1250–1517",
+   "t": "Οι Μαμελούκοι",
+   "place": "Κάιρο, Αΐν Τζαλούτ, Συρία, Μέκκα",
+   "pages": "Β 19–23 · Χρ 85, 117",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    818,
+    760,
+    682,
+    376,
+    196
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αΐν Τζαλούτ",
+     35.35,
+     32.55
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Κύπρος",
+     33.36,
+     35.17
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mosque-Madrassa of Sultan Hassan.jpg",
+     "caption": "Το τζαμί-μεντρεσές του σουλτάνου Χασάν, 14ος αι.",
+     "creator": "Mohammed Moussa",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosque-Madrassa_of_Sultan_Hassan.jpg",
+     "file": "img/s06_1.jpg"
+    },
+    {
+     "commons": "Pascale Coste Qaitbay complex Cairo 158284 sv.jpg",
+     "caption": "Το συγκρότημα του Καϊτμπάι, σχέδιο του Pascal Coste, 1818–1826",
+     "creator": "Pascal Coste",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Pascale_Coste_Qaitbay_complex_Cairo_158284_sv.jpg",
+     "file": "img/s06_2.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b07.mp4",
+     "caption": "Δρόμος στο φατιμιδικό Κάιρο, 1925",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1516–1517",
+   "t": "Η οθωμανική κατάκτηση",
+   "place": "Χαλέπι, Μαρτζ Νταμπίκ, Κάιρο",
+   "pages": "Β 23–24 · Χρ 215",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    760,
+    792
+   ],
+   "pts": [
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Μαρτζ Νταμπίκ",
+     37.3,
+     36.53
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cairo- Caliphal tombs near Cairo. General view, No. 14 (SM stf543).png",
+     "caption": "Οι «τάφοι των χαλιφών» έξω από το Κάιρο, περ. 1860–1870",
+     "creator": "Wilhelm Hammerschmidt",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo-_Caliphal_tombs_near_Cairo._General_view%2C_No._14_%28SM_stf543%29.png",
+     "file": "img/s07_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1517–1798",
+   "t": "Οθωμανική Αίγυπτος και η επιστροφή των μπέηδων",
+   "place": "Κάιρο, Άνω Αίγυπτος, Αραβία",
+   "pages": "Β 26–36",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    682
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Άνω Αίγυπτος",
+     32.2,
+     26.2
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Le Caire, vue extérieure du Divan de Joseph, Charles-Louis Balzac.jpg",
+     "caption": "Το Κάιρο: το «Ντιβάν του Ιωσήφ», από τη Description de l'Égypte (σχέδιο C.-L. Balzac)",
+     "creator": "Description de l'Égypte (δημιουργός μη βέβαιος)",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Le_Caire%2C_vue_ext%C3%A9rieure_du_Divan_de_Joseph%2C_Charles-Louis_Balzac.jpg",
+     "file": "img/s08_1.jpg"
+    },
+    {
+     "commons": "Egypt. Cairo. On the Nile shore near Boulac, with Dahableh making sail LCCN2017656993.jpg",
+     "file": "../tainies/e10/img/b02_3.jpg",
+     "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Egypt._Cairo._On_the_Nile_shore_near_Boulac,_with_Dahableh_making_sail_LCCN2017656993.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 2,
+   "d": "1798–1801",
+   "t": "Ο Ναπολέων στην Αίγυπτο",
+   "place": "Αλεξάνδρεια, Κάιρο, Αμπουκίρ, Άκρα",
+   "pages": "Β 37–44 · ΓΝ κεφ. 11 · Χρ 265",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    250,
+    826
+   ],
+   "pts": [
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αμπουκίρ",
+     30.06,
+     31.32
+    ],
+    [
+     "Άκρα",
+     35.07,
+     32.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Jean-Léon Gérôme - Bonaparte Before the Sphinx.jpg",
+     "caption": "«Ο Βοναπάρτης μπροστά στη Σφίγγα», οριενταλιστικός πίνακας του Ζ.-Λ. Ζερόμ, 1867–1868 (όχι απεικόνιση εποχής)",
+     "creator": "Jean-Léon Gérôme",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακα",
+     "url": "https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_Bonaparte_Before_the_Sphinx.jpg",
+     "file": "img/s09_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "1805–1840",
+   "t": "Μωχάμεντ Άλι: στρατός, κράτος, βαμβάκι",
+   "place": "Καβάλα → Κάιρο, Δέλτα, Αλεξάνδρεια",
+   "pages": "Β 49–68 · ΓΝ κεφ. 11",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    300
+   ],
+   "pts": [
+    [
+     "Καβάλα",
+     24.41,
+     40.94
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Δέλτα",
+     31.0,
+     30.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mehmet Alí, pachá de Egipto, por David Wilkie.jpg",
+     "file": "../tainies/e09/img/b02.jpg",
+     "caption": "Ο Μωχάμεντ Άλι, 1841",
+     "creator": "David Wilkie",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mehmet_Alí,_pachá_de_Egipto,_por_David_Wilkie.jpg"
+    },
+    {
+     "commons": "Muhammad Ali Mosque, Citadel, Cairo, Egypt3.jpg",
+     "caption": "Το τζαμί του Μωχάμεντ Άλι στην Ακρόπολη του Καΐρου",
+     "creator": "Diego Delso",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Muhammad_Ali_Mosque%2C_Citadel%2C_Cairo%2C_Egypt3.jpg",
+     "file": "img/s10_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1811–1841",
+   "t": "Απέναντι στον σουλτάνο και στις Μεγάλες Δυνάμεις",
+   "place": "Αραβία, Σουδάν, Μοριάς, Συρία, Κόνια",
+   "pages": "Β 68–73 · ΓΝ κεφ. 10–11",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    682,
+    729,
+    300,
+    760,
+    792
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Ναβαρίνο",
+     21.67,
+     36.91
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Κόνια",
+     32.49,
+     37.87
+    ],
+    [
+     "Νιζίπ",
+     37.79,
+     37.01
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Οι εκστρατείες του Μωχάμεντ Άλι, 1811–1839",
+    "ln": [
+     [
+      [
+       [
+        31.24,
+        30.04
+       ],
+       [
+        35.5,
+        27.5
+       ],
+       [
+        39.61,
+        24.47
+       ]
+      ],
+      "#d9a441",
+      "Αραβία, 1811–1818"
+     ],
+     [
+      [
+       [
+        31.24,
+        30.04
+       ],
+       [
+        32.9,
+        24.1
+       ],
+       [
+        32.53,
+        15.5
+       ]
+      ],
+      "#d9a441",
+      "Σουδάν, 1820"
+     ],
+     [
+      [
+       [
+        29.92,
+        31.2
+       ],
+       [
+        25.5,
+        34.5
+       ],
+       [
+        21.67,
+        36.91
+       ]
+      ],
+      "#d9a441",
+      "Μοριάς, 1825–1827"
+     ],
+     [
+      [
+       [
+        31.24,
+        30.04
+       ],
+       [
+        34.47,
+        31.5
+       ],
+       [
+        36.29,
+        33.51
+       ],
+       [
+        37.16,
+        36.2
+       ],
+       [
+        32.49,
+        37.87
+       ]
+      ],
+      "#d9a441",
+      "Συρία και Κόνια, 1831–1833"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Αιγυπτιακές εκστρατείες"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (Β 68–73 · ΓΝ κεφ. 11). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Mehmet Alí, pachá de Egipto, por David Wilkie.jpg",
+     "file": "../tainies/e09/img/b02.jpg",
+     "caption": "Ο Μωχάμεντ Άλι, 1841",
+     "creator": "David Wilkie",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mehmet_Alí,_pachá_de_Egipto,_por_David_Wilkie.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1854–1875",
+   "t": "Η διώρυγα του Σουέζ",
+   "place": "Πορτ Σάιντ, Ισμαηλία, Σουέζ",
+   "pages": "Β 77, 81 · ΓΝ κεφ. 10, 12 · Χρ 283",
+   "regs": [
+    "brit"
+   ],
+   "cc": [
+    818,
+    250,
+    826
+   ],
+   "pts": [
+    [
+     "Πορτ Σάιντ",
+     32.3,
+     31.26
+    ],
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Atelier Nadar - Ferdinand de Lesseps (1805-1894), Ingenieur und Diplomat; Erbauer des Suez-Kanals (Zeno Fotografie).jpg",
+     "file": "../tainies/e09/img/b08.jpg",
+     "caption": "Ο Φερντινάν ντε Λεσέψ, περ. 1869",
+     "creator": "Atelier Nadar",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Ferdinand_de_Lesseps_(1805-1894),_Ingenieur_und_Diplomat;_Erbauer_des_Suez-Kanals_(Zeno_Fotografie).jpg"
+    },
+    {
+     "commons": "Inauguration et ouverture à la navigation du Canal de Suez, 17 novembre 1869, ND314.jpg",
+     "file": "../tainies/e09/img/b21.jpg",
+     "caption": "Αναμνηστικό μετάλλιο των εγκαινίων της διώρυγας του Σουέζ, 17 Νοεμβρίου 1869",
+     "creator": "Μετάλλιο εποχής",
+     "kind": "μετάλλιο",
+     "license": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Inauguration_et_ouverture_à_la_navigation_du_Canal_de_Suez,_17_novembre_1869,_ND314.jpg"
+    },
+    {
+     "commons": "Canal de Suez, entrée au Lac Timsah LCCN2017656986.jpg",
+     "file": "../tainies/e10/img/b05.jpg",
+     "caption": "Η διώρυγα του Σουέζ στη λίμνη Τιμσάχ, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Canal_de_Suez,_entrée_au_Lac_Timsah_LCCN2017656986.jpg"
+    },
+    {
+     "commons": "Port Said, entrée du port LCCN2017656971.jpg",
+     "file": "../tainies/e10/img/b05_2.jpg",
+     "caption": "Η είσοδος του λιμανιού του Πορτ Σάιντ, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Port_Said,_entrée_du_port_LCCN2017656971.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1863–1879",
+   "t": "Ισμαήλ: η Αίγυπτος «μέρος της Ευρώπης» και η χρεοκοπία",
+   "place": "Κάιρο, Αλεξάνδρεια, Κωνσταντινούπολη",
+   "pages": "Β 74–88, 128–144 · ΓΝ κεφ. 12",
+   "regs": [
+    "brit",
+    "pol"
+   ],
+   "cc": [
+    818,
+    792
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ismail Pacha.jpg",
+     "caption": "Ο χεδίβης Ισμαήλ, πορτρέτο του Théobald Chartran, 1881",
+     "creator": "Théobald Chartran",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ismail_Pacha.jpg",
+     "file": "img/s13_1.jpg"
+    },
+    {
+     "commons": "ModernEgypt, Khedivial Opera House, BAP 25178.jpg",
+     "caption": "Η Όπερα του Χεδίβη στο Κάιρο, 1869",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:ModernEgypt%2C_Khedivial_Opera_House%2C_BAP_25178.jpg",
+     "file": "img/s13_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "1879–1882",
+   "t": "Ουράμπι και η βρετανική κατοχή",
+   "place": "Κάιρο, Αλεξάνδρεια, Ισμαηλία, Τελ ελ-Κεμπίρ",
+   "pages": "Β 145–158 · ΓΝ κεφ. 12 · Χρ 283–285",
+   "regs": [
+    "brit",
+    "pol"
+   ],
+   "cc": [
+    818,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Τελ ελ-Κεμπίρ",
+     31.81,
+     30.55
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ahmed Orabi 1882.png",
+     "file": "../tainies/e09/img/b33.png",
+     "caption": "Ο Αχμάντ Ουράμπι, 1882",
+     "creator": "Απεικόνιση εποχής",
+     "kind": "εικονογράφηση",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ahmed_Orabi_1882.png"
+    },
+    {
+     "commons": "Alexandria of Egypt- General View, Right Part, No. 1a (SM stf547b).png",
+     "file": "../tainies/e09/img/b15_2.png",
+     "caption": "Η Αλεξάνδρεια πριν το 1882",
+     "creator": "Wilhelm Hammerschmidt",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα (PDM)",
+     "url": "https://commons.wikimedia.org/wiki/File:Alexandria_of_Egypt-_General_View,_Right_Part,_No._1a_(SM_stf547b).png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1883–1907",
+   "t": "Ο λόρδος Κρόμερ και η «προσωρινή» κατοχή",
+   "place": "Κάιρο, Νείλος, Σουδάν",
+   "pages": "ΓΝ κεφ. 12 · Β 224, 293",
+   "regs": [
+    "brit"
+   ],
+   "cc": [
+    818,
+    729,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ασουάν",
+     32.9,
+     24.09
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Ομντουρμάν",
+     32.48,
+     15.64
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "LordCromer.jpg",
+     "file": "../tainies/e10/img/b02.jpg",
+     "caption": "Ο λόρδος Κρόμερ, περ. 1895",
+     "creator": "Ανώνυμη φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:LordCromer.jpg"
+    },
+    {
+     "commons": "Egypt. Cairo. The pyramids and fellahs LCCN2017656992.jpg",
+     "file": "../tainies/e10/img/b18_3.jpg",
+     "caption": "Φελάχοι και πυραμίδες, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Egypt._Cairo._The_pyramids_and_fellahs_LCCN2017656992.jpg"
+    },
+    {
+     "commons": "Die Kubba in Omm Ferman, das Grabmal des Mahdi.png",
+     "file": "../tainies/e10/img/b03.png",
+     "caption": "Ο τάφος του Μαχντί στο Ομντουρμάν, 1896",
+     "creator": "R. Talbot Kelly",
+     "kind": "σχέδιο",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Die_Kubba_in_Omm_Ferman,_das_Grabmal_des_Mahdi.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "1870–1914",
+   "t": "Μεταρρύθμιση και εθνικισμός: Αφγανί, Αμπντού, Καμίλ, Ντενσουάι",
+   "place": "Κάιρο, Ντενσουάι",
+   "pages": "ΓΝ κεφ. 12 · Β 249–250",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ντενσουάι",
+     30.87,
+     30.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Al afghani.jpg",
+     "caption": "Ο Τζαμάλ αλ-Ντιν αλ-Αφγανί, 1883",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Al_afghani.jpg",
+     "file": "img/s16_1.jpg"
+    },
+    {
+     "commons": "Muhammad Abduh.jpg",
+     "caption": "Ο Μοχάμεντ Αμπντού",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Muhammad_Abduh.jpg",
+     "file": "img/s16_2.jpg"
+    },
+    {
+     "commons": "Mustafa Kamil.jpg",
+     "caption": "Ο Μουσταφά Καμίλ",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Mustafa_Kamil.jpg",
+     "file": "img/s16_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "1914–1920",
+   "t": "Προτεκτοράτο και Επανάσταση του 1919",
+   "place": "Κάιρο, Μάλτα, Παρίσι",
+   "pages": "Β 243–262 · ΓΝ κεφ. 15 · ΧΡ 95–96",
+   "regs": [
+    "brit",
+    "pol"
+   ],
+   "cc": [
+    818,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Μάλτα",
+     14.51,
+     35.9
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cairo-Demonstrations1919.jpg",
+     "file": "../tainies/e11/img/b13.jpg",
+     "caption": "Γυναίκες διαδηλώτριες στο Κάιρο, Μάρτιος 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo-Demonstrations1919.jpg"
+    },
+    {
+     "commons": "Demonstration in Egypt in 1919 (Crescent, the Cross and Star of David).jpg",
+     "file": "../tainies/e11/img/b13_2.jpg",
+     "caption": "Διαδήλωση στην Αίγυπτο, Μάρτιος 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Demonstration_in_Egypt_in_1919_(Crescent,_the_Cross_and_Star_of_David).jpg"
+    },
+    {
+     "commons": "Saad Zaghloul - Al-Alam, V 3, P 136.jpg",
+     "file": "../tainies/e11/img/b28_2.jpg",
+     "caption": "Ο Σαάντ Ζαγκλούλ, πριν το 1927",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Saad_Zaghloul_-_Al-Alam,_V_3,_P_136.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "1922–1924",
+   "t": "Ανεξαρτησία του 1922 και Σύνταγμα του 1923",
+   "place": "Κάιρο",
+   "pages": "ΓΝ κεφ. 15 · Β 265–270",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Fuad I of Egypt.jpg",
+     "file": "../tainies/e11/img/b24.jpg",
+     "caption": "Ο Φουάντ Α΄ της Αιγύπτου",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Fuad_I_of_Egypt.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "1924–1937",
+   "t": "Βασιλιάς, Ουάφντ και Βρετανοί · η συνθήκη του 1936",
+   "place": "Κάιρο, Λονδίνο, Μοντρέ",
+   "pages": "ΓΝ κεφ. 15 · Β 276–288, 419",
+   "regs": [
+    "pol",
+    "brit"
+   ],
+   "cc": [
+    818,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Μοντρέ",
+     6.91,
+     46.43
+    ],
+    [
+     "Αντίς Αμπέμπα",
+     38.75,
+     9.03
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Elnahas basha.jpg",
+     "caption": "Ο Μουσταφά αν-Νάχας",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Elnahas_basha.jpg",
+     "file": "img/s19_1.jpg"
+    },
+    {
+     "commons": "TahaHussein.jpg",
+     "caption": "Ο Τάχα Χουσεΐν",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:TahaHussein.jpg",
+     "file": "img/s19_2.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b16a.mp4",
+     "caption": "Η ορκωμοσία του βασιλιά Φαρούκ, 29/07/1937",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.6
+    }
+   ]
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 3,
+   "d": "1928–1949",
+   "t": "Οι Μουσουλμάνοι Αδελφοί",
+   "place": "Ισμαηλία, Κάιρο",
+   "pages": "ΧΡ 100–101 · Β 315, 367 · ΓΝ κεφ. 15",
+   "regs": [
+    "thr"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hassan al-Banna.jpg",
+     "file": "../tainies/e12/img/b07.jpg",
+     "caption": "Ο Χασάν αλ-Μπάνα",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hassan_al-Banna.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 3,
+   "d": "1939–1945",
+   "t": "Ο Β΄ Παγκόσμιος Πόλεμος: 4 Φεβρουαρίου 1942 και Ελ Αλαμέιν",
+   "place": "Κάιρο, Ελ Αλαμέιν, Αλεξάνδρεια",
+   "pages": "Β 343–355 · ΓΝ κεφ. 15 · ΧΡ 113",
+   "regs": [
+    "brit",
+    "pol"
+   ],
+   "cc": [
+    818,
+    434,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ελ Αλαμέιν",
+     28.95,
+     30.83
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Τομπρούκ",
+     23.96,
+     32.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abdeen Palace.jpg",
+     "file": "../tainies/e12/img/b26.jpg",
+     "caption": "Το παλάτι Αμπντίν στο Κάιρο",
+     "creator": "The original uploader was ThutmoseIII at English Wikipedia .",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdeen_Palace.jpg"
+    },
+    {
+     "commons": "King Farouk I.jpg",
+     "file": "../tainies/e12/img/b16.jpg",
+     "caption": "Ο βασιλιάς Φαρούκ",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Farouk_I.jpg"
+    },
+    {
+     "commons": "El Alamein 1942 - British tanks.jpg",
+     "file": "../tainies/e12/img/b22.jpg",
+     "caption": "Βρετανικά τανκς στο Ελ Αλαμέιν, 1942",
+     "creator": "Gladstone (Sgt), No 1 Army Film & Photographic Post-Work: User:W.wolny",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:El_Alamein_1942_-_British_tanks.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b26.mp4",
+     "caption": "Η πομπή του μαχμάλ επί Φαρούκ, δεκαετία 1940",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 3,
+   "d": "1947–1952",
+   "t": "1948, Μαύρο Σάββατο και το τέλος της μοναρχίας",
+   "place": "Παλαιστίνη, Ζώνη της Διώρυγας, Κάιρο",
+   "pages": "ΓΝ κεφ. 15 · Β 367–371",
+   "regs": [
+    "isr",
+    "brit"
+   ],
+   "cc": [
+    818,
+    376
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "ModernEgypt, Farouk I in Parliament, DHP13655-13-13 01.jpg",
+     "file": "../tainies/e12/img/b16_2.jpg",
+     "caption": "Ο Φαρούκ στη Βουλή",
+     "creator": "Riad Shehata",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:ModernEgypt,_Farouk_I_in_Parliament,_DHP13655-13-13_01.jpg"
+    },
+    {
+     "commons": "Cairo Fire 1952 Rivoli Cinema.jpg",
+     "file": "../tainies/e13/img/b20.jpg",
+     "caption": "Ο κινηματογράφος Rivoli μετά τη φωτιά του Καΐρου, 1952",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_Fire_1952_Rivoli_Cinema.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b20.mp4",
+     "caption": "Ο γάμος του βασιλιά Φαρούκ, πιθανότατα με τη Ναριμάν, πιθ. 1951",
+     "creator": "Pathé News",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "1949–1952",
+   "t": "Οι Ελεύθεροι Αξιωματικοί, 23 Ιουλίου 1952",
+   "place": "Κάιρο, Αλεξάνδρεια",
+   "pages": "ΧΡ 178–180 · ΓΝ κεφ. 15",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Free Officers After Cairo fires 1952.jpg",
+     "file": "../tainies/e13/img/b20_2.jpg",
+     "caption": "Οι Ελεύθεροι Αξιωματικοί, 1952",
+     "creator": "Free Officers of Egypt 1946-1952",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Free_Officers_After_Cairo_fires_1952.jpg"
+    },
+    {
+     "commons": "Nasser and Naguib, 1954.jpg",
+     "file": "../tainies/e13/img/b22.jpg",
+     "caption": "Ο Νάσερ και ο Ναγκίμπ, 1954",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Naguib,_1954.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "1953–1956",
+   "t": "Ο Νάσερ στην εξουσία",
+   "place": "Κάιρο, Ζώνη της Διώρυγας, Σουδάν",
+   "pages": "ΧΡ 179–180, 197–198 · ΓΝ κεφ. 15, 17",
+   "regs": [
+    "pol",
+    "brit"
+   ],
+   "cc": [
+    818,
+    729,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Nasser, 1962.jpg",
+     "file": "../tainies/e14/img/b05.jpg",
+     "caption": "Ο Γκαμάλ Αμπντέλ Νάσερ",
+     "creator": "public",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Nasser,_1962.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 4,
+   "d": "1955–1957",
+   "t": "Η κρίση και ο πόλεμος του Σουέζ",
+   "place": "Γάζα, Σουέζ, Πορτ Σάιντ, Σινά",
+   "pages": "ΧΡ 198–208, 309–310 · ΓΝ κεφ. 17",
+   "regs": [
+    "isr",
+    "brit"
+   ],
+   "cc": [
+    818,
+    376,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Πορτ Σάιντ",
+     32.3,
+     31.26
+    ],
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Σαρμ ελ-Σέιχ",
+     34.33,
+     27.91
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Η επίθεση του 1956 (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.6,
+        31.0
+       ],
+       [
+        33.6,
+        30.6
+       ],
+       [
+        32.7,
+        30.4
+       ]
+      ],
+      "#7fb3e0",
+      "Ισραήλ, 29/10"
+     ],
+     [
+      [
+       [
+        34.9,
+        29.5
+       ],
+       [
+        34.6,
+        28.6
+       ],
+       [
+        34.33,
+        27.91
+       ]
+      ],
+      "#7fb3e0",
+      "προς Σαρμ ελ-Σέιχ"
+     ],
+     [
+      [
+       [
+        33.3,
+        34.8
+       ],
+       [
+        32.8,
+        33.0
+       ],
+       [
+        32.32,
+        31.3
+       ]
+      ],
+      "#e07a6a",
+      "Βρετανοί και Γάλλοι, 5–6/11"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fb3e0",
+      "Ισραηλινές δυνάμεις"
+     ],
+     [
+      "#e07a6a",
+      "Αγγλογαλλικές δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΧΡ 206–208 · ΓΝ κεφ. 17)."
+   },
+   "imgs": [
+    {
+     "commons": "Abdel Nasser at the Bandung Conference with Prime Minister Jawaharlal Nehru of India.jpg",
+     "file": "../tainies/e13/img/b25.jpg",
+     "caption": "Ο Νάσερ με τον Νεχρού στη Μπαντούνγκ, 1955",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdel_Nasser_at_the_Bandung_Conference_with_Prime_Minister_Jawaharlal_Nehru_of_India.jpg"
+    },
+    {
+     "commons": "Suez Canal 997009324824105171.jpg",
+     "file": "../tainies/e14/img/b27.jpg",
+     "caption": "Η διώρυγα του Σουέζ",
+     "creator": "Boris Carmi",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Suez_Canal_997009324824105171.jpg"
+    },
+    {
+     "commons": "The Suez Crisis (operation Musketeer) 1956 MH23500.jpg",
+     "file": "../tainies/e13/img/b27.jpg",
+     "caption": "Πορτ Σάιντ στην επιχείρηση «Μουσκετοφόρος», Νοέμβριος 1956",
+     "creator": "Royal Navy official photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:The_Suez_Crisis_(operation_Musketeer)_1956_MH23500.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b27a.mp4",
+     "caption": "Η εθνικοποίηση της διώρυγας (Universal Newsreel), 30/07/1956",
+     "creator": "Universal Studios (Universal Newsreel)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "../tainies/e13/video/arx_e13_b27b.mp4",
+     "caption": "Βρετανικά και γαλλικά πολεμικά πλοία (Universal Newsreel), 06/08/1956",
+     "creator": "Universal (Universal Newsreel)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 4,
+   "d": "1958–1964",
+   "t": "Ενωμένη Αραβική Δημοκρατία, αραβικός σοσιαλισμός, Ασουάν",
+   "place": "Κάιρο, Δαμασκός, Ασουάν",
+   "pages": "ΧΡ 240–243, 310 · ΓΝ κεφ. 17",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    760
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Ασουάν",
+     32.9,
+     24.09
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Nasser and Quwatli clasp hands.jpg",
+     "file": "../tainies/e13/img/b29.jpg",
+     "caption": "Ο Νάσερ και ο Κουατλί, 1958",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Quwatli_clasp_hands.jpg"
+    },
+    {
+     "commons": "Aswan High Dam, Construction, 1964 (1).jpg",
+     "caption": "Η κατασκευή του Υψηλού Φράγματος του Ασουάν, 1964",
+     "creator": "Manfred Niermann",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Aswan_High_Dam%2C_Construction%2C_1964_%281%29.jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b29.mp4",
+     "caption": "Η ένωση Αιγύπτου–Συρίας (Universal Newsreel), 03/02/1958",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 4,
+   "d": "1962–1967",
+   "t": "Υεμένη και Πόλεμος των Έξι Ημερών",
+   "place": "Σαναά, Σινά, Στενά του Τιράν, Γάζα",
+   "pages": "ΧΡ 245–246, 280–293 · ΓΝ κεφ. 17–18",
+   "regs": [
+    "isr",
+    "pol"
+   ],
+   "cc": [
+    818,
+    887,
+    682,
+    376,
+    760,
+    400
+   ],
+   "pts": [
+    [
+     "Σαναά",
+     44.21,
+     15.35
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ],
+    [
+     "Στενά του Τιράν",
+     34.46,
+     27.97
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Ιούνιος 1967 (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        34.5,
+        31.2
+       ],
+       [
+        33.5,
+        30.9
+       ],
+       [
+        32.4,
+        30.9
+       ]
+      ],
+      "#7fb3e0",
+      "προς τη διώρυγα, 5–7/6"
+     ],
+     [
+      [
+       [
+        34.8,
+        30.5
+       ],
+       [
+        33.8,
+        30.2
+       ],
+       [
+        32.6,
+        30.3
+       ]
+      ],
+      "#7fb3e0",
+      ""
+     ],
+     [
+      [
+       [
+        34.9,
+        29.5
+       ],
+       [
+        34.6,
+        28.6
+       ],
+       [
+        34.33,
+        27.91
+       ]
+      ],
+      "#7fb3e0",
+      "Σαρμ ελ-Σέιχ"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fb3e0",
+      "Ισραηλινή προέλαση στο Σινά"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΧΡ 285–286). Δεν σχεδιάζονται άλλα μέτωπα."
+   },
+   "imgs": [
+    {
+     "commons": "Gagarin and Nasser and Sadat in Cairo Egypt 01-02-1962.jpg",
+     "file": "../tainies/e14/img/b05_2.jpg",
+     "caption": "Ο Γκαγκάριν με τον Νάσερ και τον Σαντάτ στο Κάιρο, 02/1962",
+     "creator": "Fyodor Nosov",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Gagarin_and_Nasser_and_Sadat_in_Cairo_Egypt_01-02-1962.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e14/video/arx_e14_b19b.mp4",
+     "caption": "Το Συμβούλιο Ασφαλείας του ΟΗΕ συζητά την εκεχειρία, Ιούνιος 1967",
+     "creator": "Universal Newsreels",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 4,
+   "d": "1967–1970",
+   "t": "Μετά την ήττα: πόλεμος της φθοράς και θάνατος του Νάσερ",
+   "place": "Διώρυγα, Χαρτούμ, Αμμάν, Κάιρο",
+   "pages": "ΧΡ 286, 294–299, 311, 319 · ΓΝ κεφ. 18",
+   "regs": [
+    "isr",
+    "pol"
+   ],
+   "cc": [
+    818,
+    376,
+    400,
+    729
+   ],
+   "pts": [
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Nasser's Funeral Procession.png",
+     "file": "../tainies/e14/img/b30.png",
+     "caption": "Η κηδεία του Νάσερ, Οκτώβριος 1970",
+     "creator": "Al Akhbar, photographer not provided.",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser's_Funeral_Procession.png"
+    },
+    {
+     "commons": "Yasser Arafat at the funeral of Gamal Abdel Nasser, 1970.jpg",
+     "file": "../tainies/e14/img/b30_2.jpg",
+     "caption": "Ο Αραφάτ στην κηδεία του Νάσερ, 1970",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Yasser_Arafat_at_the_funeral_of_Gamal_Abdel_Nasser,_1970.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 5,
+   "d": "1970–1974",
+   "t": "Ο Σαντάτ και ο πόλεμος του Οκτωβρίου 1973",
+   "place": "Διώρυγα, γραμμή Μπαρ Λεβ, Σινά, Γκολάν",
+   "pages": "ΧΡ 319–329, 336, 384 · ΓΝ κεφ. 18 · SA εβδ. 9",
+   "regs": [
+    "isr"
+   ],
+   "cc": [
+    818,
+    376,
+    760
+   ],
+   "pts": [
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ],
+    [
+     "Γκολάν",
+     35.75,
+     33.0
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Οκτώβριος 1973: οι διαβάσεις της διώρυγας (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        31.95,
+        30.75
+       ],
+       [
+        32.6,
+        30.75
+       ]
+      ],
+      "#d9a441",
+      "Αιγυπτιακή διάβαση, 6/10"
+     ],
+     [
+      [
+       [
+        32.1,
+        30.05
+       ],
+       [
+        32.75,
+        30.05
+       ]
+      ],
+      "#d9a441",
+      ""
+     ],
+     [
+      [
+       [
+        32.75,
+        30.42
+       ],
+       [
+        32.2,
+        30.25
+       ]
+      ],
+      "#7fb3e0",
+      "Ισραηλινή διάβαση, 15–16/10"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Αιγυπτιακές δυνάμεις"
+     ],
+     [
+      "#7fb3e0",
+      "Ισραηλινές δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΧΡ 328 · ΓΝ κεφ. 18). Δεν σχεδιάζονται οι ακριβείς θέσεις."
+   },
+   "imgs": [
+    {
+     "commons": "President Anwar Sadat.jpg",
+     "file": "../tainies/e15/img/b01.jpg",
+     "caption": "Ο πρόεδρος Ανουάρ Σαντάτ",
+     "creator": "Presidential Palace Photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Anwar_Sadat.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b01a.mp4",
+     "caption": "Ο πρόεδρος Ανουάρ Σαντάτ, δεκαετία 1970",
+     "creator": "National Archives",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 5,
+   "d": "1974–1977",
+   "t": "«Ινφιτάχ»: η στροφή προς τη Δύση και τις αγορές",
+   "place": "Κάιρο, Ουάσιγκτον, Μόσχα, Κόλπος",
+   "pages": "ΧΡ 384–390 · Χρ 422–423 · ΓΝ κεφ. 18–19",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    840,
+    643,
+    682
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ],
+    [
+     "Μόσχα",
+     37.62,
+     55.75
+    ],
+    [
+     "Κόλπος",
+     50.5,
+     26.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "A-scene-during-the-Egyptian-Peoples-Assembly-in-Cairo-1977-352030009514.jpg",
+     "file": "../tainies/e15/img/b08.jpg",
+     "caption": "Η αιγυπτιακή Λαϊκή Συνέλευση, 1977",
+     "creator": "Rachad el Koussy",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:A-scene-during-the-Egyptian-Peoples-Assembly-in-Cairo-1977-352030009514.jpg"
+    },
+    {
+     "commons": "President Gerald R. Ford Making Telephone Calls to Secretary of State Henry Kissinger, Prime Minister of Israel Yitzhak Rabin, and President of Egypt Anwar Sadat from Camp David - NARA - 45644357.jpg",
+     "file": "../tainies/e15/img/b13.jpg",
+     "caption": "Ο Φορντ τηλεφωνεί σε Κίσινγκερ, Ράμπιν και Σαντάτ, 1975",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Gerald_R._Ford_Making_Telephone_Calls_to_Secretary_of_State_Henry_Kissinger,_Prime_Minister_of_Israel_Yitzhak_Rabin,_and_President_of_Egypt_Anwar_Sadat_from_Camp_David_-_NARA_-_45644357.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 5,
+   "d": "1977–1982",
+   "t": "Ιερουσαλήμ 1977, Καμπ Ντέιβιντ 1978, ειρήνη 1979",
+   "place": "Κάιρο → Ιερουσαλήμ, Καμπ Ντέιβιντ, Ουάσιγκτον",
+   "pages": "ΓΝ κεφ. 18–19 · ΧΡ 390–396",
+   "regs": [
+    "isr"
+   ],
+   "cc": [
+    818,
+    376,
+    840
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.21,
+     31.77
+    ],
+    [
+     "Καμπ Ντέιβιντ",
+     -77.46,
+     39.65
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sadat knesset 1977.jpg",
+     "file": "../tainies/e15/img/b18.jpg",
+     "caption": "Ο Σαντάτ στην Κνέσετ, 20/11/1977",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sadat_knesset_1977.jpg"
+    },
+    {
+     "commons": "Begin, Carter and Sadat at Camp David 1978.jpg",
+     "file": "../tainies/e15/img/b21.jpg",
+     "caption": "Ο Μπεγκίν, ο Κάρτερ και ο Σαντάτ στο Καμπ Ντέιβιντ, 1978",
+     "creator": "Fitz-Patrick, Bill, photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Begin,_Carter_and_Sadat_at_Camp_David_1978.jpg"
+    },
+    {
+     "commons": "Sadat and Begin clean3.jpg",
+     "file": "../tainies/e15/img/b23.jpg",
+     "caption": "Ο Σαντάτ και ο Μπεγκίν στο Κογκρέσο των ΗΠΑ, Σεπτέμβριος 1978",
+     "creator": "Leffler, Warren K., photographer. Work for hire made for U.S. News and World Report",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sadat_and_Begin_clean3.jpg"
+    },
+    {
+     "commons": "Ruins of the evacuated Israeli settlement of Yamit, Northern Sinai, 1983.jpg",
+     "file": "../tainies/e16/img/b09.jpg",
+     "caption": "Τα ερείπια του οικισμού Γιαμίτ στο Σινά, 1983",
+     "creator": "Evdpnl",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruins_of_the_evacuated_Israeli_settlement_of_Yamit,_Northern_Sinai,_1983.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b21a.mp4",
+     "caption": "Ο Σαντάτ φτάνει στο Καμπ Ντέιβιντ, 05/09/1978",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    },
+    {
+     "file": "../tainies/e15/video/arx_e15_b21b.mp4",
+     "caption": "Κάρτερ, Σαντάτ και Μπεγκίν ανακοινώνουν τις Συμφωνίες του Καμπ Ντέιβιντ, 17/09/1978",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    },
+    {
+     "file": "../tainies/e15/video/arx_e15_b23a.mp4",
+     "caption": "Ο Μεναχέμ Μπεγκίν φτάνει στην Ουάσιγκτον για την υπογραφή της συνθήκης, Μάρτιος 1979",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    },
+    {
+     "file": "../tainies/e15/video/arx_e15_b23b.mp4",
+     "caption": "Ο Σαντάτ στο επίσημο δείπνο για τη συνθήκη ειρήνης, 26/03/1979",
+     "creator": "Central Intelligence Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 15.0
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 5,
+   "d": "1979–1981",
+   "t": "Η δολοφονία του Σαντάτ",
+   "place": "Κάιρο (Νασρ Σίτι)",
+   "pages": "ΓΝ κεφ. 19 · ΧΡ 396–399 · SA εβδ. 9",
+   "regs": [
+    "thr",
+    "pol"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Anwar Sadat-Hosni Mubarak.jpg",
+     "file": "../tainies/e16/img/b07_2.jpg",
+     "caption": "Ο Σαντάτ με τον Μουμπάρακ",
+     "creator": "Un credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Anwar_Sadat-Hosni_Mubarak.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e16/video/arx_e16_b07.mp4",
+     "caption": "Ο Ρίγκαν και ο Σαντάτ στον Λευκό Οίκο, 06/08/1981",
+     "creator": "Reagan Library",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 6,
+   "d": "1981–2000",
+   "t": "Μουμπάρακ: σταθερότητα, έκτακτη ανάγκη, ισλαμιστές",
+   "place": "Κάιρο, Σινά, Λούξορ, Κόλπος",
+   "pages": "ΓΝ κεφ. 19–20 · ΧΡ 399–400 · SA εβδ. 9",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    818,
+    368
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ],
+    [
+     "Λούξορ",
+     32.64,
+     25.7
+    ],
+    [
+     "Κόλπος",
+     50.5,
+     26.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hosni Mubarak - Official Photo.JPG",
+     "file": "../tainies/e16/img/b07.jpg",
+     "caption": "Ο Χόσνι Μουμπάρακ",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hosni_Mubarak_-_Official_Photo.JPG"
+    },
+    {
+     "commons": "Luxor Temple R04.jpg",
+     "caption": "Ο ναός του Λούξορ",
+     "creator": "Marc Ryckaert",
+     "license": "CC BY 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Luxor_Temple_R04.jpg",
+     "file": "img/s33_1.jpg"
+    },
+    {
+     "commons": "Temple of Hatshepsut, Deir el-Bahari, Luxor, Egypt.jpg",
+     "file": "../tainies/e17/img/b13.jpg",
+     "caption": "Ο ναός της Χατσεψούτ στο Λούξορ (σημερινή εικόνα)",
+     "creator": "Vyacheslav Argenberg",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Deir_el-Bahari,_Luxor,_Egypt.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 6,
+   "d": "2000–2010",
+   "t": "Η τελευταία δεκαετία του Μουμπάρακ",
+   "place": "Κάιρο, Αλεξάνδρεια, Δέλτα",
+   "pages": "ΓΝ κεφ. 19, 21 · SA εβδ. 9",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Δέλτα",
+     31.0,
+     30.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Egypt-2B-004 - Cairo at Night (2216557315).jpg",
+     "caption": "Το Κάιρο τη νύχτα, 2004",
+     "creator": "Dennis G. Jarvis",
+     "license": "CC BY-SA 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Egypt-2B-004_-_Cairo_at_Night_%282216557315%29.jpg",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 6,
+   "d": "2010–2011",
+   "t": "Ταχρίρ, Ιανουάριος–Φεβρουάριος 2011",
+   "place": "Τυνησία → Κάιρο (Ταχρίρ), Αλεξάνδρεια, Σουέζ",
+   "pages": "ΧΡ 399, 559",
+   "regs": [
+    "pol"
+   ],
+   "cc": [
+    818,
+    788
+   ],
+   "pts": [
+    [
+     "Σίντι Μπουζίντ",
+     9.48,
+     35.04
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Σουέζ",
+     32.55,
+     29.97
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tahrir Square during 8 February 2011.jpg",
+     "file": "../tainies/e18/img/b20.jpg",
+     "caption": "Η πλατεία Ταχρίρ, 08/02/2011",
+     "creator": "Mona",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg"
+    },
+    {
+     "commons": "Tahrir Square - February 9, 2011.png",
+     "file": "../tainies/e18/img/b20_2.png",
+     "caption": "Η πλατεία Ταχρίρ, 09/02/2011",
+     "creator": "Jonathan Rashad",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_-_February_9,_2011.png"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b20a.mp4",
+     "caption": "Διαδηλωτές σε γέφυρα του Κάιρου, Ιανουάριος 2011",
+     "creator": "Al Jazeera",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "../tainies/e18/video/arx_e18_b20b.mp4",
+     "caption": "Διαδηλωτές στην πλατεία Ταχρίρ, 30/01/2011",
+     "creator": "Ramy Raoof",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 6,
+   "d": "2012–2014",
+   "t": "Ο Μόρσι και το πραξικόπημα του 2013",
+   "place": "Κάιρο, Σινά",
+   "pages": "ΧΡ 560–562 · SA εβδ. 9",
+   "regs": [
+    "pol",
+    "thr"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Σινά",
+     33.8,
+     29.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mohamed Morsi.jpg",
+     "file": "../tainies/e18/img/b26.jpg",
+     "caption": "Ο Μοχάμεντ Μόρσι",
+     "creator": "Cybaaudi",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Morsi.jpg"
+    },
+    {
+     "commons": "Anti-Morsi protests June 2013 in Egypt.jpg",
+     "file": "../tainies/e18/img/b29.jpg",
+     "caption": "Διαδηλώσεις κατά του Μόρσι, Ιούνιος 2013",
+     "creator": "Muhammad Mansour",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Anti-Morsi_protests_June_2013_in_Egypt.jpg"
+    },
+    {
+     "commons": "Abdul Fatah Khalil Al-Sisi 2013-03-03.jpg",
+     "file": "../tainies/e18/img/b29_2.jpg",
+     "caption": "Ο στρατηγός Αμπντέλ Φατάχ αλ-Σίσι, 03/03/2013",
+     "creator": "Original: U.S. Department of State. Derivative work: Krassotkin .",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdul_Fatah_Khalil_Al-Sisi_2013-03-03.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b29a.mp4",
+     "caption": "Διαδηλωτές κατά του Μόρσι στο Κάιρο, 2013",
+     "creator": "Democracy Now",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "P. J. Vatikiotis, The Modern History of Egypt, Praeger, 1969 (1η έκδ.)",
+  "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010",
+  "A. Hourani, A History of the Arab Peoples, 2η έκδ., Belknap/Harvard, 2003",
+  "Δ. Χουρχούλης, Μέση Ανατολή και Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος, 2026 (CC BY-NC-SA 4.0)",
+  "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University), εβδομάδες 1–9",
+  "UCLA Encyclopedia of Egyptology: Chronology · D. Klotz, Persian Period (2015) · G. Ruffini, Late Antiquity (2018)"
+ ]
+}
