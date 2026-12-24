@@ -22,8 +22,8 @@ import asyncio, hashlib, json, os, sys, time
 
 VOICE = "el-GR-NestorasNeural"
 RATE = "+0%"          # ταχύτητα σύνθεσης· η σελίδα έχει και δικό της ρυθμιστή
-PARALLEL = 4          # πόσες προτάσεις ζητούνται ταυτόχρονα
-RETRIES = 4
+PARALLEL = 2          # πόσες προτάσεις ζητούνται ταυτόχρονα (λίγες, για να μη μας κόβει η υπηρεσία)
+RETRIES = 8
 
 try:
     import edge_tts
@@ -80,7 +80,7 @@ async def tts(text: str) -> bytes:
             last = RuntimeError("κενός ήχος")
         except Exception as e:  # δίκτυο κ.λπ.
             last = e
-        await asyncio.sleep(2 + 3 * k)
+        await asyncio.sleep(min(90, 3 * 2 ** k))  # 3, 6, 12, 24, 48, 90… δευτ.
     raise RuntimeError(f"Αποτυχία σύνθεσης μετά από {RETRIES} προσπάθειες: {last}\nΚείμενο: {text[:80]}…")
 
 async def build_step(sem, sents):
