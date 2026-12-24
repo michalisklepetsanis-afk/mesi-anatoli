@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="el">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ελληνοτουρκικά · Ταινία-ντοκιμαντέρ</title>
+<style>
+:root{--gold:#d9a441;--ink:#f3eee4;--dim:#b9b0a0;--bg:#0b0a09}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font-family:"Noto Sans","Segoe UI",system-ui,sans-serif;overflow:hidden}
+.serif{font-family:"Noto Serif",Georgia,"Times New Roman",serif}
+#stage{position:fixed;inset:0;overflow:hidden;background:#0a1219}
+#map{position:absolute;inset:0;width:100%;height:100%}
+.layer{position:absolute;inset:0;opacity:0;transition:opacity 1.2s ease}
+.layer.on{opacity:1}
+.layer.solid{background:#000}
+.bg{position:absolute;inset:-60px;background-size:cover;background-position:center;filter:blur(36px) brightness(.38) saturate(.8)}
+.kb{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.kb img{max-width:100%;max-height:100%;object-fit:contain;will-change:transform;transform-origin:center;box-shadow:0 10px 60px rgba(0,0,0,.6)}
+.kb video{width:100%;height:100%;object-fit:contain}
+.grain{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,rgba(0,0,0,0) 55%,rgba(0,0,0,.55) 100%)}
+.slate{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6vh 8vw;background:radial-gradient(ellipse at center,#1c1915 0%,#070605 75%)}
+.slate .k{letter-spacing:.35em;text-transform:uppercase;color:var(--gold);font-size:clamp(12px,1.4vw,18px);margin-bottom:2.2vh}
+.slate h1{font-weight:600;font-size:clamp(30px,5.2vw,76px);margin:0 0 2vh;line-height:1.1}
+.slate h2{font-weight:400;font-size:clamp(18px,2.4vw,32px);margin:0;color:var(--dim)}
+.slate .rule{width:80px;height:2px;background:var(--gold);margin:3vh auto}
+#chyron{position:fixed;top:4.5vh;left:4vw;max-width:56vw;opacity:0;transition:opacity 1s;text-shadow:0 2px 12px rgba(0,0,0,.95)}
+#chyron.on{opacity:1}
+#chyron .d{color:var(--gold);letter-spacing:.12em;font-size:clamp(12px,1.25vw,17px);text-transform:uppercase}
+#chyron .t{font-size:clamp(20px,2.4vw,34px);margin-top:.5vh;line-height:1.15}
+#chyron .p{color:var(--dim);font-size:clamp(12px,1.15vw,16px);margin-top:.6vh}
+#credit{position:fixed;right:3vw;top:4.5vh;max-width:34vw;text-align:right;font-size:clamp(10px,.95vw,13px);color:#d8d0c2;opacity:0;transition:opacity 1s;text-shadow:0 1px 8px #000}
+#credit.on{opacity:.92}
+#credit .ai{display:inline-block;margin-top:6px;padding:3px 8px;border:1px solid var(--gold);color:var(--gold);border-radius:3px;background:rgba(0,0,0,.45)}
+#legend{position:fixed;right:3vw;bottom:24vh;background:rgba(8,8,8,.72);padding:10px 13px;border-radius:6px;font-size:clamp(11px,.95vw,13px);opacity:0;transition:opacity .8s;max-width:30vw;line-height:1.55}
+#legend.on{opacity:1}
+#legend i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px;border-radius:2px}
+#legend small{display:block;color:var(--dim);margin-top:4px;line-height:1.35}
+#year{position:fixed;right:4vw;top:16vh;font-size:clamp(40px,7vw,110px);color:var(--gold);opacity:0;transition:opacity .8s;text-shadow:0 2px 20px #000;font-variant-numeric:tabular-nums}
+#year.on{opacity:.95}
+#mini{position:fixed;left:3vw;bottom:13vh;width:150px;height:168px;opacity:0;transition:opacity .8s;filter:drop-shadow(0 2px 8px rgba(0,0,0,.8))}
+#mini.on{opacity:.95}
+#subs{position:fixed;left:50%;bottom:11vh;transform:translateX(-50%);width:min(72vw,1000px);text-align:center;font-size:clamp(17px,2vw,28px);line-height:1.4;text-shadow:0 0 4px #000,0 2px 10px #000;pointer-events:none}
+#subs span{background:rgba(0,0,0,.45);padding:.15em .45em;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:4px}
+#subs.off{display:none}
+#bar{position:fixed;left:0;right:0;bottom:0;padding:10px 3vw 14px;background:linear-gradient(transparent,rgba(0,0,0,.88));display:flex;align-items:center;gap:12px;transition:opacity .6s;z-index:3}
+body.idle,body.idle #bar{cursor:none}
+body.idle #bar{opacity:0}
+#bar button{background:none;border:1px solid rgba(255,255,255,.35);color:var(--ink);border-radius:4px;padding:6px 11px;font-size:14px;cursor:pointer}
+#bar button:hover,#bar button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
+#prog{flex:1;position:relative;height:22px;cursor:pointer;min-width:120px}
+#prog .track{position:absolute;left:0;right:0;top:9px;height:4px;background:rgba(255,255,255,.2);border-radius:2px}
+#prog .fill{position:absolute;left:0;top:9px;height:4px;background:var(--gold);border-radius:2px;width:0}
+#prog .mk{position:absolute;top:3px;width:2px;height:16px;background:rgba(255,255,255,.65)}
+#prog .mk b{position:absolute;bottom:18px;left:-6px;font-size:11px;color:var(--dim);font-weight:400;white-space:nowrap}
+#bar select{max-width:15vw;background:#111;color:var(--ink);border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:4px 6px;font-size:13px}
+#vch{max-width:22vw!important}
+#time{font-variant-numeric:tabular-nums;font-size:13px;color:var(--dim);min-width:92px;text-align:right}
+#start{position:fixed;inset:0;z-index:5;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:6vh 6vw;background:radial-gradient(ellipse at center,#221d16 0%,#060504 80%)}
+#start .k{letter-spacing:.35em;color:var(--gold);font-size:14px;text-transform:uppercase}
+#start h1{font-size:clamp(30px,4.8vw,66px);margin:2vh 0 1vh;font-weight:600}
+#start p{color:var(--dim);max-width:62ch;line-height:1.55;margin:.6vh auto}
+#start .btns{display:flex;gap:16px;margin:4vh 0 2vh;flex-wrap:wrap;justify-content:center}
+#start .btns button{font-size:18px;padding:14px 26px;border-radius:6px;border:1px solid var(--gold);background:rgba(217,164,65,.12);color:var(--ink);cursor:pointer}
+#start .btns button:hover{background:var(--gold);color:#111}
+#start select{background:#111;color:var(--ink);border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:6px 8px;font-size:15px;margin-top:1vh}
+#start small{color:#8d8577;max-width:72ch;line-height:1.5;margin-top:2vh}
+#start a{color:var(--gold)}
+#credits{position:absolute;left:0;right:0;top:100%;text-align:center;padding:0 10vw}
+#credits h3{color:var(--gold);letter-spacing:.2em;text-transform:uppercase;font-size:15px;margin:6vh 0 2vh;font-weight:500}
+#credits p{margin:.7vh 0;color:var(--ink);font-size:clamp(13px,1.3vw,17px);line-height:1.45}
+#credits p.s,#credits .s{color:var(--dim);font-size:clamp(11px,1.05vw,14px)}
+#err{position:fixed;inset:0;display:none;align-items:center;justify-content:center;text-align:center;padding:10vw;color:var(--dim)}
+#homes{position:absolute;top:3vh;left:3vw;color:var(--dim);text-decoration:none;font-size:15px;padding:6px 10px;border:1px solid rgba(255,255,255,.25);border-radius:4px}
+#homes:hover,#homeb:hover{color:var(--gold);border-color:var(--gold)}
+#homeb{color:var(--ink);text-decoration:none;font-size:14px;white-space:nowrap;border:1px solid rgba(255,255,255,.35);border-radius:4px;padding:5px 10px}
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="map"></canvas></div>
+<div id="chyron"><div class="d"></div><div class="t serif"></div><div class="p"></div></div>
+<div id="credit"></div>
+<div id="legend"></div>
+<div id="year" class="serif"></div>
+<canvas id="mini" width="300" height="336"></canvas>
+<div id="subs"></div>
+<div id="bar" hidden>
+  <a id="homeb" href="../" title="Επιστροφή στην αρχική σελίδα">← Αρχική</a>
+  <button id="bPlay" title="Αναπαραγωγή / παύση (κενό)">❚❚</button>
+  <button id="bPrev" title="Προηγούμενη σκηνή (←)">⏮</button>
+  <button id="bNext" title="Επόμενη σκηνή (→)">⏭</button>
+  <div id="prog"><div class="track"></div><div class="fill"></div></div>
+  <span id="time">0:00 / 0:00</span>
+  <label title="Ταχύτητα αφήγησης" style="font-size:13px;color:var(--dim)">Ταχύτητα <select id="vrate" aria-label="Ταχύτητα αφήγησης"><option value="0.75">0,75×</option><option value="0.8">0,8×</option><option value="0.85">0,85×</option><option value="0.9">0,9×</option><option value="0.95">0,95×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label>
+  <select id="vch" aria-label="Ενότητα" title="Μετάβαση σε ενότητα"></select>
+  <select id="vreg" aria-label="Θέμα" title="Όλη η ταινία ή ένα θέμα"></select>
+  <button id="bSubs" aria-pressed="true" title="Υπότιτλοι (Υ)">Υπότιτλοι</button>
+  <button id="bFull" title="Πλήρης οθόνη (F)">⛶</button>
+</div>
+<div id="start">
+  <a id="homes" href="../">← Αρχική σελίδα</a>
+  <div class="k">Ταινία-ντοκιμαντέρ · εκτός σειράς</div>
+  <h1 class="serif" id="sTitle">Ελληνοτουρκικά</h1>
+  <p id="sSub"></p>
+  <div class="btns">
+    <button data-lvl="long">▶ Αναλυτική <span id="dLong"></span></button>
+    <button data-lvl="short">▶ Συνοπτική <span id="dShort"></span></button>
+  </div>
+  <select id="sreg" aria-label="Περιοχή ή χώρα"></select>
+  <small>Βασίζεται κυρίως στα βιβλία του Ά. Συρίγου «Ελληνοτουρκικές σχέσεις 1922–2015» (Πατάκης) και των Μ. Κούμα και Δ. Χουρχούλη «Ειδικά θέματα ελληνικής εξωτερικής πολιτικής, 1923–2014» (Κάλλιπος, 2024), και στις σελίδες του Υπουργείου Εξωτερικών (mfa.gr). Οι επίσημες θέσεις αποδίδονται ως θέσεις κάθε πλευράς. Αφήγηση: συνθετική φωνή (Νέστορας). Χάρτες από δεδομένα Natural Earth· οι θεματικοί χάρτες είναι σχηματικοί. Εικόνες και αρχειακά φιλμ από το Wikimedia Commons, με τις άδειές τους στους τίτλους τέλους.</small>
+</div>
+<div id="err"></div>
+<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js"></script>
+<script>
+"use strict";
+const $=id=>document.getElementById(id);
+const Q=new URLSearchParams(location.search);
+const FILT=Q.get("r")||"";
+let RATE=1,M,NARR,TIM=null,LVL="long",SC=[],CARDS=[],cur=-1,playing=false,sceneT0=0,pausedAt=0,subsOn=true;
+const audio=new Audio();audio.preload="auto";try{audio.preservesPitch=true}catch(e){}
+const CH_DUR=5,TITLE_DUR=6,GAP=0.6,WPS=2.3,FLY=2.6;
+const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
+const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const CLIPLEN={};
+const clipLen=cl=>cl.dur||CLIPLEN[cl.file]||8;
+
+/* ---------- δεδομένα ---------- */
+function filtName(){if(!FILT)return "";if(M.regions.some(r=>r[0]===FILT))return M.regions.find(r=>r[0]===FILT)[1];const c=M.countries.find(x=>"c"+x[0]===FILT);return c?c[1]:""}
+function inFilt(c){if(!FILT||!filtName())return true;if(FILT[0]==="c")return c.cc.includes(+FILT.slice(1));return c.regs.includes(FILT)}
+async function load(){
+  const j=u=>fetch(u).then(r=>{if(!r.ok)throw new Error(u);return r.json()});
+  [M,NARR]=await Promise.all([j("media.json"),j("narration.json")]);
+  try{const t=await j("audio/timings.json");TIM={};for(const l in t){TIM[l]={};for(const k in t[l])TIM[l][k]=Array.isArray(t[l][k])?t[l][k]:t[l][k].t}}catch(e){TIM=null}
+  CARDS=M.cards.filter(inFilt);
+  const fn=filtName();
+  $("sTitle").textContent=M.title+(fn?" · "+fn:"");
+  $("sSub").textContent=M.sub+" · "+(fn?CARDS.length+" ενότητες":M.years);
+  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0),el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
+  const opts=`<option value="">Όλη η ταινία</option><optgroup label="Θέματα">`+M.regions.map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join("")+`</optgroup>`;
+  for(const id of ["sreg","vreg"]){$(id).innerHTML=opts;$(id).value=fn?FILT:""}
+  if(!TIM)$("sSub").textContent+=" · (ο ήχος δεν έχει παραχθεί ακόμη: προβολή χωρίς αφήγηση)";
+  initMap();
+}
+const estT=s=>{let t=0;const a=[0];for(const x of s){t+=Math.max(1.2,x.split(/\s+/).length/WPS);a.push(+t.toFixed(2))}return a};
+function timOf(l,k){return TIM&&TIM[l]&&TIM[l][k]?TIM[l][k]:estT(NARR[l][k]||[])}
+function build(l){
+  const S=[{k:"title",dur:TITLE_DUR}];let ch=-1;
+  for(const c of CARDS){
+    if(c.ch!==ch){ch=c.ch;S.push({k:"chapter",dur:CH_DUR,ch:M.chapters[ch]})}
+    const tim=timOf(l,c.id);
+    S.push({k:"card",c,dur:tim[tim.length-1]+GAP,au:TIM?"audio/"+l+"/"+c.id+".mp3":null,sent:NARR[l][c.id],tim});
+  }
+  S.push({k:"credits",dur:48});
+  return S;
+}
+function retime(){let t=0;for(const s of SC){s.e0=t;s.ed=s.au?s.dur/RATE:s.dur;t+=s.ed}}
+const total=()=>SC.length?SC[SC.length-1].e0+SC[SC.length-1].ed:0;
+
+/* ---------- χάρτης ---------- */
+const COL={GB:"#b5544a",FR:"#4f74a8",DE:"#8a8a8a",BE:"#c58f3d",PT:"#5c9461",IT:"#8b6aa6",ES:"#c9b34a",IND:"#e8e0cc"};
+const COLN={GB:"Βρετανία",FR:"Γαλλία",DE:"Γερμανία",BE:"Βέλγιο",PT:"Πορτογαλία",IT:"Ιταλία",ES:"Ισπανία",IND:"Ανεξάρτητα κράτη"};
+let MAPOK=false,FEAT=[],AFR=new Set(),OWN={},VIEW={c:[27,38],s:1},TARGET=null,FLYF=null,MODE=null,HIL=new Set(),PTS=[],YEAR=null,mapVis=false,BASE=1,MINI=null;
+const cv=$("map"),cx=cv.getContext("2d");
+function fid(f){if(f.id!=null&&f.id!=="")return +f.id;return f.properties&&/Somaliland/i.test(f.properties.name)?706:null}
+async function initMap(){
+  try{
+    if(!window.d3||!window.topojson)throw 0;
+    const w=await fetch("https://cdn.jsdelivr.net/npm/world-atlas@2/countries-10m.json").then(r=>r.json());
+    FEAT=topojson.feature(w,w.objects.countries).features.filter(f=>f.properties.name!=="Antarctica");
+    [300,792,196].forEach(x=>AFR.add(x));
+    for(const f of FEAT)f._id=fid(f);
+    MAPOK=true;resize();VIEW=fitView([]);draw();drawMini(null);
+  }catch(e){MAPOK=false;cv.style.display="none"}
+}
+function resize(){const r=devicePixelRatio||1;cv.width=innerWidth*r;cv.height=innerHeight*r;BASE=Math.min(innerWidth,innerHeight);if(MAPOK)draw()}
+addEventListener("resize",resize);
+function proj(v){return d3.geoAzimuthalEqualArea().rotate([-v.c[0],-v.c[1]]).scale(BASE*v.s).translate([innerWidth*.5,innerHeight*.5]).clipAngle(150).precision(.5)}
+function fitView(pts){
+  const P=pts.length?pts.map(p=>[p[1],p[2]]):[[19.5,41.5],[44.5,39],[34.5,34.6],[22,36.5],[26,42]];
+  const c=pts.length?d3.geoCentroid({type:"MultiPoint",coordinates:P}):[29,38.5];
+  const pr=d3.geoAzimuthalEqualArea().rotate([-c[0],-c[1]]).scale(1).translate([0,0]);
+  let mx=0,my=0;for(const q of P){const [x,y]=pr(q);mx=Math.max(mx,Math.abs(x));my=Math.max(my,Math.abs(y))}
+  const W=innerWidth/BASE,H=innerHeight/BASE;
+  let s=Math.min((W*.34)/Math.max(mx,1e-3),(H*.33)/Math.max(my,1e-3));
+  s=Math.min(s,pts.length>1?40:5);s=Math.max(s,.32);
+  return {c,s};
+}
+function flyTo(v,dur){
+  const a={c:VIEW.c.slice(),s:VIEW.s},b=v,gi=d3.geoInterpolate(a.c,b.c),dist=d3.geoDistance(a.c,b.c)*180/Math.PI;
+  const hop=Math.min(.55,dist/70)+(Math.abs(Math.log(b.s/a.s))>.4?.1:0);
+  FLYF={a,b,gi,hop,t0:performance.now(),dur:dur*1000};
+}
+function stepFly(){
+  if(!FLYF)return;const f=FLYF;let e=(performance.now()-f.t0)/f.dur;if(e>=1){VIEW={c:f.b.c,s:f.b.s};FLYF=null;return}
+  e=e<.5?2*e*e:1-Math.pow(-2*e+2,2)/2;
+  const s=Math.exp(Math.log(f.a.s)*(1-e)+Math.log(f.b.s)*e)*(1-f.hop*Math.sin(Math.PI*e));
+  VIEW={c:f.gi(e),s};
+}
+function fillOf(id){
+  const afr=AFR.has(id);
+  if(!MODE||MODE.k==="th")return id===300?"#6f6858":id===792?"#5d5a52":id===196?"#6a6656":"#2b3033";
+  if(MODE.k==="c1914"){if(!afr)return "#262b2e";const o=OWN[id];return o?COL[o]:(id===732?COL.ES:"#6b6150")}
+  const y=MODE.k==="anim"?YEAR:MODE.y;
+  if(!afr)return "#262b2e";const iy=M.indep[id];
+  if(iy==null)return "#4a4a4a";
+  return iy<=y?"#c9a86a":"#55524c";
+}
+function draw(){
+  if(!MAPOK)return;const r=devicePixelRatio||1;cx.setTransform(r,0,0,r,0,0);
+  const W=innerWidth,H=innerHeight,pj=proj(VIEW),path=d3.geoPath(pj,cx);
+  const g=cx.createRadialGradient(W*.5,H*.5,0,W*.5,H*.5,Math.max(W,H)*.7);g.addColorStop(0,"#13283a");g.addColorStop(1,"#060b10");
+  cx.fillStyle=g;cx.fillRect(0,0,W,H);
+  cx.beginPath();path(d3.geoGraticule10());cx.strokeStyle="rgba(255,255,255,.05)";cx.lineWidth=1;cx.stroke();
+  if(MODE&&MODE.k==="th")drawBuffers(path,pj);
+  for(const f of FEAT){cx.beginPath();path(f);cx.fillStyle=fillOf(f._id);cx.fill();cx.strokeStyle="rgba(10,18,25,.9)";cx.lineWidth=.6;cx.stroke()}
+  if(MODE&&MODE.k==="th")drawLines(path,pj);
+  for(const f of FEAT)if(HIL.has(f._id)){cx.beginPath();path(f);cx.fillStyle="rgba(255,225,150,.16)";cx.fill();cx.strokeStyle="#f0c060";cx.lineWidth=2;cx.stroke()}
+  cx.font=`${Math.round(Math.max(13,BASE*.019))}px "Noto Sans","Segoe UI",sans-serif`;cx.textBaseline="middle";
+  const used=[];
+  for(const p of PTS){const q=pj([p[1],p[2]]);if(!q)continue;const[x,y]=q;
+    if(d3.geoDistance([p[1],p[2]],VIEW.c)>Math.PI*.8)continue;
+    cx.beginPath();cx.arc(x,y,5,0,7);cx.fillStyle="#d9a441";cx.fill();cx.lineWidth=1.6;cx.strokeStyle="#fff";cx.stroke();
+    let ty=y;while(used.some(u=>Math.abs(u[0]-x)<140&&Math.abs(u[1]-ty)<18))ty+=18;used.push([x,ty]);
+    cx.lineWidth=3.5;cx.strokeStyle="rgba(0,0,0,.85)";cx.strokeText(p[0],x+10,ty);cx.fillStyle="#fff";cx.fillText(p[0],x+10,ty)}
+}
+
+/* ---------- θεματικοί χάρτες (σχηματικοί) ---------- */
+const NMPX=()=>BASE*VIEW.s/3437.75;            /* pixels ανά ναυτικό μίλι στην τρέχουσα κλίμακα */
+const OVC={tw:"rgba(90,160,220,.55)",twT:"rgba(200,120,90,.5)",air:"rgba(240,200,90,.9)",line:"#ff9a5a",ok:"#7fd18b"};
+function featOf(id){return FEAT.find(f=>f._id===id)}
+function drawBuffers(path,pj){
+  const ov=MODE.ov||[],k=NMPX();cx.save();cx.lineJoin="round";cx.lineCap="round";
+  const buf=(id,nm,col)=>{const f=featOf(id);if(!f)return;cx.beginPath();path(f);cx.strokeStyle=col;cx.lineWidth=2*nm*k;cx.stroke()};
+  if(ov.includes("tw12")){buf(300,12,"rgba(90,160,220,.33)")}
+  if(ov.includes("tw6")||ov.includes("tw12")){buf(792,6,OVC.twT);buf(300,6,OVC.tw)}
+  if(ov.includes("air10")){const f=featOf(300);if(f){cx.beginPath();path(f);cx.setLineDash([6,5]);cx.strokeStyle=OVC.air;cx.lineWidth=1.6;
+    cx.save();cx.lineWidth=2*10*k;cx.strokeStyle="rgba(240,200,90,.16)";cx.setLineDash([]);cx.stroke();cx.restore()}}
+  cx.restore();
+}
+function lineGeo(c){return {type:"LineString",coordinates:c}}
+function drawLines(path,pj){
+  const ov=MODE.ov||[];cx.save();
+  const ln=(coords,col,w,dash,label,at)=>{cx.beginPath();path(lineGeo(coords));cx.strokeStyle=col;cx.lineWidth=w;cx.setLineDash(dash||[]);cx.stroke();cx.setLineDash([]);
+    if(label){const q=pj(at||coords[0]);if(q){cx.font=`${Math.round(Math.max(12,BASE*.016))}px "Noto Sans",sans-serif`;cx.lineWidth=3;cx.strokeStyle="rgba(0,0,0,.85)";cx.strokeText(label,q[0]+8,q[1]);cx.fillStyle=col;cx.fillText(label,q[0]+8,q[1])}}};
+  if(ov.includes("m25"))ln([[25,40.6],[25,37.5],[25,35.6]],"#ffd36a",2,[8,6],"25ος μεσημβρινός",[25,40.3]);
+  if(ov.includes("m28"))ln([[28,36.25],[28,34.4],[28,33.5]],OVC.line,2.4,[8,6],"28ος μεσημβρινός",[28,35.0]);
+  if(ov.includes("mou"))ln([[26.3199,34.2705],[26.6518,34.1522]],"#ff5a5a",4,null,"Μνημόνιο Τουρκίας–Λιβύης",[24.0,33.95]);
+  cx.restore();
+}
+function loop(){if(mapVis||FLYF){stepFly();draw()}requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+function legendFor(m){
+  const L=$("legend");if(!m){L.classList.remove("on");return}
+  if(m.k==="th"){L.innerHTML=`<b>${esc(m.title||"")}</b>`+(m.leg||[]).map(x=>`<br><i style="background:${x[0]}"></i>${esc(x[1])}`).join("")+`<small>${esc(m.note||"Σχηματική απεικόνιση πάνω σε ακτογραμμές Natural Earth· δεν είναι ναυτικός χάρτης.")}</small>`;L.classList.add("on");return}
+  if(m.k==="c1914"){L.innerHTML=`<b>Αποικιακή κατανομή, περ. 1914</b><br>`+["GB","FR","DE","BE","PT","IT","ES","IND"].map(k=>`<i style="background:${COL[k]}"></i>${COLN[k]}`).join("<br>")+`<small>Χρώματα πάνω στα σημερινά σύνορα· όπου ένα σημερινό κράτος ήταν μοιρασμένο (π.χ. Καμερούν, Σομαλία, Μαρόκο) φαίνεται μία μόνο δύναμη.</small>`}
+  else L.innerHTML=`<b>Ανεξαρτησία</b><br><i style="background:#c9a86a"></i>Ανεξάρτητα κράτη<br><i style="background:#55524c"></i>Ακόμη υπό αποικιακή ή λευκή μειονοτική κυριαρχία<small>Χρονιά της πρώτης αναγνωρισμένης ανεξαρτησίας, στα σημερινά σύνορα. Πηγή: Wikipedia, «Decolonisation of Africa».</small>`;
+  L.classList.add("on");
+}
+function showMap(c,dur){
+  if(!MAPOK)return false;
+  MODE=c.map;HIL=new Set(c.cc);PTS=c.pts;YEAR=MODE&&MODE.k==="anim"?MODE.y0:null;
+  const v=fitView(c.view||c.pts);if(!c.pts.length&&!c.view)Object.assign(v,fitView([]));
+  flyTo(v,Math.min(FLY,Math.max(1.2,dur*.4)));mapVis=true;legendFor(MODE);return true;
+}
+function hideMap(){mapVis=false;$("legend").classList.remove("on");$("year").classList.remove("on")}
+const MINIC=new Set([300,792,196,8,807,100,688,642,760,422,376,818,434,268,51,31,364,368,400,499,70,191,380]);
+function drawMini(c){
+  if(!MAPOK)return;const m=$("mini"),x=m.getContext("2d");x.setTransform(2,0,0,2,0,0);x.clearRect(0,0,150,168);
+  const pj=d3.geoAzimuthalEqualArea().rotate([-29,-38]).fitExtent([[6,6],[144,162]],{type:"MultiPoint",coordinates:[[19.5,42.5],[44.5,42],[44.5,34.5],[19.5,34.5]]}),p=d3.geoPath(pj,x);
+  for(const f of FEAT)if(MINIC.has(f._id)){x.beginPath();p(f);x.fillStyle=c&&c.cc.includes(f._id)?"rgba(217,164,65,.75)":"rgba(240,232,215,.28)";x.fill();x.strokeStyle="rgba(0,0,0,.5)";x.lineWidth=.5;x.stroke()}
+  if(c)for(const q of c.pts){const r=pj([q[1],q[2]]);if(!r||r[0]<0||r[0]>150||r[1]<0||r[1]>168)continue;x.beginPath();x.arc(r[0],r[1],3.2,0,7);x.fillStyle="#d9a441";x.fill();x.strokeStyle="#fff";x.lineWidth=1;x.stroke()}
+}
+
+/* ---------- σκηνές ---------- */
+function newLayer(html,cls){
+  const L=document.createElement("div");L.className="layer"+(cls?" "+cls:"");L.innerHTML=html;$("stage").appendChild(L);
+  requestAnimationFrame(()=>requestAnimationFrame(()=>L.classList.add("on")));
+  const old=[...$("stage").querySelectorAll(".layer")].filter(x=>x!==L);
+  if(!cls)old.forEach(o=>o.classList.remove("on"));
+  setTimeout(()=>old.forEach(o=>o.remove()),1400);
+  return L;
+}
+const PRESETS=[{f:[1.00,0,0],t:[1.16,0,0]},{f:[1.30,9,0],t:[1.30,-9,0]},{f:[1.28,0,0],t:[1.55,0,-2]},{f:[1.30,0,8],t:[1.30,0,-8]},{f:[1.30,-9,0],t:[1.30,9,0]},{f:[1.55,0,0],t:[1.10,0,0]}];
+const tf=a=>`scale(${a[0]}) translate(${a[1]}%,${a[2]}%)`;
+function slateHTML(d,t,p){return `<div class="slate"><div class="k">${esc(d)}</div><h1 class="serif">${esc(t)}</h1><div class="rule"></div><h2>${esc(p)}</h2></div>`}
+/* Πλάνα κάρτας: χάρτης → κλιπ → φωτογραφίες (αλλαγή στα όρια προτάσεων, ~7–12″) */
+function planShots(s){
+  const c=s.c,end=s.dur,sh=[];let t=0;
+  const nMedia=c.imgs.length+c.clips.length;
+  const mapD=!MAPOK?0:!nMedia?end:(c.map&&c.map.k==="anim"?Math.min(end*.6,15):Math.min(Math.max(4.5,end*.22),7));
+  if(mapD>0){sh.push({t0:0,t1:mapD,type:"map"});t=mapD}
+  for(const cl of c.clips){if(t>=end-2)break;const d=clipLen(cl)*RATE;sh.push({t0:t,t1:Math.min(end,t+d),type:"clip",cl});t+=d}
+  if(t<end-1.5){
+    if(c.imgs.length){
+      const T=(s.tim||[0]).slice(0,-1),cuts=[t];let last=t;
+      const split=(a,b)=>{const n=Math.ceil((b-a)/11);for(let k=1;k<n;k++)cuts.push(a+k*(b-a)/n)};
+      for(const st of T){if(st<=t+.5)continue;if(st-last>=7){if(st-last>14)split(last,st);cuts.push(st);last=st}}
+      if(end-last>14)split(last,end);cuts.sort((a,b)=>a-b);if(cuts.length>1&&end-cuts[cuts.length-1]<4)cuts.pop();
+      const seen={},order=[0,1,2,4,3,5];
+      cuts.forEach((t0,k)=>{const ii=k%c.imgs.length;seen[ii]=(seen[ii]||0)+1;const pr=seen[ii]===1?(k%2?5:0):order[(seen[ii]+ii)%order.length];
+        sh.push({t0,t1:cuts[k+1]||end,type:"still",im:c.imgs[ii],preset:pr})});
+    }else if(MAPOK)sh.push({t0:t,t1:end,type:"map"});
+    else if(sh.length)sh[sh.length-1].t1=end;
+  }
+  if(!sh.length)sh.push({t0:0,t1:end,type:"slate"});
+  return sh;
+}
+function showStill(L,src,preset,dur){
+  const box=L.querySelector(".kb");box.innerHTML="";const img=new Image();img.alt="";img.src=src;
+  img.onload=()=>{let P=PRESETS[preset%PRESETS.length];if(img.naturalHeight>img.naturalWidth*1.05&&(preset===1||preset===4))P=PRESETS[3];
+    img.style.transform=tf(P.f);img.animate([{transform:tf(P.f)},{transform:tf(P.t)}],{duration:Math.max(1,dur)*1000,easing:"ease-in-out",fill:"forwards"});
+    if(!playing)document.getAnimations().forEach(a=>a.pause())};
+  img.onerror=()=>{box.innerHTML=slateHTML(L.dataset.d,L.dataset.t,L.dataset.p)};
+  box.appendChild(img);
+}
+function setChyron(c){
+  if(c){const h=$("chyron");h.querySelector(".d").textContent=c.d;h.querySelector(".t").textContent=c.t;h.querySelector(".p").textContent=c.place;h.classList.add("on")}
+  else $("chyron").classList.remove("on");
+}
+function setCredit(im,clip){
+  const el=$("credit");
+  if(clip){el.innerHTML=`${esc(clip.caption)}<br>${clip.src!=null||clip.arx?esc(clip.creator)+" · "+esc(clip.license)+" · Wikimedia Commons<br>":""}<span class="ai">${esc(clip.note)}</span>`;el.classList.add("on")}
+  else if(im){el.innerHTML=`${esc(im.caption)}<br>${esc(im.creator)} · ${esc(im.license)} · Wikimedia Commons`;el.classList.add("on")}
+  else if(im===0){el.innerHTML=`Χάρτης: Natural Earth (κοινό κτήμα) · σημερινά σύνορα`;el.classList.add("on")}
+  else el.classList.remove("on");
+}
+function showShot(s,k,t){
+  const sh=s.shots[k],c=s.c;s.shotK=k;
+  $("year").classList.toggle("on",sh.type==="map"&&!!(c.map&&c.map.k==="anim"));
+  if(sh.type==="map"){newLayer("");if(!mapVis||k===0)showMap(c,sh.t1-sh.t0);setCredit(0);$("mini").classList.remove("on");return}
+  hideMap();$("mini").classList.toggle("on",MAPOK);
+  if(sh.type==="slate"){newLayer(slateHTML(c.d,c.t,c.place),"solid");setCredit(null);return}
+  if(sh.type==="clip"){
+    const bgim=sh.cl.src!=null?c.imgs[sh.cl.src]:null;
+    const L=newLayer(`${bgim?`<div class="bg" style="background-image:url('${bgim.file}')"></div>`:""}<div class="kb"></div><div class="grain"></div>`,"solid");
+    const v=document.createElement("video");v.muted=true;v.playsInline=true;v.src=sh.cl.file;v.playbackRate=1;L.querySelector(".kb").appendChild(v);
+    if(playing)v.play().catch(()=>{});setCredit(null,sh.cl);return}
+  const L=newLayer(`<div class="bg" style="background-image:url('${sh.im.file}')"></div><div class="kb"></div><div class="grain"></div>`,"solid");
+  L.dataset.d=c.d;L.dataset.t=c.t;L.dataset.p=c.place;
+  showStill(L,sh.im.file,sh.preset,(sh.t1-t)/RATE+1.3);setCredit(sh.im);
+}
+function render(i){
+  const s=SC[i];$("subs").innerHTML="";setCredit(null);hideMap();$("mini").classList.remove("on");$("year").classList.remove("on");
+  setChyron(s.k==="card"?s.c:null);
+  const fn=filtName();
+  if(s.k==="title"){newLayer(`<div class="slate"><div class="k">Ταινία-ντοκιμαντέρ${fn?" · "+esc(fn):""}</div><h1 class="serif">${esc(M.title)}</h1><div class="rule"></div><h2>${esc(M.sub)}</h2></div>`,"solid");return}
+  if(s.k==="chapter"){newLayer(`<div class="slate"><div class="k">${s.ch.n==="Πρόλογος"?"Πρόλογος":"Κεφάλαιο "+esc(s.ch.n)}</div><h1 class="serif">${esc(s.ch.t)}</h1>${s.ch.r?`<div class="rule"></div><h2>${esc(s.ch.r)}</h2>`:""}</div>`,"solid");return}
+  if(s.k==="credits"){const L=newLayer(`<div class="slate" style="justify-content:flex-start;padding:0"><div id="credits">${creditsHTML()}</div></div>`,"solid");const cr=L.querySelector("#credits");
+    setTimeout(()=>{const h=cr.scrollHeight+innerHeight;cr.animate([{transform:"translateY(0)"},{transform:`translateY(${-h}px)`}],{duration:(s.dur-1)*1000,easing:"linear",fill:"forwards"})},50);return}
+  s.shots=planShots(s);s.shotK=-1;drawMini(s.c);
+}
+function creditsHTML(){
+  let h=`<h3>Ταινία-ντοκιμαντέρ</h3><p class="serif" style="font-size:clamp(20px,2.4vw,32px)">${esc(M.title)}${filtName()?" · "+esc(filtName()):""}</p><p class="s">${esc(M.sub)}</p>`;
+  h+=`<h3>Πηγές</h3>`+M.sources.map(x=>`<p>${esc(x)}</p>`).join("");
+  const ims=[...new Map(CARDS.flatMap(c=>c.imgs).map(im=>[im.commons,im])).values()];
+  h+=`<h3>Εικόνες (Wikimedia Commons)</h3>`+ims.map(im=>`<p>${esc(im.caption)}<br><span class="s">${esc(im.creator)} · ${esc(im.license)} · ${esc(im.commons)}</span></p>`).join("");
+  const ax=M.cards.flatMap(c=>c.clips).filter(x=>x.arx);
+  if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${esc(x.creator)} · ${esc(x.license)}</span></p>`).join("");
+  if(M.cards.some(c=>c.clips.some(x=>!x.arx)))h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη, από εικόνες εποχής· δεν είναι αρχειακό φιλμ.</p>`;
+  h+=`<h3>Χάρτες</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · ισεμβαδική αζιμουθιακή προβολή</p><p class="s">Οι θεματικοί χάρτες (χωρικά ύδατα, εναέριος χώρος, μεσημβρινοί, μνημόνιο Τουρκίας–Λιβύης) είναι σχηματικοί, «βάσει στοιχείων ΥΠΕΞ» και των κειμένων που κατατέθηκαν στον ΟΗΕ· δεν είναι ναυτικοί χάρτες.</p>`;
+  h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Η αφήγηση φτάνει ως το 2024. Οι θέσεις των δύο κυβερνήσεων αποδίδονται όπως τις διατυπώνουν οι ίδιες ή οι πηγές.</p>`;
+  return h;
+}
+
+/* ---------- αναπαραγωγή ---------- */
+function subsAt(s,t){if(!s.sent||!s.tim)return "";let k=0;for(let j=0;j<s.sent.length;j++)if(t>=s.tim[j]-0.05)k=j;return s.sent[k]||""}
+let lastSub="";
+function sceneTime(s){return s.au?Math.max(0,audio.currentTime):(playing?(performance.now()-sceneT0)/1000*(s.k==="card"?RATE:1):pausedAt)}
+function tick(){
+  if(cur>=0){
+    const s=SC[cur],t=sceneTime(s);
+    const sub=s.k==="card"?subsAt(s,t):"";
+    if(sub!==lastSub){lastSub=sub;$("subs").innerHTML=sub?`<span>${esc(sub)}</span>`:""}
+    const g=s.e0+Math.min(s.au||s.k==="card"?t/RATE:t,s.ed);
+    $("prog").querySelector(".fill").style.width=(100*g/total())+"%";$("time").textContent=fmt(g)+" / "+fmt(total());
+    if(s.k==="card"&&s.shots){let k=0;for(let j=0;j<s.shots.length;j++)if(t>=s.shots[j].t0)k=j;if(k!==s.shotK)showShot(s,k,t);
+      const sh=s.shots[s.shotK];if(sh&&sh.type==="map"&&s.c.map&&s.c.map.k==="anim"){const m=s.c.map,e=Math.max(0,Math.min(1,(t-1.5)/Math.max(1,sh.t1-sh.t0-3)));YEAR=Math.round(m.y0+(m.y1-m.y0)*e);$("year").textContent=YEAR}}
+    if(playing&&!s.au&&(s.k==="card"?t>=s.dur:t>=s.dur))next();
+  }
+  requestAnimationFrame(tick);
+}
+function go(i,offset=0){
+  if(i<0)i=0;if(i>=SC.length){setPlaying(false);return}
+  cur=i;const s=SC[i];audio.pause();render(i);lastSub="\u0000";
+  {let c=-1;for(let j=0;j<=i;j++)if(SC[j].k==="card")c=j;if(c<0)for(let j=i;j<SC.length;j++)if(SC[j].k==="card"){c=j;break}if(c>=0)$("vch").value=String(c)}
+  if(s.au){audio.src=s.au;audio.currentTime=offset;audio.playbackRate=RATE;if(playing)audio.play().catch(()=>{})}
+  sceneT0=performance.now()-offset*1000/(s.k==="card"?RATE:1);pausedAt=offset;
+}
+audio.addEventListener("ended",()=>{if(playing)setTimeout(()=>{if(playing&&SC[cur].au)next()},GAP*1000)});
+audio.addEventListener("error",()=>{const s=SC[cur];if(s&&s.au){s.au=null;sceneT0=performance.now()}});
+function next(){go(cur+1)}
+function prev(){go(cur-1)}
+function setPlaying(p){
+  playing=p;$("bPlay").textContent=p?"❚❚":"▶";const s=SC[cur];if(!s)return;
+  if(s.au){p?audio.play().catch(()=>{}):audio.pause()}
+  else{const k=s.k==="card"?RATE:1;if(p)sceneT0=performance.now()-pausedAt*1000/k;else pausedAt=(performance.now()-sceneT0)/1000*k}
+  document.querySelectorAll("#stage video").forEach(v=>p?v.play().catch(()=>{}):v.pause());
+  document.getAnimations().forEach(a=>p?a.play():a.pause());
+}
+function seekFrac(f){const g=f*total();let i=SC.findIndex(s=>g<s.e0+s.ed);if(i<0)i=SC.length-1;const s=SC[i];go(i,s.k==="card"?Math.max(0,(g-s.e0)*RATE):0)}
+function marks(){
+  const P=$("prog");P.querySelectorAll(".mk").forEach(x=>x.remove());
+  SC.forEach(s=>{if(s.k==="chapter"){const m=document.createElement("div");m.className="mk";m.style.left=(100*s.e0/total())+"%";m.innerHTML=`<b>${esc(s.ch.n==="Πρόλογος"?"Πρ.":s.ch.n)}</b>`;P.appendChild(m)}});
+}
+function start(l){
+  LVL=l;SC=build(l);retime();$("start").remove();$("bar").hidden=false;marks();
+  {let h="",open=false;SC.forEach((s,j)=>{if(s.k==="chapter"){if(open)h+="</optgroup>";h+=`<optgroup label="${esc((s.ch.n==="Πρόλογος"?"":"Κεφ. ")+s.ch.n+" · "+s.ch.t)}">`;open=true}else if(s.k==="card")h+=`<option value="${j}">${s.c.n} · ${esc(s.c.t)}</option>`});if(open)h+="</optgroup>";$("vch").innerHTML=h}
+  try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
+  playing=true;go(0);
+}
+function setFilter(v){const q=new URLSearchParams(location.search);v?q.set("r",v):q.delete("r");location.search=q.toString()}
+document.querySelectorAll("#start button").forEach(b=>b.onclick=()=>start(b.dataset.lvl));
+$("sreg").onchange=e=>setFilter(e.target.value);$("vreg").onchange=e=>setFilter(e.target.value);
+$("vrate").onchange=e=>{const s=SC[cur];const t=s?sceneTime(s):0;RATE=+e.target.value;audio.playbackRate=RATE;if(SC.length){retime();marks();if(s&&s.k==="card"){if(!s.au){sceneT0=performance.now()-t*1000/RATE}s.shots=planShots(s);s.shotK=-1}}};
+$("vch").onchange=e=>{go(+e.target.value);e.target.blur()};
+$("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;$("bPrev").onclick=prev;
+$("bSubs").onclick=()=>{subsOn=!subsOn;$("subs").classList.toggle("off",!subsOn);$("bSubs").setAttribute("aria-pressed",subsOn)};
+$("bFull").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
+$("prog").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)};
+document.addEventListener("keydown",e=>{if(!SC.length||e.target.tagName==="SELECT")return;
+  if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();
+  else if(e.key==="f"||e.key==="F")$("bFull").click();else if("yYυΥ".includes(e.key))$("bSubs").click()});
+let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
+{const q=Q.get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
+requestAnimationFrame(tick);
+load().catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα της ταινίας ("+e.message+").";});
+</script>
+</body>
+</html>
