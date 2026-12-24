@@ -1,0 +1,2862 @@
+{
+ "title": "Πολιτικό Ισλάμ",
+ "sub": "Πίστη και εξουσία",
+ "years": "622 – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Πίστη και εξουσία πριν από το πολιτικό Ισλάμ",
+   "r": "622–1924",
+   "hl": [
+    0,
+    1
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Οι Αδελφοί και οι θεωρητικοί",
+   "r": "1928–1970",
+   "hl": [
+    2
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Η άνοδος",
+   "r": "1967–1979",
+   "hl": [
+    3,
+    4
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Η εξάπλωση",
+   "r": "1979–1992",
+   "hl": [
+    5
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Βία και κάμψη",
+   "r": "1992–2001",
+   "hl": [
+    6
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Μετά την 11η Σεπτεμβρίου",
+   "r": "2001–2011",
+   "hl": [
+    7
+   ]
+  },
+  {
+   "n": "VI",
+   "t": "Αραβική Άνοιξη και χαλιφάτο",
+   "r": "2011–2019",
+   "hl": [
+    8,
+    9
+   ]
+  },
+  {
+   "n": "VII",
+   "t": "Από το 2019 στο 2026",
+   "r": "2019–2026",
+   "hl": [
+    10,
+    11
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Πίστη και εξουσία",
+   "r": "622–2026",
+   "hl": [
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "pro",
+   "Πρόδρομοι"
+  ],
+  [
+   "sun",
+   "Σουνιτικά κινήματα"
+  ],
+  [
+   "shi",
+   "Σιιτικό Ισλάμ"
+  ],
+  [
+   "jih",
+   "Τζιχαντισμός"
+  ],
+  [
+   "sta",
+   "Κράτη και καθεστώτα"
+  ],
+  [
+   "ele",
+   "Κόμματα και εκλογές"
+  ],
+  [
+   "eur",
+   "Ευρώπη"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "622–632",
+   "t": "Μεδίνα, 622: ο Προφήτης και η κοινότητα",
+   "place": "Μέκκα, Μεδίνα",
+   "pages": "GD · HOU",
+   "regs": [
+    "pro"
+   ],
+   "cc": [
+    682
+   ],
+   "pts": [
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Medina Grab des Propheten.JPG",
+     "caption": "Το τέμενος του Προφήτη στη Μεδίνα, χαλκογραφία του 19ου αιώνα",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "χαλκογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Medina_Grab_des_Propheten.JPG",
+     "file": "img/s01_1.jpg"
+    },
+    {
+     "commons": "Edited Khalili Collection Hajj and Arts of Pilgrimage arc.pp 0211.04 The Kaaba photo by M Sadiq Bey ca. 1880-ccbysa3.0.jpg",
+     "caption": "Η Καάμπα στη Μέκκα, φωτογραφία του Μοχάμαντ Σαντίκ μπέη, περ. 1880",
+     "creator": "Muhammad Sadiq Bey · Khalili Collections",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Edited_Khalili_Collection_Hajj_and_Arts_of_Pilgrimage_arc.pp_0211.04_The_Kaaba_photo_by_M_Sadiq_Bey_ca._1880-ccbysa3.0.jpg",
+     "file": "img/s01_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "632–1500",
+   "t": "Χαλίφες, σουλτάνοι και ουλεμάδες",
+   "place": "Μεδίνα, Δαμασκός, Βαγδάτη, Κάιρο, Κωνσταντινούπολη",
+   "pages": "GD · HOU",
+   "regs": [
+    "pro",
+    "sta"
+   ],
+   "cc": [
+    682,
+    760,
+    368,
+    818,
+    792
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Umayyad Mosque.jpg",
+     "caption": "Το τέμενος των Ομεϋαδών στη Δαμασκό",
+     "creator": "Arabist",
+     "license": "CC BY 2.5",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque.jpg",
+     "file": "../iran/img/s32_1.jpg"
+    },
+    {
+     "commons": "Mosque-Madrassa of Sultan Hassan.jpg",
+     "caption": "Το τζαμί-μεντρεσές του σουλτάνου Χασάν, 14ος αι.",
+     "creator": "Mohammed Moussa",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosque-Madrassa_of_Sultan_Hassan.jpg",
+     "file": "../aigyptos/img/s06_1.jpg"
+    },
+    {
+     "commons": "Cairo- Caliphal tombs near Cairo. General view, No. 14 (SM stf543).png",
+     "caption": "Οι «τάφοι των χαλιφών» έξω από το Κάιρο, περ. 1860–1870",
+     "creator": "Wilhelm Hammerschmidt",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo-_Caliphal_tombs_near_Cairo._General_view%2C_No._14_%28SM_stf543%29.png",
+     "file": "../aigyptos/img/s07_1.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "1744–1818",
+   "t": "Ο ουαχαμπισμός: ο λόγιος και ο εμίρης",
+   "place": "Νάτζντ, Ντιρίγια, Ριάντ, Μέκκα, Μεδίνα",
+   "pages": "KEP κεφ. 3 · GD",
+   "regs": [
+    "pro",
+    "sun",
+    "sta"
+   ],
+   "cc": [
+    682
+   ],
+   "pts": [
+    [
+     "Νάτζντ",
+     45.0,
+     25.0
+    ],
+    [
+     "Ντιρίγια",
+     46.57,
+     24.73
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "18ος αιώνας: το πρώτο σαουδικό κράτος (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        46.57,
+        24.73
+       ],
+       [
+        45.0,
+        25.5
+       ],
+       [
+        43.5,
+        26.3
+       ]
+      ],
+      "#7fbf7a",
+      "Από τη Ντιρίγια προς την κεντρική Αραβία"
+     ],
+     [
+      [
+       [
+        46.0,
+        24.0
+       ],
+       [
+        43.0,
+        22.5
+       ],
+       [
+        39.83,
+        21.42
+       ]
+      ],
+      "#7fbf7a",
+      "Προς τη Μέκκα και τη Μεδίνα, αρχές 19ου αι."
+     ],
+     [
+      [
+       [
+        31.24,
+        30.04
+       ],
+       [
+        35.0,
+        26.0
+       ],
+       [
+        39.61,
+        24.47
+       ]
+      ],
+      "#e07a6a",
+      "Αιγυπτιακή εκστρατεία για λογαριασμό των Οθωμανών, ως το 1818"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fbf7a",
+      "Σαουδικό κράτος"
+     ],
+     [
+      "#e07a6a",
+      "Οθωμανοί–Αίγυπτος"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (KEP κεφ. 3· GD). Δεν δείχνουν σύνορα."
+   },
+   "imgs": [
+    {
+     "commons": "At-Turaif District in ad-Dir'iyah (8).jpg",
+     "caption": "Η συνοικία Ατ-Τουράιφ στη Ντιρίγια, έδρα του πρώτου σαουδικού κράτους",
+     "creator": "Radosław Botev",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:At-Turaif_District_in_ad-Dir%27iyah_%288%29.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "King Abdulaziz ibn Abdul Rahman.jpg",
+     "file": "../tainies/e12/img/b02.jpg",
+     "caption": "Ο Αμπντουλαζίζ Ιμπν Σαούντ",
+     "creator": "Robert Yarnall Richie",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Abdulaziz_ibn_Abdul_Rahman.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 0,
+   "d": "1870–1935",
+   "t": "Οι μεταρρυθμιστές: Αφγανί, Αμπντού, Ρίντα",
+   "place": "Κάιρο, Κωνσταντινούπολη, Παρίσι, Βηρυτός",
+   "pages": "HOU · GD",
+   "regs": [
+    "pro",
+    "sun"
+   ],
+   "cc": [
+    818,
+    792,
+    250,
+    422,
+    826
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Al afghani.jpg",
+     "caption": "Ο Τζαμάλ αλ-Ντιν αλ-Αφγανί, 1883",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Al_afghani.jpg",
+     "file": "img/s04_1.jpg"
+    },
+    {
+     "commons": "Muhammad Abduh.jpg",
+     "file": "../tainies/e10/img/b17.jpg",
+     "caption": "Ο Μωχάμεντ Αμπντούχ, πριν το 1905",
+     "creator": "Ανώνυμη φωτογραφία",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Muhammad_Abduh.jpg"
+    },
+    {
+     "commons": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+     "caption": "Το τζαμί και το πανεπιστήμιο αλ-Αζχάρ",
+     "creator": "Daniel Mayer",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+     "file": "../aigyptos/img/s05_3.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e10/video/e10_b02_1.mp4",
+     "caption": "Στην όχθη του Νείλου στο Μπουλάκ του Καΐρου, 1890",
+     "creator": "Photoglob Co. · Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom του 1890 · όχι αρχειακό φιλμ",
+     "dur": 5.8
+    }
+   ]
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 0,
+   "d": "1918–1924",
+   "t": "1924: το τέλος του χαλιφάτου",
+   "place": "Άγκυρα, Κωνσταντινούπολη, Μέκκα, Κάιρο, Δελχί",
+   "pages": "GD · RAND",
+   "regs": [
+    "pro",
+    "sta"
+   ],
+   "cc": [
+    792,
+    682,
+    818,
+    356
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δελχί",
+     77.21,
+     28.61
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Portrait Caliph Abdulmecid II.jpg",
+     "file": "../tainies/e11/img/b29.jpg",
+     "caption": "Ο Αμπντουλμετζίτ Β΄, ο τελευταίος χαλίφης, 1923",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Portrait_Caliph_Abdulmecid_II.jpg"
+    },
+    {
+     "commons": "Ataturk-September 20, 1928.jpg",
+     "file": "../tainies/e12/img/b01.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ διδάσκει το νέο αλφάβητο, 20/09/1928",
+     "creator": "Presidency of the Republic of Turkey",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b01a.mp4",
+     "caption": "Ο Κεμάλ διδάσκει το νέο αλφάβητο, δεκαετία 1930",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 9.0
+    }
+   ]
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 1,
+   "d": "1928–1949",
+   "t": "Χασάν αλ-Μπάνα και η Μουσουλμανική Αδελφότητα",
+   "place": "Ισμαηλία, Κάιρο, Αλεξάνδρεια, Ιερουσαλήμ",
+   "pages": "KEP κεφ. 1 · GD",
+   "regs": [
+    "sun"
+   ],
+   "cc": [
+    818,
+    275
+   ],
+   "pts": [
+    [
+     "Ισμαηλία",
+     32.27,
+     30.6
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hassan al-Banna.jpg",
+     "file": "../tainies/e12/img/b07.jpg",
+     "caption": "Ο Χασάν αλ-Μπάνα",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hassan_al-Banna.jpg"
+    },
+    {
+     "commons": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+     "caption": "Το Κάιρο και το αλ-Αζχάρ",
+     "creator": "Daniel Mayer",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+     "file": "../aigyptos/img/s05_3.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b07.mp4",
+     "caption": "Δρόμος στο φατιμιδικό Κάιρο, 1925",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1941–1979",
+   "t": "Μαουντουντί και το κράτος του Ισλάμ",
+   "place": "Λαχόρη, Δελχί, Καράτσι",
+   "pages": "KEP κεφ. 1 και 4",
+   "regs": [
+    "sun",
+    "sta"
+   ],
+   "cc": [
+    586,
+    356
+   ],
+   "pts": [
+    [
+     "Λαχόρη",
+     74.34,
+     31.55
+    ],
+    [
+     "Δελχί",
+     77.21,
+     28.61
+    ],
+    [
+     "Καράτσι",
+     67.0,
+     24.86
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Λαχόρη",
+     74.34,
+     31.55
+    ],
+    [
+     "Δελχί",
+     77.21,
+     28.61
+    ],
+    [
+     "Καράτσι",
+     67.0,
+     24.86
+    ]
+   ]
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1952–1966",
+   "t": "Νάσερ εναντίον Αδελφότητας και ο Σαγίντ Κουτμπ",
+   "place": "Κάιρο, Αλεξάνδρεια",
+   "pages": "KEP κεφ. 1",
+   "regs": [
+    "sun",
+    "sta"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Sayyid Qutb.jpg",
+     "caption": "Ο Σαγίντ Κουτμπ, 1965",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Sayyid_Qutb.jpg",
+     "file": "img/s08_1.jpg"
+    },
+    {
+     "commons": "Nasser and Naguib, 1954.jpg",
+     "file": "../tainies/e13/img/b22.jpg",
+     "caption": "Ο Νάσερ και ο Ναγκίμπ, 1954",
+     "creator": "Not credited",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser_and_Naguib,_1954.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e13/video/arx_e13_b27a.mp4",
+     "caption": "Η εθνικοποίηση της διώρυγας (Universal Newsreel), 30/07/1956",
+     "creator": "Universal Studios (Universal Newsreel)",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1963–1970",
+   "t": "Ο Χομεϊνί και η «διακυβέρνηση του νομομαθούς»",
+   "place": "Κομ, Τεχεράνη, Νατζάφ, Προύσα",
+   "pages": "KEP κεφ. 5 · ABR",
+   "regs": [
+    "shi"
+   ],
+   "cc": [
+    364,
+    368,
+    792
+   ],
+   "pts": [
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Νατζάφ",
+     44.32,
+     32.0
+    ],
+    [
+     "Προύσα",
+     29.06,
+     40.18
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ruhollah Khomeini 1964 portrait.jpg",
+     "file": "../tainies/e14/img/b11_2.jpg",
+     "caption": "Ο Ρουχολάχ Χομεϊνί, 1964",
+     "creator": "Derived from a postcard",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_1964_portrait.jpg"
+    },
+    {
+     "commons": "Ruhollah Khomeini speaking to his followers against capitulation day 1964.jpg",
+     "file": "../tainies/e14/img/b11.jpg",
+     "caption": "Ο Χομεϊνί μιλά κατά των «συνθηκολογήσεων», 1964",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ruhollah_Khomeini_speaking_to_his_followers_against_capitulation_day_1964.jpg"
+    },
+    {
+     "commons": "Imam Ali Shrine, Najaf.jpg",
+     "caption": "Το ιερό του ιμάμη Αλί στη Νατζάφ",
+     "creator": "Abdullah Fayad",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Imam_Ali_Shrine%2C_Najaf.jpg",
+     "file": "../iran/img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 2,
+   "d": "1967–1970",
+   "t": "1967: η ήττα και η κρίση του εθνικισμού",
+   "place": "Κάιρο, Δαμασκός, Αμμάν, Ιερουσαλήμ",
+   "pages": "KEP κεφ. 2 · GD",
+   "regs": [
+    "sta",
+    "sun"
+   ],
+   "cc": [
+    818,
+    760,
+    400,
+    376,
+    275
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Ιερουσαλήμ",
+     35.23,
+     31.78
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Six Day War. Israeli troops rolling into Rafa. June 1967. D326-032.jpg",
+     "file": "../tainies/e14/img/b19_2.jpg",
+     "caption": "Ισραηλινά τανκς στη Ράφα, Ιούνιος 1967",
+     "creator": "David Rubinger",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Six_Day_War._Israeli_troops_rolling_into_Rafa._June_1967._D326-032.jpg"
+    },
+    {
+     "commons": "Nasser's Funeral Procession.png",
+     "file": "../tainies/e14/img/b30.png",
+     "caption": "Η κηδεία του Νάσερ, Οκτώβριος 1970",
+     "creator": "Al Akhbar, photographer not provided.",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Nasser's_Funeral_Procession.png"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1962–1979",
+   "t": "Πετρέλαιο και «πετρο-Ισλάμ»",
+   "place": "Ριάντ, Μέκκα, Τζέντα, Κάιρο, Ραμπάτ",
+   "pages": "KEP κεφ. 3",
+   "regs": [
+    "sta",
+    "sun"
+   ],
+   "cc": [
+    682,
+    818,
+    504
+   ],
+   "pts": [
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Τζέντα",
+     39.17,
+     21.49
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "King Faisal Saudi Arabia Pakistan Islamabad banquet April 1966.jpg",
+     "file": "../tainies/e14/img/b13.jpg",
+     "caption": "Ο βασιλιάς Φαϊζάλ, Απρίλιος 1966",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:King_Faisal_Saudi_Arabia_Pakistan_Islamabad_banquet_April_1966.jpg"
+    },
+    {
+     "commons": "GASOLINE SHORTAGE - NARA - 548053.jpg",
+     "file": "../tainies/e15/img/b06.jpg",
+     "caption": "Έλλειψη βενζίνης στις ΗΠΑ, 1973–74",
+     "creator": "David Falconer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:GASOLINE_SHORTAGE_-_NARA_-_548053.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1970–1981",
+   "t": "Ο Σαντάτ, οι ισλαμιστές και η δολοφονία",
+   "place": "Κάιρο, Ασιούτ, Αλεξάνδρεια",
+   "pages": "KEP κεφ. 4 · GD",
+   "regs": [
+    "sun",
+    "jih",
+    "sta"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ασιούτ",
+     31.18,
+     27.18
+    ],
+    [
+     "Αλεξάνδρεια",
+     29.92,
+     31.2
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "President Anwar Sadat.jpg",
+     "file": "../tainies/e15/img/b01.jpg",
+     "caption": "Ο πρόεδρος Ανουάρ Σαντάτ",
+     "creator": "Presidential Palace Photographer",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:President_Anwar_Sadat.jpg"
+    },
+    {
+     "commons": "Sadat knesset 1977.jpg",
+     "file": "../tainies/e15/img/b18.jpg",
+     "caption": "Ο Σαντάτ στην Κνέσετ, 20/11/1977",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sadat_knesset_1977.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b01a.mp4",
+     "caption": "Ο πρόεδρος Ανουάρ Σαντάτ, δεκαετία 1970",
+     "creator": "National Archives",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1978–1979",
+   "t": "Η Ιρανική Επανάσταση",
+   "place": "Τεχεράνη, Κομ, Παρίσι, Ταμπρίζ",
+   "pages": "KEP κεφ. 5 · ABR",
+   "regs": [
+    "shi",
+    "sta"
+   ],
+   "cc": [
+    364,
+    250
+   ],
+   "pts": [
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Κομ",
+     50.88,
+     34.64
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ],
+    [
+     "Ταμπρίζ",
+     46.29,
+     38.08
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Pro-Khomeini demonstration in Mashhad - 1978.jpg",
+     "file": "../tainies/e15/img/b19.jpg",
+     "caption": "Διαδήλωση υπέρ του Χομεϊνί στη Μασχάντ, 1978",
+     "creator": "iichs.ir (unknown photographer)",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Pro-Khomeini_demonstration_in_Mashhad_-_1978.jpg"
+    },
+    {
+     "commons": "Khomeini returning.jpg",
+     "file": "../tainies/e15/img/b22.jpg",
+     "caption": "Η επιστροφή του Χομεϊνί, 01/02/1979",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Khomeini_returning.jpg"
+    },
+    {
+     "commons": "Iranian revolution in Rasht.jpg",
+     "file": "../tainies/e15/img/b19_2.jpg",
+     "caption": "Η επανάσταση στη Ραστ",
+     "creator": "Masood",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Iranian_revolution_in_Rasht.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e15/video/arx_e15_b22.mp4",
+     "caption": "Ο Χομεϊνί κατεβαίνει από το αεροπλάνο στην Τεχεράνη, 01/02/1979",
+     "creator": "emam.com",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "../tainies/e16/video/arx_e16_b02.mp4",
+     "caption": "Διαδηλωτές στην Τεχεράνη, Νοέμβριος 1979",
+     "creator": "U.S. Information Agency",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "Νοέμβριος–Δεκέμβριος 1979",
+   "t": "1979: Μέκκα και Καμπούλ",
+   "place": "Μέκκα, Ριάντ, Καμπούλ, Ισλαμαμπάντ",
+   "pages": "KEP κεφ. 5–6",
+   "regs": [
+    "sun",
+    "jih",
+    "shi"
+   ],
+   "cc": [
+    682,
+    4,
+    586,
+    364,
+    643
+   ],
+   "pts": [
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1979: τρία κέντρα του ισλαμισμού (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        48.0,
+        36.0
+       ],
+       [
+        50.0,
+        35.8
+       ],
+       [
+        51.39,
+        35.69
+       ]
+      ],
+      "#6a8fd0",
+      "Ιράν: η επανάσταση του Χομεϊνί"
+     ],
+     [
+      [
+       [
+        42.0,
+        22.0
+       ],
+       [
+        40.8,
+        21.6
+       ],
+       [
+        39.83,
+        21.42
+       ]
+      ],
+      "#7fbf7a",
+      "Σαουδική Αραβία: πετρο-Ισλάμ, Μέκκα 20/11/1979"
+     ],
+     [
+      [
+       [
+        64.0,
+        38.0
+       ],
+       [
+        67.0,
+        36.0
+       ],
+       [
+        69.18,
+        34.53
+       ]
+      ],
+      "#e07a6a",
+      "Αφγανιστάν: σοβιετική εισβολή, 12/1979"
+     ]
+    ],
+    "leg": [
+     [
+      "#6a8fd0",
+      "Ιράν"
+     ],
+     [
+      "#7fbf7a",
+      "Σαουδική Αραβία"
+     ],
+     [
+      "#e07a6a",
+      "Αφγανιστάν"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (KEP κεφ. 5–6)."
+   },
+   "imgs": [
+    {
+     "commons": "Saudi soldiers, Mecca, 1979.JPG",
+     "file": "../tainies/e16/img/b01.jpg",
+     "caption": "Σαουδάραβες στρατιώτες στη Μέκκα, 1979",
+     "creator": "Not cited.",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Saudi_soldiers,_Mecca,_1979.JPG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1979–1989",
+   "t": "Ο τζιχάντ στο Αφγανιστάν: Αζάμ και μπιν Λάντεν",
+   "place": "Πεσαβάρ, Καμπούλ, Ισλαμαμπάντ, Τζέντα",
+   "pages": "KEP κεφ. 6",
+   "regs": [
+    "jih"
+   ],
+   "cc": [
+    4,
+    586,
+    682,
+    840,
+    643
+   ],
+   "pts": [
+    [
+     "Πεσαβάρ",
+     71.57,
+     34.01
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ],
+    [
+     "Τζέντα",
+     39.17,
+     21.49
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "RIAN archive 58833 Withdrawal of Soviet troops from Afghanistan.jpg",
+     "file": "../tainies/e16/img/b22.jpg",
+     "caption": "Η αποχώρηση των σοβιετικών στρατευμάτων από το Αφγανιστάν, 1988–89",
+     "creator": "A. Solomonov / А. Соломонов",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:RIAN_archive_58833_Withdrawal_of_Soviet_troops_from_Afghanistan.jpg"
+    },
+    {
+     "commons": "Osama bin Laden portrait.jpg",
+     "file": "../tainies/e17/img/b11.jpg",
+     "caption": "Ο Οσάμα μπιν Λάντεν",
+     "creator": "Hamid Mir",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Πεσαβάρ",
+     71.57,
+     34.01
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ]
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "1977–1999",
+   "t": "Ισλαμοποίηση από τα πάνω: Πακιστάν και Σουδάν",
+   "place": "Ισλαμαμπάντ, Καράτσι, Χαρτούμ",
+   "pages": "KEP κεφ. 4 και 7",
+   "regs": [
+    "sta"
+   ],
+   "cc": [
+    586,
+    729
+   ],
+   "pts": [
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ],
+    [
+     "Καράτσι",
+     67.0,
+     24.86
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ],
+    [
+     "Καράτσι",
+     67.0,
+     24.86
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ],
+    [
+     "Ριάντ",
+     46.72,
+     24.71
+    ]
+   ]
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "1982–1993",
+   "t": "Χεζμπολάχ και Χαμάς",
+   "place": "Βηρυτός, νότιος Λίβανος, Γάζα, Τεχεράνη",
+   "pages": "KEP κεφ. 6 και 14 · BAU",
+   "regs": [
+    "shi",
+    "sun"
+   ],
+   "cc": [
+    422,
+    275,
+    376,
+    364
+   ],
+   "pts": [
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "νότιος Λίβανος",
+     35.4,
+     33.2
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Intifada in Gaza Strip, 1987 III Dan Hadani Archive.jpg",
+     "file": "../tainies/e16/img/b18.jpg",
+     "caption": "Ισραηλινοί στρατιώτες και Παλαιστίνιοι διαδηλωτές στη Γάζα, 1987",
+     "creator": "Efi Sharir",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Intifada_in_Gaza_Strip,_1987_III_Dan_Hadani_Archive.jpg"
+    },
+    {
+     "commons": "South Lebanon Security Belt 1.jpg",
+     "file": "../tainies/e16/img/b15.jpg",
+     "caption": "Η ισραηλινή «ζώνη ασφαλείας» στον νότιο Λίβανο",
+     "creator": "Bamahane / שלמה ערד",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:South_Lebanon_Security_Belt_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "1988–1992",
+   "t": "Αλγερία: η άνοδος του FIS",
+   "place": "Αλγέρι, Οράν, Κωνσταντίνη",
+   "pages": "KEP κεφ. 7",
+   "regs": [
+    "ele",
+    "sun"
+   ],
+   "cc": [
+    12
+   ],
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Οράν",
+     -0.63,
+     35.7
+    ],
+    [
+     "Κωνσταντίνη",
+     6.61,
+     36.36
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Alger - La Grande Mosqueé LCCN2004674268.jpg",
+     "file": "../tainies/e09/img/b24.jpg",
+     "caption": "Το Μεγάλο Τέμενος του Αλγερίου, 19ος αι.",
+     "creator": "Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Alger_-_La_Grande_Mosqueé_LCCN2004674268.jpg"
+    },
+    {
+     "commons": "Alger) Rue arabe LCCN2004674277.jpg",
+     "file": "../tainies/e09/img/b24_2.jpg",
+     "caption": "Αραβικός δρόμος στο Αλγέρι, 19ος αι.",
+     "creator": "Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Alger)_Rue_arabe_LCCN2004674277.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Οράν",
+     -0.63,
+     35.7
+    ],
+    [
+     "Κωνσταντίνη",
+     6.61,
+     36.36
+    ]
+   ]
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 3,
+   "d": "1989",
+   "t": "Η φετβά και η μαντίλα στην Ευρώπη",
+   "place": "Λονδίνο, Μπράντφορντ, Παρίσι, Κρεγί, Τεχεράνη",
+   "pages": "KEP κεφ. 8",
+   "regs": [
+    "eur",
+    "shi"
+   ],
+   "cc": [
+    826,
+    250,
+    364
+   ],
+   "pts": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Μπράντφορντ",
+     -1.75,
+     53.79
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ],
+    [
+     "Κρεγί",
+     2.47,
+     49.26
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Funeral of Ruhollah Khomeini, 4 June 1989 (5).jpg",
+     "file": "../tainies/e16/img/b23.jpg",
+     "caption": "Η κηδεία του Χομεϊνί, 04/06/1989",
+     "creator": "Khamenei.ir",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Funeral_of_Ruhollah_Khomeini,_4_June_1989_(5).jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Λονδίνο",
+     -0.13,
+     51.51
+    ],
+    [
+     "Μπράντφορντ",
+     -1.75,
+     53.79
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ],
+    [
+     "Κρεγί",
+     2.47,
+     49.26
+    ]
+   ]
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 4,
+   "d": "1992–2002",
+   "t": "Ο δεύτερος πόλεμος της Αλγερίας",
+   "place": "Αλγέρι, Μπλιντά, Μεντέα",
+   "pages": "KEP κεφ. 11",
+   "regs": [
+    "jih",
+    "sta"
+   ],
+   "cc": [
+    12
+   ],
+   "pts": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Μπλιντά",
+     2.83,
+     36.47
+    ],
+    [
+     "Μεντέα",
+     2.75,
+     36.26
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Alger LCCN2004674275.jpg",
+     "file": "../tainies/e09/img/b17.jpg",
+     "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
+     "creator": "Library of Congress",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Alger_LCCN2004674275.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Αλγέρι",
+     3.06,
+     36.75
+    ],
+    [
+     "Μπλιντά",
+     2.83,
+     36.47
+    ],
+    [
+     "Μεντέα",
+     2.75,
+     36.26
+    ]
+   ]
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 4,
+   "d": "1992–1997",
+   "t": "Αίγυπτος: τρομοκρατία και καταστολή",
+   "place": "Κάιρο, Ασιούτ, Λούξορ",
+   "pages": "KEP κεφ. 12",
+   "regs": [
+    "jih",
+    "sta"
+   ],
+   "cc": [
+    818
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Ασιούτ",
+     31.18,
+     27.18
+    ],
+    [
+     "Λούξορ",
+     32.64,
+     25.69
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hosni Mubarak - Official Photo.JPG",
+     "file": "../tainies/e16/img/b07.jpg",
+     "caption": "Ο Χόσνι Μουμπάρακ",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Hosni_Mubarak_-_Official_Photo.JPG"
+    },
+    {
+     "commons": "Temple of Hatshepsut, Deir el-Bahari, Luxor, Egypt.jpg",
+     "file": "../tainies/e17/img/b13.jpg",
+     "caption": "Ο ναός της Χατσεψούτ στο Λούξορ (σημερινή εικόνα)",
+     "creator": "Vyacheslav Argenberg",
+     "kind": "φωτογραφία",
+     "license": "CC BY 4.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Temple_of_Hatshepsut,_Deir_el-Bahari,_Luxor,_Egypt.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 4,
+   "d": "1994–2001",
+   "t": "Οι Ταλιμπάν",
+   "place": "Κανταχάρ, Καμπούλ, Πεσαβάρ, Ισλαμαμπάντ",
+   "pages": "KEP κεφ. 9",
+   "regs": [
+    "jih",
+    "sta"
+   ],
+   "cc": [
+    4,
+    586
+   ],
+   "pts": [
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Πεσαβάρ",
+     71.57,
+     34.01
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ],
+   "map": null,
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Πεσαβάρ",
+     71.57,
+     34.01
+    ],
+    [
+     "Ισλαμαμπάντ",
+     73.05,
+     33.68
+    ]
+   ]
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "1996–2001",
+   "t": "Η αλ-Κάιντα και η 11η Σεπτεμβρίου",
+   "place": "Κανταχάρ, Ναϊρόμπι, Νταρ ες Σαλάμ, Άντεν, Νέα Υόρκη, Ουάσιγκτον",
+   "pages": "KEP κεφ. 13 και Εισαγωγή · LIA",
+   "regs": [
+    "jih"
+   ],
+   "cc": [
+    4,
+    404,
+    834,
+    887,
+    840,
+    682
+   ],
+   "pts": [
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ],
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.79
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ],
+    [
+     "Νέα Υόρκη",
+     -74.0,
+     40.71
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Osama bin Laden portrait.jpg",
+     "file": "../tainies/e17/img/b11.jpg",
+     "caption": "Ο Οσάμα μπιν Λάντεν",
+     "creator": "Hamid Mir",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Osama_bin_Laden_portrait.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Κανταχάρ",
+     65.71,
+     31.61
+    ],
+    [
+     "Ναϊρόμπι",
+     36.82,
+     -1.29
+    ],
+    [
+     "Νταρ ες Σαλάμ",
+     39.28,
+     -6.79
+    ],
+    [
+     "Άντεν",
+     45.03,
+     12.79
+    ]
+   ]
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "1970–2001",
+   "t": "Τουρκία: από τον Ερμπακάν στο AKP",
+   "place": "Άγκυρα, Κωνσταντινούπολη, Κόνια, Καϊσέρι",
+   "pages": "KEP κεφ. 15 · RAND · ΓΩ",
+   "regs": [
+    "ele",
+    "sta"
+   ],
+   "cc": [
+    792,
+    276
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Κόνια",
+     32.49,
+     37.87
+    ],
+    [
+     "Καϊσέρι",
+     35.49,
+     38.73
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Necmettin Erbakan.jpg",
+     "file": "../tainies/e17/img/b10.jpg",
+     "caption": "Ο Νετζμεττίν Ερμπακάν",
+     "creator": "Zest at Turkish Wikipedia",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Necmettin_Erbakan.jpg"
+    },
+    {
+     "commons": "Recep Tayyip Erdoğan during a visit in Copenhagen (2002-11-26) 2.jpg",
+     "file": "../tainies/e17/img/b26.jpg",
+     "caption": "Ο Ερντογάν στην Κοπεγχάγη, 26/11/2002",
+     "creator": "No machine-readable author provided. Bertilvidet~commonswiki assumed (based on copyright claims).",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdoğan_during_a_visit_in_Copenhagen_(2002-11-26)_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "2001–2011",
+   "t": "Ο «πόλεμος κατά της τρομοκρατίας»: Αφγανιστάν και Ιράκ",
+   "place": "Καμπούλ, Βαγδάτη, Φαλούτζα, Αμπωταμπάντ",
+   "pages": "LIA · SA",
+   "regs": [
+    "jih",
+    "sta"
+   ],
+   "cc": [
+    4,
+    368,
+    586,
+    840,
+    826
+   ],
+   "pts": [
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Φαλούτζα",
+     43.78,
+     33.35
+    ],
+    [
+     "Αμπωταμπάντ",
+     73.22,
+     34.17
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Coalition Provisional Authority Administrator, Ambassador L. Paul Bremer III meets with prominent women of Iraq in Baghdad during Operation IRAQI FREEDOM to help open up communicati - DPLA - 8480c03e6be2c7e6b82f2e1fcc1b084d.jpeg",
+     "file": "../tainies/e18/img/b02.jpg",
+     "caption": "Ο Πολ Μπρέμερ με Ιρακινές στη Βαγδάτη, 2003",
+     "creator": "Department of Defense. American Forces Information Service. Defense Visual Information Center. 1994",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Coalition_Provisional_Authority_Administrator,_Ambassador_L._Paul_Bremer_III_meets_with_prominent_women_of_Iraq_in_Baghdad_during_Operation_IRAQI_FREEDOM_to_help_open_up_communicati_-_DPLA_-_8480c03e6be2c7e6b82f2e1fcc1b084d.jpeg"
+    },
+    {
+     "commons": "Obama in the Situation Room after bin Laden is killed.jpg",
+     "file": "../tainies/e18/img/b24.jpg",
+     "caption": "Ο Ομπάμα στο Situation Room, 01/05/2011",
+     "creator": "Pete Souza",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Obama_in_the_Situation_Room_after_bin_Laden_is_killed.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b24.mp4",
+     "caption": "Ο Ομπάμα ανακοινώνει τον θάνατο του Οσάμα μπιν Λάντεν, 01/05/2011",
+     "creator": "White House",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ]
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 5,
+   "d": "2002–2011",
+   "t": "Το AKP στην εξουσία και το «τουρκικό μοντέλο»",
+   "place": "Άγκυρα, Κωνσταντινούπολη, Βρυξέλλες",
+   "pages": "RAND · ΓΩ",
+   "regs": [
+    "ele"
+   ],
+   "cc": [
+    792,
+    56
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Βρυξέλλες",
+     4.35,
+     50.85
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Prodi Erdogan 2004.jpg",
+     "caption": "Ρομάνο Πρόντι και Ρετζέπ Ταγίπ Ερντογάν, 23/09/2004",
+     "creator": "Christian Lambiotte",
+     "license": "CC BY 4.0",
+     "kind": "φωτογραφία",
+     "file": "../ellinotourkika/img/s40_1.jpg",
+     "url": "https://commons.wikimedia.org/wiki/File:Prodi_Erdogan_2004.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b26.mp4",
+     "caption": "Ο Ερντογάν συναντά τον Ρομάνο Πρόντι στις Βρυξέλλες, 20/11/2002",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 5,
+   "d": "2005–2010",
+   "t": "Ισλαμιστές στις κάλπες",
+   "place": "Κάιρο, Γάζα, Βηρυτός, Βαγδάτη, Ραμπάτ",
+   "pages": "SA · BAU",
+   "regs": [
+    "ele",
+    "sun",
+    "shi"
+   ],
+   "cc": [
+    818,
+    275,
+    422,
+    368,
+    504
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2007 Gaza - 5323908000.jpg",
+     "file": "../tainies/e18/img/b14.jpg",
+     "caption": "Το λιμάνι της Γάζας, 2007",
+     "creator": "Marcin Monko",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:2007_Gaza_-_5323908000.jpg"
+    },
+    {
+     "commons": "Cedar Revolution Demonstrators.jpg",
+     "file": "../tainies/e18/img/b06.jpg",
+     "caption": "Διαδηλωτές της «Επανάστασης των Κέδρων», 2005",
+     "creator": "Elie Ghobeira",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cedar_Revolution_Demonstrators.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 6,
+   "d": "2011–2013",
+   "t": "Η Αραβική Άνοιξη: Εννάχντα και Μόρσι",
+   "place": "Τύνιδα, Κάιρο, Τρίπολη, Ραμπάτ",
+   "pages": "SA",
+   "regs": [
+    "ele",
+    "sun"
+   ],
+   "cc": [
+    788,
+    818,
+    434,
+    504
+   ],
+   "pts": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Tunisia Unrest - VOA - Tunis 14 Jan 2011 (1).jpg",
+     "file": "../tainies/e18/img/b19.jpg",
+     "caption": "Τύνιδα, 14/01/2011",
+     "creator": "VOA Photo/L. Bryant",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Tunisia_Unrest_-_VOA_-_Tunis_14_Jan_2011_(1).jpg"
+    },
+    {
+     "commons": "Tahrir Square during 8 February 2011.jpg",
+     "file": "../tainies/e18/img/b20.jpg",
+     "caption": "Η πλατεία Ταχρίρ, 08/02/2011",
+     "creator": "Mona",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Tahrir_Square_during_8_February_2011.jpg"
+    },
+    {
+     "commons": "Mohamed Morsi.jpg",
+     "file": "../tainies/e18/img/b26.jpg",
+     "caption": "Ο Μοχάμεντ Μόρσι",
+     "creator": "Cybaaudi",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mohamed_Morsi.jpg"
+    },
+    {
+     "commons": "Anti-Morsi protests June 2013 in Egypt.jpg",
+     "file": "../tainies/e18/img/b29.jpg",
+     "caption": "Διαδηλώσεις κατά του Μόρσι, Ιούνιος 2013",
+     "creator": "Muhammad Mansour",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Anti-Morsi_protests_June_2013_in_Egypt.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e18/video/arx_e18_b20b.mp4",
+     "caption": "Διαδηλωτές στην πλατεία Ταχρίρ, 30/01/2011",
+     "creator": "Ramy Raoof",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    },
+    {
+     "file": "../tainies/e18/video/arx_e18_b29a.mp4",
+     "caption": "Διαδηλωτές κατά του Μόρσι στο Κάιρο, 2013",
+     "creator": "Democracy Now",
+     "license": "CC BY 3.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 12.0
+    }
+   ],
+   "view": [
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Τρίπολη",
+     13.19,
+     32.89
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ]
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 6,
+   "d": "2014–2019",
+   "t": "Το «χαλιφάτο» του Ισλαμικού Κράτους",
+   "place": "Μοσούλη, Ράκα, Φαλούτζα, Μπαγκούζ, Σίρτη",
+   "pages": "SA · LIA",
+   "regs": [
+    "jih"
+   ],
+   "cc": [
+    368,
+    760,
+    434
+   ],
+   "pts": [
+    [
+     "Μοσούλη",
+     43.13,
+     36.34
+    ],
+    [
+     "Ράκα",
+     39.0,
+     35.95
+    ],
+    [
+     "Φαλούτζα",
+     43.78,
+     33.35
+    ],
+    [
+     "Μπαγκούζ",
+     40.94,
+     34.46
+    ],
+    [
+     "Σίρτη",
+     16.59,
+     31.2
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "2014–2019: το Ισλαμικό Κράτος (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        39.0,
+        35.95
+       ],
+       [
+        41.0,
+        36.2
+       ],
+       [
+        43.13,
+        36.34
+       ]
+      ],
+      "#e07a6a",
+      "Ράκα–Μοσούλη: ο πυρήνας του «χαλιφάτου», 2014"
+     ],
+     [
+      [
+       [
+        43.13,
+        36.34
+       ],
+       [
+        43.6,
+        34.5
+       ],
+       [
+        43.78,
+        33.35
+       ]
+      ],
+      "#e07a6a",
+      "Προς τη Φαλούτζα και τη Βαγδάτη"
+     ],
+     [
+      [
+       [
+        45.0,
+        37.5
+       ],
+       [
+        43.5,
+        36.8
+       ],
+       [
+        43.13,
+        36.34
+       ]
+      ],
+      "#6a8fd0",
+      "Αντεπίθεση: Μοσούλη, 2016–2017"
+     ],
+     [
+      [
+       [
+        38.0,
+        36.6
+       ],
+       [
+        38.8,
+        36.2
+       ],
+       [
+        39.0,
+        35.95
+       ]
+      ],
+      "#7fbf7a",
+      "Αντεπίθεση: Ράκα, 2017"
+     ]
+    ],
+    "leg": [
+     [
+      "#e07a6a",
+      "Ισλαμικό Κράτος"
+     ],
+     [
+      "#6a8fd0",
+      "Ιράκ και Κούρδοι"
+     ],
+     [
+      "#7fbf7a",
+      "Συριακές Δημοκρατικές Δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη. Δεν δείχνουν τα όρια του ελέγχου."
+   },
+   "imgs": [
+    {
+     "commons": "Mosul - Iraq.jpg",
+     "file": "../tainies/e18/img/b30.jpg",
+     "caption": "Η Μοσούλη",
+     "creator": "museebfoto",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Mosul_-_Iraq.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 6,
+   "d": "2013–2019",
+   "t": "Η Τουρκία του Ερντογάν: η στροφή",
+   "place": "Άγκυρα, Κωνσταντινούπολη, Ντόχα, Κάιρο",
+   "pages": "RAND · ΓΩ",
+   "regs": [
+    "sta",
+    "ele"
+   ],
+   "cc": [
+    792,
+    634,
+    818
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Ντόχα",
+     51.53,
+     25.29
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2013 Taksim Gezi Park protests, A tent at Taksim Gezi Park.JPG",
+     "caption": "Σκηνή διαδηλωτών στο πάρκο Γκεζί, 2013",
+     "creator": "VikiPicture",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:2013_Taksim_Gezi_Park_protests%2C_A_tent_at_Taksim_Gezi_Park.JPG",
+     "file": "../tourkia/img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 7,
+   "d": "2019–2023",
+   "t": "Οι Ταλιμπάν επιστρέφουν· οι ισλαμιστές υποχωρούν στις κάλπες",
+   "place": "Καμπούλ, Ντόχα, Τύνιδα, Ραμπάτ, Χαρτούμ",
+   "pages": "",
+   "regs": [
+    "sta",
+    "ele"
+   ],
+   "cc": [
+    4,
+    634,
+    788,
+    504,
+    729
+   ],
+   "pts": [
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Ντόχα",
+     51.53,
+     25.29
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ],
+    [
+     "Χαρτούμ",
+     32.53,
+     15.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Jasmine Revolution Avenue Bouguiba.jpg",
+     "file": "../tainies/e18/img/b19_2.jpg",
+     "caption": "Η λεωφόρος Μπουργκίμπα στην «Επανάσταση των Γιασεμιών»",
+     "creator": "cjb",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Jasmine_Revolution_Avenue_Bouguiba.jpg"
+    }
+   ],
+   "clips": [],
+   "view": [
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ],
+    [
+     "Ντόχα",
+     51.53,
+     25.29
+    ],
+    [
+     "Τύνιδα",
+     10.18,
+     36.81
+    ],
+    [
+     "Ραμπάτ",
+     -6.84,
+     34.02
+    ]
+   ]
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 7,
+   "d": "2023–2025",
+   "t": "Η Χαμάς, η 7η Οκτωβρίου και ο πόλεμος",
+   "place": "Γάζα, Ντόχα, Τεχεράνη, Βηρυτός",
+   "pages": "AP · Al Jazeera",
+   "regs": [
+    "sun",
+    "shi",
+    "jih"
+   ],
+   "cc": [
+    275,
+    376,
+    634,
+    364,
+    422
+   ],
+   "pts": [
+    [
+     "Γάζα",
+     34.47,
+     31.5
+    ],
+    [
+     "Ντόχα",
+     51.53,
+     25.29
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Gaza City.JPG",
+     "file": "../tainies/e18/img/b15.jpg",
+     "caption": "Η πόλη της Γάζας πριν από τον πόλεμο",
+     "creator": "OneArmedMan",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Gaza_City.JPG"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 7,
+   "d": "2024–2026",
+   "t": "Συρία: από την αλ-Κάιντα στο Προεδρικό Μέγαρο",
+   "place": "Ιντλίμπ, Χαλέπι, Δαμασκός, Λατάκεια",
+   "pages": "EUAA · AP · Times of Israel",
+   "regs": [
+    "sta",
+    "jih"
+   ],
+   "cc": [
+    760
+   ],
+   "pts": [
+    [
+     "Ιντλίμπ",
+     36.63,
+     35.93
+    ],
+    [
+     "Χαλέπι",
+     37.16,
+     36.2
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Λατάκεια",
+     35.78,
+     35.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ahmed al-Sharaa 2025 (cropped).jpg",
+     "caption": "Ο μεταβατικός πρόεδρος της Συρίας Αχμέντ αλ-Σαράα, 2025",
+     "creator": "Υπουργείο Εξωτερικών των ΗΠΑ",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ahmed_al-Sharaa_2025_%28cropped%29.jpg",
+     "file": "../levante/img/s37_2.jpg"
+    },
+    {
+     "commons": "Umayyad Mosque.jpg",
+     "caption": "Το τέμενος των Ομεϋαδών στη Δαμασκό",
+     "creator": "Arabist",
+     "license": "CC BY 2.5",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Umayyad_Mosque.jpg",
+     "file": "../iran/img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 7,
+   "d": "2025–2026",
+   "t": "Το 2026: απαγορεύσεις, Σαχέλ και νέοι χάρτες",
+   "place": "Κάιρο, Αμμάν, Βηρυτός, Μπαμάκο, Λίμνη Τσαντ",
+   "pages": "PBS/AP · Al Jazeera · ΟΗΕ · Washington Institute",
+   "regs": [
+    "sun",
+    "jih"
+   ],
+   "cc": [
+    818,
+    400,
+    422,
+    466,
+    562,
+    566,
+    148,
+    840
+   ],
+   "pts": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Μπαμάκο",
+     -8.0,
+     12.64
+    ],
+    [
+     "Λίμνη Τσαντ",
+     14.0,
+     13.2
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "2025–2026: απαγορεύσεις και μετακίνηση του τζιχαντισμού (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        33.5,
+        31.5
+       ],
+       [
+        32.5,
+        30.7
+       ],
+       [
+        31.24,
+        30.04
+       ]
+      ],
+      "#d9a441",
+      "Αίγυπτος: Αδελφότητα απαγορευμένη από το 2013"
+     ],
+     [
+      [
+       [
+        37.5,
+        32.5
+       ],
+       [
+        36.6,
+        32.1
+       ],
+       [
+        35.93,
+        31.95
+       ]
+      ],
+      "#d9a441",
+      "Ιορδανία: απαγόρευση, 04/2025"
+     ],
+     [
+      [
+       [
+        25.0,
+        22.0
+       ],
+       [
+        10.0,
+        16.0
+       ],
+       [
+        -2.0,
+        14.5
+       ]
+      ],
+      "#e07a6a",
+      "Ισλαμικό Κράτος και αλ-Κάιντα: προς το Σαχέλ"
+     ],
+     [
+      [
+       [
+        25.0,
+        22.0
+       ],
+       [
+        18.0,
+        16.0
+       ],
+       [
+        14.0,
+        13.2
+       ]
+      ],
+      "#e07a6a",
+      "Ισλαμικό Κράτος: Λίμνη Τσαντ"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Απαγορεύσεις της Αδελφότητας"
+     ],
+     [
+      "#e07a6a",
+      "Τζιχαντιστικές οργανώσεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΟΗΕ 02/2026· Washington Institute 06/2026). Δεν δείχνουν διαδρομές."
+   },
+   "imgs": [],
+   "clips": [],
+   "view": [
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Αμμάν",
+     35.93,
+     31.95
+    ],
+    [
+     "Βηρυτός",
+     35.5,
+     33.89
+    ],
+    [
+     "Μπαμάκο",
+     -8.0,
+     12.64
+    ],
+    [
+     "Λίμνη Τσαντ",
+     14.0,
+     13.2
+    ]
+   ]
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 8,
+   "d": "622–2026",
+   "t": "Επίλογος: πίστη και εξουσία",
+   "place": "Μεδίνα, Κάιρο, Τεχεράνη, Άγκυρα, Δαμασκός, Καμπούλ",
+   "pages": "KEP Συμπέρασμα",
+   "regs": [
+    "pro",
+    "sun",
+    "shi"
+   ],
+   "cc": [
+    682,
+    818,
+    364,
+    792,
+    760,
+    4
+   ],
+   "pts": [
+    [
+     "Μεδίνα",
+     39.61,
+     24.47
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Καμπούλ",
+     69.18,
+     34.53
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cairo - Islamic district - Al Azhar Mosque and University.JPG",
+     "caption": "Το τζαμί και το πανεπιστήμιο αλ-Αζχάρ",
+     "creator": "Daniel Mayer",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cairo_-_Islamic_district_-_Al_Azhar_Mosque_and_University.JPG",
+     "file": "../aigyptos/img/s05_3.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "G. Kepel, Jihad: The Trail of Political Islam, μτφρ. A. F. Roberts, Belknap Press of Harvard University Press, 2002",
+  "A. Rabasa & F. S. Larrabee, The Rise of Political Islam in Turkey, RAND Corporation (MG-726), 2008",
+  "Κ. Γώγος, Τουρκικό πολιτικό Ισλάμ και ισλαμιστικά δίκτυα στη Γερμανία, 2011, κεφ. 2",
+  "B. Lia, «Jihadi Strategists and Doctrinarians», στο A. Moghadam & B. Fishman (επιμ.), Self-Inflicted Wounds, Combating Terrorism Center, 2010",
+  "H. Baumgarten, «The Three Faces/Phases of Palestinian Nationalism, 1948–2005», Journal of Palestine Studies, 2005",
+  "A. Hourani, A History of the Arab Peoples · A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., 2010 · E. Abrahamian, Iran Between Two Revolutions, 1982 · A. Susser & D. Atlas (Tel Aviv University)",
+  "Κεφάλαια V–VII: ΟΗΕ (2026), Human Rights Watch, EUAA, ICCT, Washington Institute, House of Commons Library, AP, PBS, Al Jazeera, Times of Israel (2001–2026)"
+ ]
+}
