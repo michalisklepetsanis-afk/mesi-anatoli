@@ -1,0 +1,2329 @@
+{
+ "title": "Τουρκία",
+ "sub": "Από την Οθωμανική Αυτοκρατορία στη Δημοκρατία",
+ "years": "1071 – 2026",
+ "chapters": [
+  {
+   "n": "Πρόλογος",
+   "t": "Από το εμιράτο στην αυτοκρατορία",
+   "r": "1071–1774",
+   "hl": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  {
+   "n": "Ι",
+   "t": "Μεταρρύθμιση και Ανατολικό Ζήτημα",
+   "r": "1789–1908",
+   "hl": [
+    4,
+    5
+   ]
+  },
+  {
+   "n": "ΙΙ",
+   "t": "Νεότουρκοι, πόλεμος και νέο κράτος",
+   "r": "1908–1923",
+   "hl": [
+    6
+   ]
+  },
+  {
+   "n": "ΙΙΙ",
+   "t": "Η Δημοκρατία του Κεμάλ",
+   "r": "1923–1945",
+   "hl": [
+    7
+   ]
+  },
+  {
+   "n": "IV",
+   "t": "Ψυχρός Πόλεμος και στρατός",
+   "r": "1945–1983",
+   "hl": [
+    8
+   ]
+  },
+  {
+   "n": "V",
+   "t": "Από τον Οζάλ στο AKP",
+   "r": "1982–2015",
+   "hl": [
+    9,
+    10
+   ]
+  },
+  {
+   "n": "Επίλογος",
+   "t": "Από το 2016 ως σήμερα",
+   "r": "2016–2026",
+   "hl": [
+    11
+   ]
+  }
+ ],
+ "regions": [
+  [
+   "aut",
+   "Αυτοκρατορία"
+  ],
+  [
+   "stra",
+   "Κράτος και στρατός"
+  ],
+  [
+   "isl",
+   "Ισλάμ και εκκοσμίκευση"
+  ],
+  [
+   "dyn",
+   "Μεγάλες Δυνάμεις"
+  ],
+  [
+   "kurd",
+   "Κουρδικό ζήτημα"
+  ],
+  [
+   "gr",
+   "Ελλάδα και Κύπρος"
+  ]
+ ],
+ "countries": [],
+ "cards": [
+  {
+   "id": "s01",
+   "n": 1,
+   "ch": 0,
+   "d": "1071–1326",
+   "t": "Οι Τούρκοι στην Ανατολία και ο Οσμάν",
+   "place": "Μαντζικέρτ, Ικόνιο, Σέγκιουτ, Προύσα",
+   "pages": "ΓΝ κεφ. 7, 9 · ΣΤ κεφ. 3",
+   "regs": [
+    "aut"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Μαντζικέρτ",
+     42.54,
+     39.14
+    ],
+    [
+     "Ικόνιο (Κόνια)",
+     32.49,
+     37.87
+    ],
+    [
+     "Σέγκιουτ",
+     30.15,
+     40.02
+    ],
+    [
+     "Προύσα",
+     29.06,
+     40.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Osman I miniature by Nakkaş Osman.jpg",
+     "caption": "Ο Οσμάν, σε μινιατούρα του Νακκάς Οσμάν (16ος αι.)",
+     "creator": "Νακκάς Οσμάν",
+     "license": "CC BY-SA 4.0",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Osman_I_miniature_by_Nakka%C5%9F_Osman.jpg",
+     "file": "img/s01_1.jpg"
+    },
+    {
+     "commons": "Bursa Green Tomb Exterior 2018 0055.jpg",
+     "caption": "Η Προύσα, πρώτη πρωτεύουσα: το «Πράσινο Μαυσωλείο»",
+     "creator": "Dosseman",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Bursa_Green_Tomb_Exterior_2018_0055.jpg",
+     "file": "img/s01_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s02",
+   "n": 2,
+   "ch": 0,
+   "d": "1354–1413",
+   "t": "Από τα Βαλκάνια στην Άγκυρα του 1402",
+   "place": "Καλλίπολη, Αδριανούπολη, Κοσσυφοπέδιο, Άγκυρα",
+   "pages": "ΓΝ κεφ. 9",
+   "regs": [
+    "aut"
+   ],
+   "cc": [
+    792,
+    300,
+    100,
+    688
+   ],
+   "pts": [
+    [
+     "Καλλίπολη",
+     26.67,
+     40.41
+    ],
+    [
+     "Αδριανούπολη",
+     26.56,
+     41.68
+    ],
+    [
+     "Κοσσυφοπέδιο",
+     21.1,
+     42.7
+    ],
+    [
+     "Νικόπολη",
+     24.9,
+     43.7
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Turkey (Edirne) View of Old Mosque from 15th century at sunset time.jpg",
+     "caption": "Το Παλαιό Τέμενος (Εσκί Τζαμί) της Αδριανούπολης, 15ος αι.",
+     "creator": "Güldem Üstün (Flickr)",
+     "license": "CC BY 2.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkey_%28Edirne%29_View_of_Old_Mosque_from_15th_century_at_sunset_time.jpg",
+     "file": "img/s02_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s03",
+   "n": 3,
+   "ch": 0,
+   "d": "1451–1481",
+   "t": "1453: η Κωνσταντινούπολη",
+   "place": "Κωνσταντινούπολη, Μοριάς, Ότραντο",
+   "pages": "ΓΝ κεφ. 9 · ΣΤ κεφ. 3",
+   "regs": [
+    "aut",
+    "gr"
+   ],
+   "cc": [
+    792,
+    300,
+    8,
+    380
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Τραπεζούντα",
+     39.72,
+     41.0
+    ],
+    [
+     "Μοριάς",
+     22.4,
+     37.5
+    ],
+    [
+     "Ότραντο",
+     18.49,
+     40.15
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bellini, Gentile - Sultan Mehmet II.jpg",
+     "caption": "Ο Μωάμεθ Β΄, πορτρέτο του Τζεντίλε Μπελίνι, 1480",
+     "creator": "Gentile Bellini",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Bellini%2C_Gentile_-_Sultan_Mehmet_II.jpg",
+     "file": "img/s03_1.jpg"
+    },
+    {
+     "commons": "Twierdza Rumeli Istambuł RB1.jpg",
+     "caption": "Το Ρούμελι Χισάρ στον Βόσπορο",
+     "creator": "Commons (βλ. σελίδα αρχείου)",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Twierdza_Rumeli_Istambu%C5%82_RB1.jpg",
+     "file": "img/s03_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s04",
+   "n": 4,
+   "ch": 0,
+   "d": "1512–1566",
+   "t": "Σελίμ ο Α΄ και Σουλεϊμάν: Κάιρο, Μέκκα, Βιέννη",
+   "place": "Τσαλντιράν, Κάιρο, Μέκκα, Βελιγράδι, Βιέννη",
+   "pages": "ΓΝ κεφ. 9 · ΣΤ κεφ. 6",
+   "regs": [
+    "aut",
+    "isl"
+   ],
+   "cc": [
+    792,
+    364,
+    818,
+    682,
+    348,
+    40
+   ],
+   "pts": [
+    [
+     "Τσαλντιράν",
+     44.38,
+     39.06
+    ],
+    [
+     "Κάιρο",
+     31.24,
+     30.04
+    ],
+    [
+     "Μέκκα",
+     39.83,
+     21.42
+    ],
+    [
+     "Βελιγράδι",
+     20.46,
+     44.82
+    ],
+    [
+     "Βιέννη",
+     16.37,
+     48.21
+    ],
+    [
+     "Ρόδος",
+     28.23,
+     36.43
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "Οι κατακτήσεις του Σελίμ Α΄ και του Σουλεϊμάν (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        28.98,
+        41.01
+       ],
+       [
+        36,
+        40
+       ],
+       [
+        44.38,
+        39.06
+       ]
+      ],
+      "#d9a441",
+      "Τσαλντιράν, 1514"
+     ],
+     [
+      [
+       [
+        28.98,
+        41.01
+       ],
+       [
+        34,
+        36.5
+       ],
+       [
+        31.24,
+        30.04
+       ]
+      ],
+      "#d9a441",
+      "Κάιρο, 1517"
+     ],
+     [
+      [
+       [
+        28.98,
+        41.01
+       ],
+       [
+        23,
+        43.5
+       ],
+       [
+        16.37,
+        48.21
+       ]
+      ],
+      "#d9a441",
+      "Βιέννη, 1529"
+     ]
+    ],
+    "leg": [
+     [
+      "#d9a441",
+      "Οθωμανικές εκστρατείες"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΓΝ κεφ. 9). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Sultan Selim (portrait) writing a letter; Nüzhet, fol. 84b.jpg",
+     "caption": "Ο Σελίμ ο Α΄ γράφει επιστολή, μινιατούρα του 1568–1569",
+     "creator": "Άγνωστος μινιατουρίστας (1568–1569)",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Sultan_Selim_%28portrait%29_writing_a_letter%3B_N%C3%BCzhet%2C_fol._84b.jpg",
+     "file": "img/s04_1.jpg"
+    },
+    {
+     "commons": "Suleiman the Magnificent by Dell'Altissimo.jpg",
+     "caption": "Ο Σουλεϊμάν ο Μεγαλοπρεπής, του Κριστόφανο ντελ' Αλτίσιμο",
+     "creator": "Cristofano dell'Altissimo",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Suleiman_the_Magnificent_by_Dell%27Altissimo.jpg",
+     "file": "img/s04_2.jpg"
+    },
+    {
+     "commons": "Süleymaniye Mosque February 2013 04.jpg",
+     "caption": "Το Σουλεϊμανιγιέ στην Κωνσταντινούπολη",
+     "creator": "Arild Vågen",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:S%C3%BCleymaniye_Mosque_February_2013_04.jpg",
+     "file": "img/s04_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s05",
+   "n": 5,
+   "ch": 0,
+   "d": "15ος–17ος αι.",
+   "t": "Πώς κυβερνιόταν η αυτοκρατορία",
+   "place": "Κωνσταντινούπολη, Βαλκάνια",
+   "pages": "ΓΝ κεφ. 9 · ΣΤ κεφ. 3, 6",
+   "regs": [
+    "aut",
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Βαλκάνια",
+     21.0,
+     42.5
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Janissary Recruitment in the Balkans-Suleymanname.jpg",
+     "caption": "Στρατολόγηση παιδιών με το παιδομάζωμα στα Βαλκάνια, από το «Σουλεϊμανναμέ», 1558",
+     "creator": "Αλί Αμίρ Μπεγκ",
+     "license": "Κοινό κτήμα",
+     "kind": "μινιατούρα",
+     "url": "https://commons.wikimedia.org/wiki/File:Janissary_Recruitment_in_the_Balkans-Suleymanname.jpg",
+     "file": "img/s05_1.jpg"
+    },
+    {
+     "commons": "Janissary, 16th century.jpg",
+     "caption": "Γενίτσαρος, 16ος αι.",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "σχέδιο",
+     "url": "https://commons.wikimedia.org/wiki/File:Janissary%2C_16th_century.jpg",
+     "file": "img/s05_2.jpg"
+    },
+    {
+     "commons": "Gate of Salutation (Topkapi Palace).jpg",
+     "caption": "Η Πύλη του Χαιρετισμού στο Τοπκαπί",
+     "creator": "Shoakat hossain",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Gate_of_Salutation_%28Topkapi_Palace%29.jpg",
+     "file": "img/s05_3.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s06",
+   "n": 6,
+   "ch": 0,
+   "d": "1571–1774",
+   "t": "Από τη Βιέννη του 1683 στο Κιουτσούκ Καϊναρτζή",
+   "place": "Ναύπακτος, Βιέννη, Κάρλοβιτς, Κριμαία",
+   "pages": "ΓΝ κεφ. 9, 10",
+   "regs": [
+    "aut",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    40,
+    348,
+    643,
+    804
+   ],
+   "pts": [
+    [
+     "Ναύπακτος",
+     21.83,
+     38.39
+    ],
+    [
+     "Βιέννη",
+     16.37,
+     48.21
+    ],
+    [
+     "Κάρλοβιτς",
+     19.92,
+     45.2
+    ],
+    [
+     "Κριμαία",
+     34.1,
+     45.0
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Negotiation of the peace of Karlowitz.jpg",
+     "caption": "Οι διαπραγματεύσεις της ειρήνης του Κάρλοβιτς, 1699",
+     "creator": "Άγνωστος καλλιτέχνης από τις Κάτω Χώρες",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:Negotiation_of_the_peace_of_Karlowitz.jpg",
+     "file": "img/s06_1.jpg"
+    },
+    {
+     "commons": "Map of the Indian Ocean and the China Sea was engraved in 1728 by Ibrahim Müteferrika.jpg",
+     "caption": "Χάρτης τυπωμένος από το τυπογραφείο του Ιμπραήμ Μουτεφερρίκα, 1728",
+     "creator": "Ιμπραήμ Μουτεφερρίκα",
+     "license": "Κοινό κτήμα",
+     "kind": "χάρτη",
+     "url": "https://commons.wikimedia.org/wiki/File:Map_of_the_Indian_Ocean_and_the_China_Sea_was_engraved_in_1728_by_Ibrahim_M%C3%BCteferrika.jpg",
+     "file": "img/s06_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s07",
+   "n": 7,
+   "ch": 1,
+   "d": "1789–1839",
+   "t": "Σελίμ ο Γ΄, Μαχμούτ ο Β΄ και το τέλος των γενιτσάρων",
+   "place": "Κωνσταντινούπολη, Βελιγράδι, Αθήνα",
+   "pages": "ΓΝ κεφ. 11 · ΣΤ κεφ. 9 · SA εβδ. 2",
+   "regs": [
+    "aut",
+    "stra"
+   ],
+   "cc": [
+    792,
+    688,
+    300
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Βελιγράδι",
+     20.46,
+     44.82
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Joseph Warnia-Zarzecki - Sultan Selim III - Google Art Project.jpg",
+     "caption": "Ο σουλτάνος Σελίμ ο Γ΄",
+     "creator": "Joseph Warnia-Zarzecki",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Joseph_Warnia-Zarzecki_-_Sultan_Selim_III_-_Google_Art_Project.jpg",
+     "file": "img/s07_1.jpg"
+    },
+    {
+     "commons": "Athanasios Karantz(ou)las - Sultan Mahmud II - Google Art Project.jpg",
+     "caption": "Ο σουλτάνος Μαχμούτ ο Β΄",
+     "creator": "Αθανάσιος Καραντζούλας",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Athanasios_Karantz%28ou%29las_-_Sultan_Mahmud_II_-_Google_Art_Project.jpg",
+     "file": "img/s07_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s08",
+   "n": 8,
+   "ch": 1,
+   "d": "1839–1876",
+   "t": "Τανζιμάτ: Γκιουλχανέ 1839, Χάτι Χουμαγιούν 1856",
+   "place": "Κωνσταντινούπολη, Κριμαία, Παρίσι",
+   "pages": "ΓΝ κεφ. 11 · ΣΤ κεφ. 9, 12 · ΙΙΠ ενότ. 1",
+   "regs": [
+    "aut",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    643,
+    826,
+    250
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Κριμαία",
+     34.1,
+     45.0
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abdulmejid portrait.jpg",
+     "file": "../tainies/e09/img/b01.jpg",
+     "caption": "Ο σουλτάνος Αμπντουλμετζίτ, 1846",
+     "creator": "Πορτρέτο εποχής",
+     "kind": "ζωγραφική",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdulmejid_portrait.jpg"
+    },
+    {
+     "commons": "Resid pasha (cropped).jpg",
+     "caption": "Ο Μουσταφά Ρεσίτ πασάς",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Resid_pasha_%28cropped%29.jpg",
+     "file": "img/s08_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s09",
+   "n": 9,
+   "ch": 1,
+   "d": "1804–1878",
+   "t": "Το Ανατολικό Ζήτημα",
+   "place": "Βελιγράδι, Αθήνα, Βουκουρέστι, Άγιος Στέφανος, Βερολίνο",
+   "pages": "ΓΝ κεφ. 10, 12 · ΣΤ κεφ. 12 · ΘΓΙ ενότ. 1",
+   "regs": [
+    "dyn",
+    "gr"
+   ],
+   "cc": [
+    792,
+    688,
+    300,
+    642,
+    100,
+    643,
+    40,
+    826
+   ],
+   "pts": [
+    [
+     "Βελιγράδι",
+     20.46,
+     44.82
+    ],
+    [
+     "Αθήνα",
+     23.73,
+     37.98
+    ],
+    [
+     "Βουκουρέστι",
+     26.1,
+     44.43
+    ],
+    [
+     "Άγιος Στέφανος",
+     28.83,
+     40.98
+    ],
+    [
+     "Βερολίνο",
+     13.4,
+     52.52
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Congress of Berlin, 13 July 1878, by Anton von Werner.jpg",
+     "caption": "Το Συνέδριο του Βερολίνου, 13 Ιουλίου 1878, του Άντον φον Βέρνερ",
+     "creator": "Anton von Werner",
+     "license": "Κοινό κτήμα",
+     "kind": "πίνακα",
+     "url": "https://commons.wikimedia.org/wiki/File:Congress_of_Berlin%2C_13_July_1878%2C_by_Anton_von_Werner.jpg",
+     "file": "img/s09_1.jpg"
+    },
+    {
+     "commons": "Bosphorus (i.e., Bosporus), view from Kuleli, Constantinople, Turkey-LCCN2001699444.jpg",
+     "file": "../tainies/e10/img/b30_2.jpg",
+     "caption": "Ο Βόσπορος: Κανδιλλί και Ρούμελι Χισάρ, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Bosphorus_(i.e.,_Bosporus),_view_from_Kuleli,_Constantinople,_Turkey-LCCN2001699444.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s10",
+   "n": 10,
+   "ch": 1,
+   "d": "1876–1908",
+   "t": "Το Σύνταγμα του 1876 και ο Αμπντουλχαμίτ ο Β΄",
+   "place": "Κωνσταντινούπολη, Ταΐφ",
+   "pages": "ΓΝ κεφ. 12 · ΣΤ κεφ. 12 · ΙΙΠ ενότ. 2",
+   "regs": [
+    "aut",
+    "isl"
+   ],
+   "cc": [
+    792,
+    682
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Ταΐφ",
+     40.42,
+     21.27
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "A Sitting of the New Turkish Parliament at Constantinople - ILN 1877.jpg",
+     "caption": "Συνεδρίαση της πρώτης οθωμανικής βουλής, 1877 (Illustrated London News)",
+     "creator": "The Illustrated London News",
+     "license": "Κοινό κτήμα",
+     "kind": "χαρακτικό",
+     "url": "https://commons.wikimedia.org/wiki/File:A_Sitting_of_the_New_Turkish_Parliament_at_Constantinople_-_ILN_1877.jpg",
+     "file": "img/s10_1.jpg"
+    },
+    {
+     "commons": "Midhat pasha.jpg",
+     "file": "../tainies/e09/img/b27.jpg",
+     "caption": "Ο Μιντχάτ πασάς",
+     "creator": "Πορτρέτο (έκδ. 1903)",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Midhat_pasha.jpg"
+    },
+    {
+     "commons": "Abdul Hamid II 1908.jpg",
+     "file": "../tainies/e10/img/b23.jpg",
+     "caption": "Ο Αμπντουλχαμίτ Β΄, 1908",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdul_Hamid_II_1908.jpg"
+    },
+    {
+     "commons": "Kara-Keui (Galata) bridge, Constantinople, Turkey-LCCN2001699426.jpg",
+     "file": "../tainies/e10/img/b23_2.jpg",
+     "caption": "Η γέφυρα του Γαλατά στην Κωνσταντινούπολη, 1890–1900",
+     "creator": "Photoglob Co. · Library of Congress",
+     "kind": "photochrom",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Kara-Keui_(Galata)_bridge,_Constantinople,_Turkey-LCCN2001699426.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s11",
+   "n": 11,
+   "ch": 2,
+   "d": "1889–1913",
+   "t": "Η Επανάσταση των Νεοτούρκων",
+   "place": "Θεσσαλονίκη, Κωνσταντινούπολη, Παρίσι",
+   "pages": "ΓΝ κεφ. 12 · SA εβδ. 3 · ΣΤ κεφ. 12",
+   "regs": [
+    "stra"
+   ],
+   "cc": [
+    792,
+    300
+   ],
+   "pts": [
+    [
+     "Θεσσαλονίκη",
+     22.94,
+     40.64
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Παρίσι",
+     2.35,
+     48.86
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ottoman Delegation on their way to Damascus.jpg",
+     "file": "../tainies/e10/img/b22_2.jpg",
+     "caption": "Οθωμανική αντιπροσωπεία καθ’ οδόν προς τη Δαμασκό, 1908",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ottoman_Delegation_on_their_way_to_Damascus.jpg"
+    },
+    {
+     "commons": "Enver Bey (portrait) - btv1b69232854.jpg",
+     "file": "../tainies/e10/img/b29.jpg",
+     "caption": "Ο Ενβέρ, 1913",
+     "creator": "Bibliothèque nationale de France",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Enver_Bey_(portrait)_-_btv1b69232854.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s12",
+   "n": 12,
+   "ch": 2,
+   "d": "1911–1914",
+   "t": "Βαλκανικοί πόλεμοι και η είσοδος στον Α΄ Παγκόσμιο Πόλεμο",
+   "place": "Τρίπολη (Λιβύη), Μακεδονία, Στενά, Οδησσός",
+   "pages": "ΓΝ κεφ. 12, 13 · ΕΓΣ ενότ. 2 · SA εβδ. 3",
+   "regs": [
+    "dyn",
+    "stra"
+   ],
+   "cc": [
+    792,
+    380,
+    100,
+    688,
+    300,
+    643
+   ],
+   "pts": [
+    [
+     "Τρίπολη (Λιβύη)",
+     13.19,
+     32.89
+    ],
+    [
+     "Μακεδονία",
+     21.7,
+     41.3
+    ],
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Οδησσός",
+     30.72,
+     46.48
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Turkish volunteers join the army in the Balkan Wars, 1912.jpg",
+     "file": "../tainies/e10/img/b28.jpg",
+     "caption": "Τούρκοι εθελοντές στους Βαλκανικούς Πολέμους, Δεκέμβριος 1912",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_volunteers_join_the_army_in_the_Balkan_Wars,_1912.jpg"
+    },
+    {
+     "commons": "Geoben flaggenhissung.jpg",
+     "file": "../tainies/e11/img/b01.jpg",
+     "caption": "Η οθωμανική σημαία υψώνεται στο «Γκέμπεν» (Γιαβούζ), 16 Αυγούστου 1914",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Geoben_flaggenhissung.jpg"
+    },
+    {
+     "commons": "Enver pasha ww1.jpg",
+     "file": "../tainies/e11/img/b01_2.jpg",
+     "caption": "Ο Ενβέρ πασάς, 1914–1918",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Enver_pasha_ww1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e10/video/arx_e10_b31.mp4",
+     "caption": "Οθωμανική παρέλαση στη Βαγδάτη (χρωματισμένο αντίγραφο), 1912",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
+  },
+  {
+   "id": "s13",
+   "n": 13,
+   "ch": 2,
+   "d": "1915–1918",
+   "t": "Καλλίπολη, Αρμένιοι 1915, Μούδρος",
+   "place": "Δαρδανέλια, ανατολική Ανατολία, Μούδρος",
+   "pages": "ΓΝ κεφ. 13, 14 · SA εβδ. 3",
+   "regs": [
+    "stra",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    826,
+    250,
+    643
+   ],
+   "pts": [
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Ερζερούμ",
+     41.27,
+     39.9
+    ],
+    [
+     "Μούδρος",
+     25.27,
+     39.87
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Anzac Cove and HMS Bacchante 25 April 1915.jpg",
+     "caption": "Ο όρμος Ανζάκ στην Καλλίπολη, 25 Απριλίου 1915",
+     "creator": "C. E. W. Bean",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Anzac_Cove_and_HMS_Bacchante_25_April_1915.jpg",
+     "file": "img/s13_1.jpg"
+    },
+    {
+     "commons": "Mustafa Kemal during the Gallipoli Campaign.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ στην Καλλίπολη, 1915",
+     "creator": "Άγνωστος φωτογράφος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_during_the_Gallipoli_Campaign.jpg",
+     "file": "img/s13_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s14",
+   "n": 14,
+   "ch": 2,
+   "d": "1919–1923",
+   "t": "Από τη Σαμψούντα στη Λωζάνη: ο Κεμάλ",
+   "place": "Σμύρνη, Σαμψούντα, Ερζερούμ, Σεβάστεια, Άγκυρα, Λωζάνη",
+   "pages": "ΓΝ κεφ. 14 · SA εβδ. 4",
+   "regs": [
+    "stra",
+    "gr",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    300,
+    250,
+    380,
+    826,
+    756
+   ],
+   "pts": [
+    [
+     "Σμύρνη",
+     27.14,
+     38.42
+    ],
+    [
+     "Σαμψούντα",
+     36.33,
+     41.29
+    ],
+    [
+     "Ερζερούμ",
+     41.27,
+     39.9
+    ],
+    [
+     "Σεβάστεια",
+     37.02,
+     39.75
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Λωζάνη",
+     6.63,
+     46.52
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1919–1922: Ανατολία (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        27.14,
+        38.42
+       ],
+       [
+        29.5,
+        39.0
+       ],
+       [
+        31.5,
+        39.5
+       ]
+      ],
+      "#7fb3e0",
+      "Ελληνική προέλαση, 1919–1921"
+     ],
+     [
+      [
+       [
+        32.86,
+        39.93
+       ],
+       [
+        30.5,
+        38.8
+       ],
+       [
+        27.3,
+        38.45
+       ]
+      ],
+      "#d9a441",
+      "Τουρκική αντεπίθεση, 1922"
+     ]
+    ],
+    "leg": [
+     [
+      "#7fb3e0",
+      "Ελληνικός στρατός"
+     ],
+     [
+      "#d9a441",
+      "Κεμαλικές δυνάμεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (ΓΝ κεφ. 14). Δεν δείχνουν ακριβείς διαδρομές."
+   },
+   "imgs": [
+    {
+     "commons": "Mustafa Kemal Ataturk 1919 Sivas Congress.jpg",
+     "file": "../tainies/e11/img/b14_2.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ στο Συνέδριο της Σεβάστειας, 1919",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Mustafa_Kemal_Ataturk_1919_Sivas_Congress.jpg"
+    },
+    {
+     "commons": "Müşir Gazi Mustafa Kemal Paşa, Ankara, 4 Aralık 1921.png",
+     "file": "../tainies/e11/img/b28.png",
+     "caption": "Ο Μουσταφά Κεμάλ στην Άγκυρα, 4 Δεκεμβρίου 1921",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Müşir_Gazi_Mustafa_Kemal_Paşa,_Ankara,_4_Aralık_1921.png"
+    },
+    {
+     "commons": "Conférence de Lausanne sur les affaires du Proche-Orient, délégation turque 1923.jpg",
+     "file": "../tainies/e11/img/b27.jpg",
+     "caption": "Η τουρκική αντιπροσωπεία στη Διάσκεψη της Λωζάνης, 1923",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Conférence_de_Lausanne_sur_les_affaires_du_Proche-Orient,_délégation_turque_1923.jpg"
+    },
+    {
+     "commons": "VI Mehmet Vahidettin.jpg",
+     "file": "../tainies/e11/img/b26.jpg",
+     "caption": "Ο σουλτάνος Μεχμέτ ΣΤ΄ Βαχιντεντίν",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:VI_Mehmet_Vahidettin.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s15",
+   "n": 15,
+   "ch": 3,
+   "d": "1923–1924",
+   "t": "Δημοκρατία, κατάργηση του χαλιφάτου, Άγκυρα",
+   "place": "Άγκυρα, Κωνσταντινούπολη",
+   "pages": "ΓΝ κεφ. 14 · ΙΙΠ ενότ. 3 · RAND 32–34",
+   "regs": [
+    "isl",
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "TGNA circa 1920.jpg",
+     "caption": "Το κτίριο της Μεγάλης Εθνοσυνέλευσης στην Άγκυρα, περ. 1920",
+     "creator": "Library of Congress",
+     "license": "Χωρίς περιορισμούς",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:TGNA_circa_1920.jpg",
+     "file": "img/s15_1.jpg"
+    },
+    {
+     "commons": "Portrait Caliph Abdulmecid II.jpg",
+     "file": "../tainies/e11/img/b29.jpg",
+     "caption": "Ο Αμπντουλμετζίτ Β΄, ο τελευταίος χαλίφης, 1923",
+     "creator": "Φωτογραφία εποχής",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Portrait_Caliph_Abdulmecid_II.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s16",
+   "n": 16,
+   "ch": 3,
+   "d": "1925–1934",
+   "t": "Οι μεταρρυθμίσεις: νόμος, καπέλο, αλφάβητο, επώνυμα",
+   "place": "Άγκυρα, Κωνσταντινούπολη, Καστάμονου",
+   "pages": "ΓΝ κεφ. 14 · ΙΙΠ ενότ. 3",
+   "regs": [
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Καστάμονου",
+     33.78,
+     41.38
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ataturk-September 20, 1928.jpg",
+     "file": "../tainies/e12/img/b01.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ διδάσκει το νέο αλφάβητο, 20/09/1928",
+     "creator": "Presidency of the Republic of Turkey",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Ataturk-September_20,_1928.jpg"
+    },
+    {
+     "commons": "Atatürk Kastamonu 1925.jpg",
+     "caption": "Ο Μουσταφά Κεμάλ με καπέλο στην Καστάμονου, 1925",
+     "creator": "Άγνωστος φωτογράφος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Kastamonu_1925.jpg",
+     "file": "img/s16_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b01a.mp4",
+     "caption": "Ο Κεμάλ διδάσκει το νέο αλφάβητο, δεκαετία 1930",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 9.0
+    }
+   ]
+  },
+  {
+   "id": "s17",
+   "n": 17,
+   "ch": 3,
+   "d": "1925–1938",
+   "t": "Το μονοκομματικό κράτος, τα «έξι βέλη» και οι εξεγέρσεις των Κούρδων",
+   "place": "Άγκυρα, Ντιγιαρμπακίρ, Ντερσίμ",
+   "pages": "ΓΝ κεφ. 14 · RAND 33–34 · ΓΚ (NLR)",
+   "regs": [
+    "kurd",
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Ντερσίμ (Τούντζελι)",
+     39.55,
+     39.11
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ismet Inonu portrait.jpg",
+     "caption": "Ο Ισμέτ Ινονού",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ismet_Inonu_portrait.jpg",
+     "file": "img/s17_1.jpg"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e12/video/arx_e12_b01b.mp4",
+     "caption": "Πρότυπο αγρόκτημα στην Τουρκία, 1929",
+     "creator": "Τουρκική κυβέρνηση",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 5.0
+    }
+   ]
+  },
+  {
+   "id": "s18",
+   "n": 18,
+   "ch": 3,
+   "d": "1936–1945",
+   "t": "Ινονού: ουδετερότητα στον Β΄ Παγκόσμιο Πόλεμο",
+   "place": "Στενά, Αλεξανδρέττα (Χατάι), Άγκυρα",
+   "pages": "ΓΝ κεφ. 14 · RAND 34–35 · ΨΠ (Seydi)",
+   "regs": [
+    "dyn"
+   ],
+   "cc": [
+    792,
+    760,
+    250,
+    643
+   ],
+   "pts": [
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Αλεξανδρέττα (Χατάι)",
+     36.17,
+     36.59
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Turkish Army entered Alexandretta July 5, 1938.jpg",
+     "file": "../tainies/e12/img/b20_2.jpg",
+     "caption": "Ο τουρκικός στρατός μπαίνει στην Αλεξανδρέττα, 05/07/1938",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_Army_entered_Alexandretta_July_5,_1938.jpg"
+    },
+    {
+     "commons": "French-Turkish agreement, July 3, 1938.jpg",
+     "file": "../tainies/e12/img/b20.jpg",
+     "caption": "Η γαλλοτουρκική συμφωνία για την Αλεξανδρέττα, 03/07/1938",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:French-Turkish_agreement,_July_3,_1938.jpg"
+    },
+    {
+     "commons": "Lausanne - la délégation turque - Ismet Pacha - btv1b90539548.jpg",
+     "caption": "Ο Ισμέτ πασάς (Ινονού) στη Λωζάνη, 1923",
+     "creator": "Agence Meurisse",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Lausanne_-_la_d%C3%A9l%C3%A9gation_turque_-_Ismet_Pacha_-_btv1b90539548.jpg",
+     "file": "img/s18_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s19",
+   "n": 19,
+   "ch": 4,
+   "d": "1945–1952",
+   "t": "Οι σοβιετικές αξιώσεις, ο Τρούμαν και το ΝΑΤΟ",
+   "place": "Στενά, Καρς, Αρνταχάν, Ουάσιγκτον, Κορέα",
+   "pages": "ΨΠ (Dlutowski, Yılmaz, Altunışık) · ΧΡ · ΓΝ κεφ. 14",
+   "regs": [
+    "dyn"
+   ],
+   "cc": [
+    792,
+    643,
+    840,
+    410
+   ],
+   "pts": [
+    [
+     "Δαρδανέλια",
+     26.4,
+     40.2
+    ],
+    [
+     "Καρς",
+     43.1,
+     40.6
+    ],
+    [
+     "Αρνταχάν",
+     42.7,
+     41.11
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ],
+    [
+     "Κορέα",
+     127.0,
+     37.5
+    ]
+   ],
+   "map": {
+    "k": "th",
+    "ov": [],
+    "title": "1945–1946: οι σοβιετικές αξιώσεις (σχηματικά)",
+    "ln": [
+     [
+      [
+       [
+        33,
+        45.5
+       ],
+       [
+        30,
+        42.5
+       ],
+       [
+        29.05,
+        41.2
+       ]
+      ],
+      "#e07a6a",
+      "Βάσεις στα Στενά"
+     ],
+     [
+      [
+       [
+        44.8,
+        41.7
+       ],
+       [
+        43.6,
+        41.1
+       ],
+       [
+        43.1,
+        40.6
+       ]
+      ],
+      "#e07a6a",
+      "Καρς και Αρνταχάν"
+     ]
+    ],
+    "leg": [
+     [
+      "#e07a6a",
+      "Σοβιετικές αξιώσεις"
+     ]
+    ],
+    "note": "Σχηματικά βέλη (Dlutowski 1990). Δείχνουν αξιώσεις, όχι κινήσεις στρατευμάτων."
+   },
+   "imgs": [
+    {
+     "commons": "Special Message to Congress on Greece and Turkey The Truman Doctrine.jpg",
+     "caption": "Ο Τρούμαν στο Κογκρέσο για την Ελλάδα και την Τουρκία, 12/03/1947",
+     "creator": "Harry S. Truman Library & Museum",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Special_Message_to_Congress_on_Greece_and_Turkey_The_Truman_Doctrine.jpg",
+     "file": "img/s19_1.jpg"
+    },
+    {
+     "commons": "Turkish Brigade of the US 25th Infantry Division.jpg",
+     "caption": "Η Τουρκική Ταξιαρχία στην Κορέα",
+     "creator": "Άγνωστος φωτογράφος",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_Brigade_of_the_US_25th_Infantry_Division.jpg",
+     "file": "img/s19_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s20",
+   "n": 20,
+   "ch": 4,
+   "d": "1946–1960",
+   "t": "Πολυκομματισμός: ο Μεντερές και το Δημοκρατικό Κόμμα",
+   "place": "Άγκυρα, Κωνσταντινούπολη",
+   "pages": "RAND 35–37 · SA 9.4 · ΓΝ κεφ. 14 · ΨΠ (Yılmaz)",
+   "regs": [
+    "stra",
+    "isl"
+   ],
+   "cc": [
+    792,
+    840
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Adnan Menderes VI. Yasama Dönemi.jpg",
+     "file": "../tainies/e13/img/b16.jpg",
+     "caption": "Ο Αντνάν Μεντερές",
+     "creator": "Άγνωστος δημιουργός",
+     "kind": "φωτογραφία",
+     "license": "Κοινό κτήμα",
+     "url": "https://commons.wikimedia.org/wiki/File:Adnan_Menderes_VI._Yasama_Dönemi.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s21",
+   "n": 21,
+   "ch": 4,
+   "d": "1960–1965",
+   "t": "Το πραξικόπημα του 1960 και το Σύνταγμα του 1961",
+   "place": "Άγκυρα",
+   "pages": "ΓΝ κεφ. 14 · RAND 36 · SA 9.4",
+   "regs": [
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cemal Gürsel (1960).jpg",
+     "file": "../tainies/e14/img/b02.jpg",
+     "caption": "Ο στρατηγός Τζεμάλ Γκιουρσέλ, 1960",
+     "creator": "THA",
+     "kind": "φωτογραφία",
+     "license": "CC0",
+     "url": "https://commons.wikimedia.org/wiki/File:Cemal_Gürsel_(1960).jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s22",
+   "n": 22,
+   "ch": 4,
+   "d": "1965–1973",
+   "t": "Πόλωση και το «μνημόνιο» του 1971",
+   "place": "Άγκυρα, Κωνσταντινούπολη",
+   "pages": "SA 9.4 · ΓΚ (NLR) · RAND 36, 40–41 · ΓΝ κεφ. 14",
+   "regs": [
+    "stra",
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Suleyman Demirel 1998.jpg",
+     "caption": "Ο Σουλεϊμάν Ντεμιρέλ, 1998",
+     "creator": "Commons (βλ. σελίδα αρχείου)",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Suleyman_Demirel_1998.jpg",
+     "file": "img/s22_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s23",
+   "n": 23,
+   "ch": 4,
+   "d": "1963–1980",
+   "t": "Κύπρος 1974 και αμερικανικό εμπάργκο: η τουρκική πλευρά",
+   "place": "Κύπρος, Άγκυρα, Ουάσιγκτον",
+   "pages": "ΨΠ (Altunışık) · ΓΝ κεφ. 14",
+   "regs": [
+    "gr",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    196,
+    300,
+    840
+   ],
+   "pts": [
+    [
+     "Κύπρος",
+     33.36,
+     35.17
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Ουάσιγκτον",
+     -77.04,
+     38.9
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Bülent Ecevit (cropped).jpg",
+     "caption": "Ο Μπουλέντ Ετζεβίτ",
+     "creator": "Αμερικανός φωτογράφος (κατά τη σελίδα του αρχείου)",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:B%C3%BClent_Ecevit_%28cropped%29.jpg",
+     "file": "img/s23_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s24",
+   "n": 24,
+   "ch": 4,
+   "d": "1974–1983",
+   "t": "Η κρίση της δεκαετίας του 1970 και το πραξικόπημα του 1980",
+   "place": "Άγκυρα, Ντιγιαρμπακίρ",
+   "pages": "SA 9.4 · ΓΝ κεφ. 14 · RAND 37–38, 41 · ΓΚ (NLR, Explaining)",
+   "regs": [
+    "stra",
+    "kurd"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Kenan Evren (1982).JPG",
+     "caption": "Ο στρατηγός Κενάν Εβρέν, 1982",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Kenan_Evren_%281982%29.JPG",
+     "file": "img/s24_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s25",
+   "n": 25,
+   "ch": 5,
+   "d": "1982–1993",
+   "t": "Το Σύνταγμα του 1982 και ο Οζάλ",
+   "place": "Άγκυρα, Γκαζιαντέπ, Ντενιζλί, Καχραμάνμαρας",
+   "pages": "ΓΝ κεφ. 14 · RAND 38–40 · ΤΡ",
+   "regs": [
+    "stra",
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Γκαζιαντέπ",
+     37.38,
+     37.07
+    ],
+    [
+     "Ντενιζλί",
+     29.09,
+     37.78
+    ],
+    [
+     "Καχραμάνμαρας",
+     36.94,
+     37.58
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Turgut Özal as Turkish Prime Minister.jpg",
+     "caption": "Ο Τουργκούτ Οζάλ ως πρωθυπουργός",
+     "creator": "European Communities / Christian Lambiotte",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Turgut_%C3%96zal_as_Turkish_Prime_Minister.jpg",
+     "file": "img/s25_1.jpg"
+    },
+    {
+     "commons": "Turkish prime minister Tansu Çiller in Brussels.jpg",
+     "caption": "Η Τανσού Τσιλέρ στις Βρυξέλλες",
+     "creator": "Thierry Dauwe, European Communities",
+     "license": "CC BY 4.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Turkish_prime_minister_Tansu_%C3%87iller_in_Brussels.jpg",
+     "file": "img/s25_2.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s26",
+   "n": 26,
+   "ch": 5,
+   "d": "1984–1999",
+   "t": "Το PKK και ο πόλεμος στη νοτιοανατολική Τουρκία",
+   "place": "Ντιγιαρμπακίρ, Χακκιαρί, Σιρνάκ, βόρειο Ιράκ",
+   "pages": "ΓΚ (Explaining, Peace Review, NLR) · RAND · ΓΝ κεφ. 20",
+   "regs": [
+    "kurd"
+   ],
+   "cc": [
+    792,
+    368
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Χακκιαρί",
+     43.74,
+     37.57
+    ],
+    [
+     "Σιρνάκ",
+     42.46,
+     37.52
+    ],
+    [
+     "Βόρειο Ιράκ",
+     44.0,
+     36.6
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Abdullah Öcalan.png",
+     "file": "../tainies/e16/img/b14.png",
+     "caption": "Ο Αμπντουλάχ Οτσαλάν",
+     "creator": "Halil Uysal",
+     "kind": "φωτογραφία",
+     "license": "CC BY-SA 3.0",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdullah_Öcalan.png"
+    },
+    {
+     "commons": "Diyarbakir Surlari.jpg",
+     "caption": "Τα τείχη του Ντιγιαρμπακίρ",
+     "creator": "Roni Bayram",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Diyarbakir_Surlari.jpg",
+     "file": "img/s26_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s27",
+   "n": 27,
+   "ch": 5,
+   "d": "1925–1995",
+   "t": "Τουρκικό Ισλάμ: τάγματα και κινήματα",
+   "place": "Κόνια, Κωνσταντινούπολη, Προύσα",
+   "pages": "ΤΙΚ ενότ. 1 · RAND 13–18, 34 · SA 9.4",
+   "regs": [
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Ικόνιο (Κόνια)",
+     32.49,
+     37.87
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Προύσα",
+     29.06,
+     40.19
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Mevlana Müzesi 01.jpg",
+     "caption": "Το Μουσείο Μεβλανά στην Κόνια, έδρα του τάγματος των Μεβλεβήδων",
+     "creator": "Bernard Gagnon",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Mevlana_M%C3%BCzesi_01.jpg",
+     "file": "img/s27_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s28",
+   "n": 28,
+   "ch": 5,
+   "d": "1994–1998",
+   "t": "Ερμπακάν και το «μεταμοντέρνο πραξικόπημα» του 1997",
+   "place": "Άγκυρα, Κωνσταντινούπολη",
+   "pages": "RAND 42–47 · ΤΙΚ ενότ. 2 · ΓΩ 93–95 · SA 9.4",
+   "regs": [
+    "isl",
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Necmettin Erbakan.jpg",
+     "caption": "Ο Νετζμετίν Ερμπακάν",
+     "creator": "Zest (Τουρκική Βικιπαίδεια)",
+     "license": "CC BY-SA 3.0",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Necmettin_Erbakan.jpg",
+     "file": "img/s28_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s29",
+   "n": 29,
+   "ch": 5,
+   "d": "1950–2010",
+   "t": "Οι Τούρκοι της Ευρώπης",
+   "place": "Γερμανία, Κολωνία, Μόναχο",
+   "pages": "ΤΙΚ ενότ. 3 · RAND 27–29 · ΓΝ κεφ. 14",
+   "regs": [
+    "isl"
+   ],
+   "cc": [
+    792,
+    276
+   ],
+   "pts": [
+    [
+     "Κολωνία",
+     6.96,
+     50.94
+    ],
+    [
+     "Μόναχο",
+     11.58,
+     48.14
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Cologne Germany DITIB-Central-Mosque-01.jpg",
+     "caption": "Το κεντρικό τέμενος της Κολωνίας",
+     "creator": "CEphoto, Uwe Aranas",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:Cologne_Germany_DITIB-Central-Mosque-01.jpg",
+     "file": "img/s29_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s30",
+   "n": 30,
+   "ch": 5,
+   "d": "1999–2001",
+   "t": "1999–2001: Οτσαλάν, ΕΕ, οικονομική κατάρρευση",
+   "place": "Ιμραλί, Ελσίνκι, Άγκυρα",
+   "pages": "ΓΚ (Peace Review, NLR) · RAND 47–48 · ΓΝ κεφ. 14",
+   "regs": [
+    "kurd",
+    "dyn"
+   ],
+   "cc": [
+    792,
+    246
+   ],
+   "pts": [
+    [
+     "Ιμραλί",
+     28.69,
+     40.53
+    ],
+    [
+     "Ελσίνκι",
+     24.94,
+     60.17
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "İmralı.jpg",
+     "caption": "Το νησί Ιμραλί στη Θάλασσα του Μαρμαρά, από δορυφόρο",
+     "creator": "USGS",
+     "license": "Κοινό κτήμα",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:%C4%B0mral%C4%B1.jpg",
+     "file": "img/s30_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s31",
+   "n": 31,
+   "ch": 5,
+   "d": "2001–2007",
+   "t": "Η άνοδος του AKP",
+   "place": "Άγκυρα, Κωνσταντινούπολη",
+   "pages": "RAND 47–50 · ΤΙΚ ενότ. 2 · ΓΩ 93–95 · SA 9.4",
+   "regs": [
+    "isl"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Recep Tayyip Erdoğan during a visit in Copenhagen (2002-11-26) 2.jpg",
+     "file": "../tainies/e17/img/b26.jpg",
+     "caption": "Ο Ερντογάν στην Κοπεγχάγη, 26/11/2002",
+     "creator": "No machine-readable author provided. Bertilvidet~commonswiki assumed (based on copyright claims).",
+     "kind": "φωτογραφία",
+     "license": "CC BY 2.5",
+     "url": "https://commons.wikimedia.org/wiki/File:Recep_Tayyip_Erdoğan_during_a_visit_in_Copenhagen_(2002-11-26)_2.jpg"
+    },
+    {
+     "commons": "Abdullah Gül (2018).png",
+     "caption": "Ο Αμπντουλάχ Γκιουλ",
+     "creator": "VOA Türkçe",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Abdullah_G%C3%BCl_%282018%29.png",
+     "file": "img/s31_1.png"
+    }
+   ],
+   "clips": [
+    {
+     "file": "../tainies/e17/video/arx_e17_b26.mp4",
+     "caption": "Ο Ερντογάν συναντά τον Ρομάνο Πρόντι στις Βρυξέλλες, 20/11/2002",
+     "creator": "Άγνωστος δημιουργός",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
+  },
+  {
+   "id": "s32",
+   "n": 32,
+   "ch": 5,
+   "d": "2003–2014",
+   "t": "Στρατός και AKP",
+   "place": "Άγκυρα",
+   "pages": "RAND 68–72 · SA 9.4 · ΤΜ3",
+   "regs": [
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Hilmi Özkök (kesilmiş).jpg",
+     "caption": "Ο στρατηγός Χιλμί Οζκιόκ",
+     "creator": "Υπουργείο Άμυνας των ΗΠΑ (DVIC)",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Hilmi_%C3%96zk%C3%B6k_%28kesilmi%C5%9F%29.jpg",
+     "file": "img/s32_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s33",
+   "n": 33,
+   "ch": 5,
+   "d": "2001–2014",
+   "t": "«Στρατηγικό βάθος»: ο Νταβούτογλου και η Μέση Ανατολή",
+   "place": "Άγκυρα, Βαγδάτη, Δαμασκός, Τεχεράνη, Βαλκάνια, Καύκασος",
+   "pages": "ΜΖ · ΤΡ · SA 9.4 · ΤΜ3 · ΨΠ (Altunışık)",
+   "regs": [
+    "dyn"
+   ],
+   "cc": [
+    792,
+    368,
+    760,
+    364
+   ],
+   "pts": [
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Βαγδάτη",
+     44.37,
+     33.31
+    ],
+    [
+     "Δαμασκός",
+     36.29,
+     33.51
+    ],
+    [
+     "Τεχεράνη",
+     51.39,
+     35.69
+    ],
+    [
+     "Βαλκάνια",
+     21.0,
+     42.5
+    ],
+    [
+     "Καύκασος",
+     44.5,
+     42.0
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Ahmet Davutoglu cropped.JPG",
+     "caption": "Ο Αχμέτ Νταβούτογλου",
+     "creator": "Michael Gross",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ahmet_Davutoglu_cropped.JPG",
+     "file": "img/s33_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s34",
+   "n": 34,
+   "ch": 5,
+   "d": "2011–2013",
+   "t": "Γκεζί 2013",
+   "place": "Κωνσταντινούπολη (Ταξίμ, Γκεζί)",
+   "pages": "ΒΟΥ",
+   "regs": [
+    "isl",
+    "stra"
+   ],
+   "cc": [
+    792
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "2013 Taksim Gezi Park protests, A tent at Taksim Gezi Park.JPG",
+     "caption": "Σκηνή διαδηλωτών στο πάρκο Γκεζί, 2013",
+     "creator": "VikiPicture",
+     "license": "CC BY-SA 3.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:2013_Taksim_Gezi_Park_protests%2C_A_tent_at_Taksim_Gezi_Park.JPG",
+     "file": "img/s34_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s35",
+   "n": 35,
+   "ch": 5,
+   "d": "2009–2015",
+   "t": "Η ειρηνευτική διαδικασία και το HDP",
+   "place": "Ντιγιαρμπακίρ, Ιμραλί, Κομπάνι, Άγκυρα",
+   "pages": "ΓΚ (Peace Review, NLR) · SA 9.4",
+   "regs": [
+    "kurd"
+   ],
+   "cc": [
+    792,
+    760
+   ],
+   "pts": [
+    [
+     "Ντιγιαρμπακίρ",
+     40.23,
+     37.91
+    ],
+    [
+     "Ιμραλί",
+     28.69,
+     40.53
+    ],
+    [
+     "Κομπάνι",
+     38.4,
+     36.89
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "Selahattin Demirtaş 2015-12-18 (cropped).jpg",
+     "caption": "Ο Σελαχατίν Ντεμιρτάς, 18/12/2015",
+     "creator": "Mahmut Bozarslan",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Selahattin_Demirta%C5%9F_2015-12-18_%28cropped%29.jpg",
+     "file": "img/s35_1.jpg"
+    }
+   ],
+   "clips": []
+  },
+  {
+   "id": "s36",
+   "n": 36,
+   "ch": 6,
+   "d": "2016–2026",
+   "t": "Από το 2016 ως σήμερα",
+   "place": "Κωνσταντινούπολη, Άγκυρα, Σουλεϊμανίγια, Σιλίβρι",
+   "pages": "ειδησεογραφία και εκθέσεις (βλ. Σημειώσεις)",
+   "regs": [
+    "stra",
+    "kurd"
+   ],
+   "cc": [
+    792,
+    368
+   ],
+   "pts": [
+    [
+     "Κωνσταντινούπολη",
+     28.98,
+     41.01
+    ],
+    [
+     "Άγκυρα",
+     32.86,
+     39.93
+    ],
+    [
+     "Σουλεϊμανίγια",
+     45.43,
+     35.56
+    ],
+    [
+     "Σιλίβρι",
+     28.25,
+     41.07
+    ]
+   ],
+   "map": null,
+   "imgs": [
+    {
+     "commons": "15 July Martyrs Bridge.jpg",
+     "caption": "Η γέφυρα του Βοσπόρου, που μετονομάστηκε «Γέφυρα των Μαρτύρων της 15ης Ιουλίου»",
+     "creator": "Mohmmadgolammaola",
+     "license": "CC BY-SA 4.0",
+     "kind": "φωτογραφία",
+     "url": "https://commons.wikimedia.org/wiki/File:15_July_Martyrs_Bridge.jpg",
+     "file": "img/s36_1.jpg"
+    },
+    {
+     "commons": "Ekrem İmamoğlu 20190522 2(cropped).jpg",
+     "caption": "Ο Εκρέμ Ιμάμογλου, 2019",
+     "creator": "Hilmi Hacaloğlu",
+     "license": "Κοινό κτήμα",
+     "kind": "πορτρέτο",
+     "url": "https://commons.wikimedia.org/wiki/File:Ekrem_%C4%B0mamo%C4%9Flu_20190522_2%28cropped%29.jpg",
+     "file": "img/s36_2.jpg"
+    }
+   ],
+   "clips": []
+  }
+ ],
+ "sources": [
+  "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010",
+  "Δ. Σταματόπουλος, Έθνος και Αυτοκρατορία, Κάλλιπος, 2025 (κεφ. 3, 6, 9, 12)",
+  "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University), εβδ. 2–4, 9",
+  "A. Rabasa & F. S. Larrabee, The Rise of Political Islam in Turkey, RAND, 2008",
+  "Δ. Χουρχούλης, Μέση Ανατολή και Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος, 2026",
+  "Κ. Γώγος, Τουρκικό πολιτικό Ισλάμ και ισλαμιστικά δίκτυα στη Γερμανία, 2011, κεφ. 2 · ΕΚΠΑ 897, ενότ. 1–3",
+  "Αιμ. Θεμοπούλου, ΕΚΠΑ 895 «Ισλάμ, ιδεολογία και πολιτική» · Ηλ. Ηλιόπουλος, ΕΚΠΑ 2153 και 902 · Δ. Τόμπρος, ΕΚΠΑ 894",
+  "C. Güneş, Ethnopolitics 12/3 (2013) · Peace Review 24/4 (2012) · New Left Review 107",
+  "Αιμ. Βουλβούλη, «Πριν και πέρα από το Γκεζί», Επιθεώρηση Κοινωνικών Ερευνών 149 (2017)",
+  "S. Seydi (2006) · C. Dlutowski (1990) · Ş. Yılmaz (2012) · M. B. Altunışık (2013)",
+  "Ι. Μάζης, «Νταβουτογλιανή προσέγγιση» · Μ. Τρούλης, «Από τον Özal στον Davutoğlu»",
+  "Επίλογος: Human Rights Watch, Al Jazeera, Dawn, Reuters, bianet, Turkish Minute (2016–2026)"
+ ]
+}
