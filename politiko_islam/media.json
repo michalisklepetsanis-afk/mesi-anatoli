@@ -2858,5 +2858,30 @@
   "H. Baumgarten, «The Three Faces/Phases of Palestinian Nationalism, 1948–2005», Journal of Palestine Studies, 2005",
   "A. Hourani, A History of the Arab Peoples · A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., 2010 · E. Abrahamian, Iran Between Two Revolutions, 1982 · A. Susser & D. Atlas (Tel Aviv University)",
   "Κεφάλαια V–VII: ΟΗΕ (2026), Human Rights Watch, EUAA, ICCT, Washington Institute, House of Commons Library, AP, PBS, Al Jazeera, Times of Israel (2001–2026)"
- ]
+ ],
+ "music": {
+  "ch": [
+   "ikoliks_391974.mp3",
+   "ikoliks_648414.mp3",
+   "ikoliks_653106.mp3",
+   "ikoliks_360770.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_419364.mp3",
+   "ikoliks_318228.mp3",
+   "ikoliks_653649.mp3",
+   "ikoliks_648414.mp3"
+  ],
+  "end": "ikoliks_648414.mp3",
+  "quiet": [
+   "s20",
+   "s21",
+   "s23",
+   "s29",
+   "s32"
+  ],
+  "credits": [
+   "ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 391974, 648414, 653106, 360770, 400916, 419364, 318228, 653649"
+  ]
+ }
 }
