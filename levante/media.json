@@ -2774,5 +2774,27 @@
   "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010",
   "A. Hourani, A History of the Arab Peoples, 2η έκδ., 2003",
   "Κεφάλαιο IV και Επίλογος: UNHCR, OHCHR/UN News, Human Rights Watch, International IDEA, Carnegie, House of Commons Library, CRS, Al Jazeera, AP, CSIS, EUAA (2005–2026)"
- ]
+ ],
+ "music": {
+  "start": "echobrainz_637050.mp3",
+  "ch": [
+   "echobrainz_637050.mp3",
+   "echobrainz_626081.mp3",
+   "ikoliks_653106.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_318228.mp3",
+   "ikoliks_360770.mp3"
+  ],
+  "end": "echobrainz_637050.mp3",
+  "quiet": [
+   "s04",
+   "s27",
+   "s28",
+   "s33"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 637050, 626081 (echobrainz) · 653106, 400916, 318228, 360770 (ikoliks_aj)"
+  ]
+ }
 }
