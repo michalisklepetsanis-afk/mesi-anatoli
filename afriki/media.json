@@ -2275,5 +2275,28 @@
   "International Criminal Court · World Health Organization · Permanent Court of Arbitration · Ηνωμένα Έθνη · International Crisis Group",
   "South African History Online · NPR / PBS (AP) · Cambridge University Press (JMAS) · Wikipedia (Decolonisation of Africa)",
   "Χάρτης: Natural Earth (κοινό κτήμα), μέσω world-atlas · σύνορα 1914 πάνω στα σημερινά σύνορα (σχηματικά)"
- ]
+ ],
+ "music": {
+  "start": "jonasblakewood_626935.mp3",
+  "ch": [
+   "jonasblakewood_626935.mp3",
+   "momotmusic_164160.mp3",
+   "leberch_518546.mp3",
+   "atlasaudio_631190.mp3",
+   "jonasblakewood_626935.mp3",
+   "leberch_518546.mp3"
+  ],
+  "end": "jonasblakewood_626935.mp3",
+  "quiet": [
+   "s03",
+   "s08",
+   "s09",
+   "s26",
+   "s27"
+  ],
+  "credits": [
+   "leberch, jonasblakewood, momotmusic και atlasaudio, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 518546 (leberch) · 626935 (jonasblakewood) · 164160 (momotmusic) · 631190 (atlasaudio)"
+  ]
+ }
 }
