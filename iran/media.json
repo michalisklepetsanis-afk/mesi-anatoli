@@ -2948,5 +2948,29 @@
   "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University)",
   "Κ. Σαρλής, άρθρα και σημειώσεις γεωπολιτικής (2018–2025) · σημειώσεις μαθημάτων του χρήστη",
   "Ειδησεογραφία 2026 (για τον Επίλογο), όπως σημειώνεται στο κείμενο της αφήγησης"
- ]
+ ],
+ "music": {
+  "start": "echobrainz_624218.mp3",
+  "ch": [
+   "echobrainz_624218.mp3",
+   "ikoliks_391974.mp3",
+   "ikoliks_360770.mp3",
+   "ikoliks_648414.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_653649.mp3",
+   "ikoliks_400916.mp3",
+   "ikoliks_318228.mp3",
+   "ikoliks_419364.mp3"
+  ],
+  "end": "echobrainz_624218.mp3",
+  "quiet": [
+   "s26",
+   "s30",
+   "s38"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624218, 637050 (echobrainz) · 391974, 360770, 648414, 653649, 400916, 318228, 419364 (ikoliks_aj)"
+  ]
+ }
 }

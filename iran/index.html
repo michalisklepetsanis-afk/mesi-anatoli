@@ -129,6 +129,7 @@ body.idle #bar{opacity:0}
   <label title="Ταχύτητα αφήγησης" style="font-size:13px;color:var(--dim)">Ταχύτητα <select id="vrate" aria-label="Ταχύτητα αφήγησης"><option value="0.75">0,75×</option><option value="0.8">0,8×</option><option value="0.85">0,85×</option><option value="0.9">0,9×</option><option value="0.95">0,95×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label>
   <select id="vch" aria-label="Ενότητα" title="Μετάβαση σε ενότητα"></select>
   <select id="vreg" aria-label="Θέμα" title="Όλη η ταινία ή ένα θέμα"></select>
+  <button id="bMus" aria-pressed="true" title="Μουσική (Μ)" hidden>♪ Μουσική</button>
   <button id="bSubs" aria-pressed="true" title="Υπότιτλοι (Υ)">Υπότιτλοι</button>
   <button id="bFull" title="Πλήρης οθόνη (F)">⛶</button>
 </div>
@@ -154,7 +155,8 @@ const Q=new URLSearchParams(location.search);
 const FILT=Q.get("r")||"";
 let RATE=1,M,NARR,TIM=null,LVL="long",SC=[],CARDS=[],cur=-1,playing=false,sceneT0=0,pausedAt=0,subsOn=true;
 const audio=new Audio();audio.preload="auto";try{audio.preservesPitch=true}catch(e){}
-const CH_DUR=5,TITLE_DUR=6,GAP=0.6,WPS=2.3,FLY=2.6;
+const PZ=Q.get("pz")==="0"?0:1; /* ?pz=0: χωρίς τις νέες παύσεις, για σύγκριση */
+const P_SENT=0.45,P_CUT=1.1,CH_DUR=PZ?6.5:5,TITLE_DUR=6,GAP=PZ?2.0:0.6,WPS=2.3,FLY=2.6;
 const fmt=s=>{s=Math.max(0,Math.round(s));return Math.floor(s/60)+":"+String(s%60).padStart(2,"0")};
 const esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 /* Χρονολόγιο Ιράν: λωρίδα περιόδων για τις κάρτες κεφαλαίων (και κινούμενη σκηνή, αν CHRONO_OPEN).
@@ -237,7 +239,7 @@ async function load(){
   const fn=filtName();
   $("sTitle").textContent=M.title+(fn?" · "+fn:"");
   $("sSub").textContent=M.sub+" · "+(fn?CARDS.length+" ενότητες":M.years);
-  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur,0),el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
+  for(const l of ["long","short"]){const d=build(l).reduce((a,s)=>a+s.dur+(s.k==="card"?pzBefore(s,1e9):0),0),el=$(l==="long"?"dLong":"dShort");if(el)el.textContent="≈"+Math.round(d/60)+"′"}
   const opts=`<option value="">Όλη η ταινία</option><optgroup label="Θέματα">`+M.regions.map(([c,n])=>`<option value="${c}">${esc(n)}</option>`).join("")+`</optgroup>`;
   for(const id of ["sreg","vreg"]){$(id).innerHTML=opts;$(id).value=fn?FILT:""}
   if(!TIM)$("sSub").textContent+=" · (ο ήχος δεν έχει παραχθεί ακόμη: προβολή χωρίς αφήγηση)";
@@ -250,13 +252,16 @@ function build(l){
   for(const c of CARDS){
     if(c.ch!==ch){ch=c.ch;S.push({k:"chapter",dur:CH_DUR,ch:M.chapters[ch]})}
     const tim=timOf(l,c.id);
-    S.push({k:"card",c,dur:tim[tim.length-1]+GAP,au:TIM?"audio/"+l+"/"+c.id+".mp3":null,sent:NARR[l][c.id],tim});
+    S.push({k:"card",c,dur:tim[tim.length-1]+GAP,au:TIM?"audio/"+l+"/"+c.id+".mp3":null,sent:NARR[l][c.id],tim,pz:pzList(tim)});
   }
   S.push({k:"tlall",dur:TLALL_DUR});
   S.push({k:"credits",dur:48});
   return S;
 }
-function retime(){let t=0;for(const s of SC){s.e0=t;s.ed=s.au?s.dur/RATE:s.dur;t+=s.ed}}
+function pzList(tim){const a=[];if(!PZ||!tim||tim.length<3)return a;let last=0;
+  for(let k=1;k<tim.length-1;k++){const st=tim[k],cut=st-last>=7;if(cut)last=st;a.push({t:st,p:cut?P_CUT:P_SENT})}return a}
+const pzBefore=(s,t)=>(s.pz||[]).reduce((a,x)=>a+(x.t<=t?x.p:0),0);
+function retime(){let t=0;for(const s of SC){s.e0=t;s.ed=s.au?s.dur/RATE+pzBefore(s,1e9):s.k==="card"?s.dur/RATE+pzBefore(s,1e9):s.dur;t+=s.ed}}
 const total=()=>SC.length?SC[SC.length-1].e0+SC[SC.length-1].ed:0;
 
 /* ---------- χάρτης ---------- */
@@ -446,7 +451,7 @@ function showShot(s,k,t){
     if(playing)v.play().catch(()=>{});setCredit(null,sh.cl);return}
   const L=newLayer(`<div class="bg" style="background-image:url('${sh.im.file}')"></div><div class="kb"></div><div class="grain"></div>`,"solid");
   L.dataset.d=c.d;L.dataset.t=c.t;L.dataset.p=c.place;
-  showStill(L,sh.im.file,sh.preset,(sh.t1-t)/RATE+1.3);setCredit(sh.im);
+  showStill(L,sh.im.file,sh.preset,(sh.t1-t)/RATE+1.3+pzBefore(s,sh.t1-.01)-pzBefore(s,t));setCredit(sh.im);
 }
 /* ---------- γραμμή χρόνου δεξιά ---------- */
 let TLI=[];
@@ -503,20 +508,60 @@ function creditsHTML(){
   if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${esc(x.creator)} · ${esc(x.license)}</span></p>`).join("");
   if(M.cards.some(c=>c.clips.some(x=>!x.arx)))h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη, από εικόνες εποχής· δεν είναι αρχειακό φιλμ.</p>`+M.cards.flatMap(c=>c.clips).filter(x=>!x.arx&&x.creator).map(x=>`<p>${esc(x.caption)}<br><span class="s">Εικόνα-πηγή: ${esc(x.creator)} · ${esc(x.license)} · ${esc(x.note)}</span></p>`).join("");
   h+=`<h3>Χάρτες</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · ισεμβαδική αζιμουθιακή προβολή</p><p class="s">Οι θεματικοί χάρτες με βέλη (Κύρος, 1941, 1980) είναι σχηματικοί και δεν δείχνουν ακριβείς διαδρομές.</p><h3>Χρονολόγιο</h3><p class="s">Χρονολογίες της αρχαιότητας και του μεσαίωνα κατά την Encyclopaedia Iranica· της νεότερης περιόδου κατά Abrahamian. Οι περίοδοι δεν σχεδιάζονται σε κλίμακα χρόνου.</p>`;
+  if(M.music&&M.music.credits)h+=`<h3>Μουσική</h3>`+M.music.credits.map(x=>`<p>${esc(x)}</p>`).join("");
   h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Η αφήγηση φτάνει ως τον Δεκέμβριο του 2026. Για τα γεγονότα του 2026 στηρίζεται στην ειδησεογραφία και μπορεί να χρειαστεί ενημέρωση. Όπου οι πηγές διαφωνούν, η αφήγηση το σημειώνει ή κρατά τη διατύπωση που χωρά και στις δύο.</p>`;
   return h;
 }
 
+/* ---------- μουσική ---------- */
+const MUSON=Q.get("m")!=="0",MUS_VOICE=0.22,MUS_GAP=0.45,MUS_CARD=0.7,MUS_FADE=2.5;
+let ACX=null,MDUCK=null,MMASTER=null,MEL=[],MACT=-1,MSRC=null,MLVL=-1,MUSERON=true;
+function musInit(){
+  if(ACX||!MUSON||!M.music)return;
+  try{
+    ACX=new (window.AudioContext||window.webkitAudioContext)();
+    MMASTER=ACX.createGain();MMASTER.connect(ACX.destination);MDUCK=ACX.createGain();MDUCK.gain.value=0;MDUCK.connect(MMASTER);
+    for(let k=0;k<2;k++){const a=new Audio();a.preload="auto";const g=ACX.createGain();g.gain.value=0;ACX.createMediaElementSource(a).connect(g);g.connect(MDUCK);
+      const e={a,g,looped:false};MEL.push(e);
+      a.addEventListener("timeupdate",()=>{if(k===MACT&&playing&&!e.looped&&a.duration&&a.duration-a.currentTime<MUS_FADE+0.5){e.looped=true;musPlay(MSRC,true)}})}
+  }catch(err){ACX=null}
+}
+function musFor(s){const mu=M.music;if(!mu||!s)return null;
+  if(s.k==="card")return mu.ch[s.c.ch];
+  if(s.k==="chapter")return mu.ch[M.chapters.indexOf(s.ch)];
+  if(s.k==="title"||s.k==="chrono")return mu.start||mu.ch[CARDS.length?CARDS[0].ch:0];
+  return mu.end||mu.ch[mu.ch.length-1]}
+function musPlay(src,again){
+  if(!ACX||!src||(!again&&src===MSRC))return;MSRC=src;
+  const t=ACX.currentTime,o=MEL[MACT],nx=(MACT+1)%2,n=MEL[nx];
+  if(o){o.g.gain.cancelScheduledValues(t);o.g.gain.setValueAtTime(o.g.gain.value,t);o.g.gain.linearRampToValueAtTime(0,t+MUS_FADE);
+    setTimeout(()=>{if(MEL[MACT]!==o)o.a.pause()},MUS_FADE*1000+200)}
+  n.looped=false;n.a.src="../mousiki/"+src;n.a.currentTime=0;
+  n.g.gain.cancelScheduledValues(t);n.g.gain.setValueAtTime(0,t);n.g.gain.linearRampToValueAtTime(1,t+MUS_FADE);
+  if(playing)n.a.play().catch(()=>{});MACT=nx;
+}
+function musPause(p){if(!ACX)return;if(p){ACX.resume&&ACX.resume();const e=MEL[MACT];if(e)e.a.play().catch(()=>{})}else MEL.forEach(e=>e.a.pause())}
+function musTick(s){
+  if(!ACX||!s)return;let L=MUS_CARD;
+  if(s.k==="card")L=(M.music.quiet||[]).includes(s.c.id)?0:(s.au&&!audio.paused)?MUS_VOICE:MUS_GAP;
+  if(L!==MLVL){MLVL=L;MDUCK.gain.setTargetAtTime(L,ACX.currentTime,L<MUS_GAP?0.25:0.7)}
+}
 /* ---------- αναπαραγωγή ---------- */
 function subsAt(s,t){if(!s.sent||!s.tim)return "";let k=0;for(let j=0;j<s.sent.length;j++)if(t>=s.tim[j]-0.05)k=j;return s.sent[k]||""}
-let lastSub="";
+let lastSub="",HOLD=null;
+function holdTick(s){
+  if(!PZ||!s||!s.au||s.k!=="card"||!playing)return;const now=performance.now();
+  if(HOLD){if(now>=HOLD.until){HOLD=null;audio.play().catch(()=>{})}return}
+  while(s.pz[s.pk]&&audio.currentTime>s.pz[s.pk].t+0.15)s.pk++;const x=s.pz[s.pk];if(x&&audio.currentTime>=x.t-0.04){audio.pause();HOLD={until:now+x.p*1000,p:x.p,t0:now};s.pk++}
+}
+const holdEl=()=>HOLD?Math.min(HOLD.p,((playing?performance.now():HOLD.frozen)-HOLD.t0)/1000):0;
 function sceneTime(s){return s.au?Math.max(0,audio.currentTime):(playing?(performance.now()-sceneT0)/1000*(s.k==="card"?RATE:1):pausedAt)}
 function tick(){
   if(cur>=0){
-    const s=SC[cur],t=sceneTime(s);
+    const s=SC[cur];holdTick(s);musTick(s);const t=sceneTime(s);
     const sub=s.k==="card"?subsAt(s,t):"";
     if(sub!==lastSub){lastSub=sub;$("subs").innerHTML=sub?`<span>${esc(sub)}</span>`:""}
-    const g=s.e0+Math.min(s.au||s.k==="card"?t/RATE:t,s.ed);
+    const g=s.e0+Math.min(s.au||s.k==="card"?t/RATE+pzBefore(s,t-0.05)+(HOLD?holdEl()-HOLD.p:0):t,s.ed);
     $("prog").querySelector(".fill").style.width=(100*g/total())+"%";$("time").textContent=fmt(g)+" / "+fmt(total());
     if(s.k==="card"&&s.shots){let k=0;for(let j=0;j<s.shots.length;j++)if(t>=s.shots[j].t0)k=j;if(k!==s.shotK)showShot(s,k,t);
       const sh=s.shots[s.shotK];if(sh&&sh.type==="map"&&s.c.map&&s.c.map.k==="anim"){const m=s.c.map,e=Math.max(0,Math.min(1,(t-1.5)/Math.max(1,sh.t1-sh.t0-3)));YEAR=Math.round(m.y0+(m.y1-m.y0)*e);$("year").textContent=YEAR}}
@@ -526,9 +571,9 @@ function tick(){
 }
 function go(i,offset=0){
   if(i<0)i=0;if(i>=SC.length){setPlaying(false);return}
-  cur=i;const s=SC[i];audio.pause();render(i);lastSub="\u0000";
+  cur=i;const s=SC[i];audio.pause();HOLD=null;if(s.pz)s.pk=s.pz.findIndex(x=>x.t>offset+0.05),s.pk<0&&(s.pk=s.pz.length);render(i);musPlay(musFor(s));lastSub="\u0000";
   {let c=-1;for(let j=0;j<=i;j++)if(SC[j].k==="card")c=j;if(c<0)for(let j=i;j<SC.length;j++)if(SC[j].k==="card"){c=j;break}if(c>=0)$("vch").value=String(c)}
-  if(s.au){audio.src=s.au;audio.currentTime=offset;audio.playbackRate=RATE;if(playing)audio.play().catch(()=>{})}
+  if(s.au){audio.src=s.au;audio.currentTime=offset;if(offset>0)audio.addEventListener("loadedmetadata",()=>{if(Math.abs(audio.currentTime-offset)>0.5)audio.currentTime=offset},{once:true});audio.playbackRate=RATE;if(playing)audio.play().catch(()=>{})}
   sceneT0=performance.now()-offset*1000/(s.k==="card"?RATE:1);pausedAt=offset;
 }
 audio.addEventListener("ended",()=>{if(playing)setTimeout(()=>{if(playing&&SC[cur].au)next()},GAP*1000)});
@@ -537,12 +582,13 @@ function next(){go(cur+1)}
 function prev(){go(cur-1)}
 function setPlaying(p){
   playing=p;$("bPlay").textContent=p?"❚❚":"▶";const s=SC[cur];if(!s)return;
-  if(s.au){p?audio.play().catch(()=>{}):audio.pause()}
+  if(s.au){if(HOLD){if(p){const left=HOLD.until-HOLD.frozen;HOLD.t0+=performance.now()-HOLD.frozen;HOLD.until=performance.now()+left}else HOLD.frozen=performance.now()}else p?audio.play().catch(()=>{}):audio.pause()}
   else{const k=s.k==="card"?RATE:1;if(p)sceneT0=performance.now()-pausedAt*1000/k;else pausedAt=(performance.now()-sceneT0)/1000*k}
+  musPause(p);
   document.querySelectorAll("#stage video").forEach(v=>p?v.play().catch(()=>{}):v.pause());
   document.getAnimations().forEach(a=>p?a.play():a.pause());
 }
-function seekFrac(f){const g=f*total();let i=SC.findIndex(s=>g<s.e0+s.ed);if(i<0)i=SC.length-1;const s=SC[i];go(i,s.k==="card"?Math.max(0,(g-s.e0)*RATE):0)}
+function seekFrac(f){const g=f*total();let i=SC.findIndex(s=>g<s.e0+s.ed);if(i<0)i=SC.length-1;const s=SC[i];let x=g-s.e0;if(s.k==="card"){let t=x*RATE;for(const z of s.pz||[]){if(z.t/RATE+pzBefore(s,z.t-0.01)>=x)break;t=Math.max(z.t,(x-pzBefore(s,z.t))*RATE)}go(i,Math.max(0,t))}else go(i,0)}
 function marks(){
   const P=$("prog");P.querySelectorAll(".mk").forEach(x=>x.remove());
   SC.forEach(s=>{if(s.k==="chapter"){const m=document.createElement("div");m.className="mk";m.style.left=(100*s.e0/total())+"%";m.innerHTML=`<b>${esc(s.ch.n==="Πρόλογος"?"Πρ.":s.ch.n==="Επίλογος"?"Επ.":s.ch.n)}</b>`;P.appendChild(m)}});
@@ -551,6 +597,7 @@ function start(l){
   LVL=l;SC=build(l);retime();tlBuild();$("start").remove();$("bar").hidden=false;marks();
   {let h="",open=false;SC.forEach((s,j)=>{if(s.k==="chapter"){if(open)h+="</optgroup>";h+=`<optgroup label="${esc((s.ch.n==="Πρόλογος"||s.ch.n==="Επίλογος"?"":"Κεφ. ")+s.ch.n+" · "+s.ch.t)}">`;open=true}else if(s.k==="card")h+=`<option value="${j}">${s.c.n} · ${esc(s.c.t)}</option>`});if(open)h+="</optgroup>";$("vch").innerHTML=h}
   try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
+  musInit();if(ACX){$("bMus").hidden=false}
   playing=true;go(0);
 }
 function setFilter(v){const q=new URLSearchParams(location.search);v?q.set("r",v):q.delete("r");location.search=q.toString()}
@@ -560,11 +607,12 @@ $("vrate").onchange=e=>{const s=SC[cur];const t=s?sceneTime(s):0;RATE=+e.target.
 $("vch").onchange=e=>{go(+e.target.value);e.target.blur()};
 $("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;$("bPrev").onclick=prev;
 $("bSubs").onclick=()=>{subsOn=!subsOn;$("subs").classList.toggle("off",!subsOn);$("bSubs").setAttribute("aria-pressed",subsOn)};
+$("bMus").onclick=()=>{MUSERON=!MUSERON;if(MMASTER)MMASTER.gain.setTargetAtTime(MUSERON?1:0,ACX.currentTime,0.2);$("bMus").setAttribute("aria-pressed",MUSERON)};
 $("bFull").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
 $("prog").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)};
 document.addEventListener("keydown",e=>{if(!SC.length||e.target.tagName==="SELECT")return;
   if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();
-  else if(e.key==="f"||e.key==="F")$("bFull").click();else if("yYυΥ".includes(e.key))$("bSubs").click()});
+  else if(e.key==="f"||e.key==="F")$("bFull").click();else if("yYυΥ".includes(e.key))$("bSubs").click();else if("mMμΜ".includes(e.key))$("bMus").click()});
 let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
 {const q=Q.get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
 requestAnimationFrame(tick);
