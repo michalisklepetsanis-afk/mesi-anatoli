@@ -2664,5 +2664,27 @@
   "Υπουργείο Εξωτερικών, «Ειδικά θέματα εξωτερικής πολιτικής» (mfa.gr): Ζητήματα Ελληνοτουρκικών Σχέσεων, Κυπριακό, ζήτημα ονόματος· Κοινό Ανακοινωθέν 2010, Κοινή Δήλωση 2013, Διακήρυξη των Αθηνών 2023",
   "Foreign Relations of the United States, 1945, τόμ. VIII · Διεθνές Δικαστήριο, απόφαση 05/12/2011 · ΝΑΤΟ, 27/03/2020",
   "ΟΗΕ: A/75/513–S/2020/1015 · μνημόνιο Τουρκίας–Λιβύης (UN DOALOS) · ΥΠΕΞ Τουρκίας, QA-66 (22/07/2020) · Vatican News · Reuters"
- ]
+ ],
+ "music": {
+  "start": "nastelbom_606731.mp3",
+  "ch": [
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3"
+  ],
+  "end": "atlasaudio_631190.mp3",
+  "quiet": [
+   "s15",
+   "s23"
+  ],
+  "credits": [
+   "nastelbom και atlasaudio, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 606731 (nastelbom) · 631190 (atlasaudio)"
+  ]
+ }
 }
