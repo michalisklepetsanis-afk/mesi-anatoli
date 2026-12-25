@@ -2758,5 +2758,27 @@
   "Δ. Χουρχούλης, Μέση Ανατολή και Βόρεια Αφρική στον 20ό αιώνα, Κάλλιπος, 2026 (CC BY-NC-SA 4.0)",
   "A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University), εβδομάδες 1–9",
   "UCLA Encyclopedia of Egyptology: Chronology · D. Klotz, Persian Period (2015) · G. Ruffini, Late Antiquity (2018)"
- ]
+ ],
+ "music": {
+  "start": "echobrainz_637064.mp3",
+  "ch": [
+   "echobrainz_637064.mp3",
+   "ikoliks_360770.mp3",
+   "ikoliks_391974.mp3",
+   "ikoliks_648414.mp3",
+   "ikoliks_655507.mp3",
+   "ikoliks_653106.mp3",
+   "ikoliks_419364.mp3"
+  ],
+  "end": "echobrainz_637064.mp3",
+  "quiet": [
+   "s22",
+   "s32",
+   "s33"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 637064 (echobrainz) · 360770, 391974, 648414, 655507, 653106, 419364 (ikoliks_aj)"
+  ]
+ }
 }
