@@ -3330,5 +3330,33 @@
   "I. Lustick, Unsettled States, Disputed Lands: Britain and Ireland, France and Algeria, Israel and the West Bank–Gaza, Cornell University Press, 1993",
   "A. Goldschmidt & L. Davidson, A Concise History of the Middle East, 9η έκδ., Westview, 2010 · A. Susser & D. Atlas, The Emergence of the Modern Middle East (Tel Aviv University)",
   "Κεφάλαιο VI: ΟΗΕ (S/RES/2803, 17/11/2025· OCHA 2025–2026), Διεθνές Δικαστήριο (διάταξη 26/01/2024· γνωμοδότηση 19/07/2024), NPR, AP, Times of Israel, Al Jazeera, Dawn, CFR, Human Rights Watch, Ευρωπαϊκή Υπηρεσία Εξωτερικής Δράσης (2023–2026)"
- ]
+ ],
+ "music": {
+  "start": "atlasaudio_631190.mp3",
+  "ch": [
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3",
+   "atlasaudio_631190.mp3",
+   "nastelbom_606731.mp3"
+  ],
+  "end": "nastelbom_606731.mp3",
+  "quiet": [
+   "s06",
+   "s09",
+   "s11",
+   "s22",
+   "s29",
+   "s33",
+   "s35",
+   "s36"
+  ],
+  "credits": [
+   "nastelbom και atlasaudio, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 606731 (nastelbom) · 631190 (atlasaudio)"
+  ]
+ }
 }
