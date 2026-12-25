@@ -2360,5 +2360,27 @@
   "S. Seydi (2006) · C. Dlutowski (1990) · Ş. Yılmaz (2012) · M. B. Altunışık (2013)",
   "Μ. Τρούλης, «Από τον Özal στον Davutoğlu»",
   "Επίλογος: Human Rights Watch, Al Jazeera, Dawn, Reuters, bianet, Turkish Minute (2016–2026)"
- ]
+ ],
+ "music": {
+  "start": "echobrainz_624236.mp3",
+  "ch": [
+   "echobrainz_624236.mp3",
+   "ikoliks_391974.mp3",
+   "ikoliks_400916.mp3",
+   "echobrainz_637050.mp3",
+   "ikoliks_360770.mp3",
+   "ikoliks_648414.mp3",
+   "ikoliks_419364.mp3"
+  ],
+  "end": "echobrainz_624236.mp3",
+  "quiet": [
+   "s10",
+   "s13",
+   "s26"
+  ],
+  "credits": [
+   "echobrainz και ikoliks_aj, μέσω Pixabay · Άδεια Περιεχομένου Pixabay",
+   "Κομμάτια αρ. 624236, 637050 (echobrainz) · 391974, 400916, 360770, 648414, 419364 (ikoliks_aj)"
+  ]
+ }
 }
