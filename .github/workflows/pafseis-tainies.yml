@@ -1,4 +1,4 @@
-name: Ταινίες επεισοδίων και περιοχών · παύσεις και μουσική
+name: Ταινίες · παύσεις, μουσική και κουμπιά του player
 on:
   workflow_dispatch:
 permissions:
@@ -11,10 +11,11 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 tools/pafseis_tainies.py tainies/e*/index.html tainies/perioxes/*/index.html
       - run: python3 tools/mousiki_tainies.py tainies/e*/index.html tainies/perioxes/*/index.html
+      - run: python3 tools/koumpia_player.py afriki/index.html ellinotourkika/index.html aigyptos/index.html iran/index.html tourkia/index.html levante/index.html palaistini/index.html politiko_islam/index.html tainies/e*/index.html tainies/perioxes/*/index.html
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898699+github-actions[bot]@users.noreply.github.com"
-          git add tainies
-          git diff --cached --quiet || git commit -m "Ταινίες επεισοδίων και περιοχών: παύσεις και μουσική"
+          git add tainies afriki ellinotourkika aigyptos iran tourkia levante palaistini politiko_islam
+          git diff --cached --quiet || git commit -m "Ταινίες: κουμπιά −10″ / ↺ / +10″ στον player"
           git pull --rebase
           git push
