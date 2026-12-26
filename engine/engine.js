@@ -294,6 +294,10 @@ function placesIn(sent){
 /* ---------- αφήγηση: προηχογραφημένος ήχος (MP3) με εφεδρεία τη φωνή του browser ---------- */
 const VO={on:false,paused:false,idx:0,sents:[],token:0,voice:null,cont:true,subs:true,rate:1,vol:1,doc:false,boundary:0,level:"short",rec:false};
 const CPS=15;
+/* παύσεις αφήγησης (ηχογραφημένη φωνή): μικρή ανάμεσα στις προτάσεις, μεγαλύτερη όπου έχουν περάσει ≥7″, ανάσα πριν από το επόμενο γεγονός · ?pz=0 χωρίς */
+const PZ=(()=>{try{return new URLSearchParams(location.search).get("pz")==="0"?0:1}catch(e){return 1}})(),PZ_SENT=0.45,PZ_CUT=1.1,PZ_STEP=1.6;
+function pzList(t){const a=[];if(!PZ||!t||t.length<3)return a;let last=0;for(let k=1;k<t.length-1;k++){const cut=t[k]-last>=7;if(cut)last=t[k];a.push({t:t[k],p:cut?PZ_CUT:PZ_SENT})}return a}
+let PZH=null; /* τρέχον κράτημα: {tk,until} */
 const synth=window.speechSynthesis||null;
 const audio=new Audio();audio.preload="auto";
 const N=D.NARR;
@@ -330,7 +334,7 @@ function applyVoice(k,restart){
   $("vmsg").textContent=ok?(VO.rec?"":(/online|natural/i.test(VO.voice.name)?"":"Χρησιμοποιείται τοπική ελληνική φωνή του browser.")):(!synth?"Δεν υπάρχει ηχογραφημένος ήχος και ο browser δεν υποστηρίζει σύνθεση ομιλίας.":"Δεν υπάρχει ακόμη ηχογραφημένος ήχος και δεν βρέθηκε ελληνική φωνή στον browser.");
   if(restart&&VO.on&&!VO.paused){haltOut();speakFrom(VO.idx)}else updProgress();
 }
-function haltOut(){if(synth)synth.cancel();try{audio.pause()}catch(e){}}
+function haltOut(){VO.gap=false;if(synth)synth.cancel();try{audio.pause()}catch(e){}}
 function setSub(t){const b=$("subs");if(!VO.subs||!t){b.hidden=true;return}b.hidden=false;b.textContent=t}
 function curPos(){/* δευτερόλεπτα μέσα στο τρέχον βήμα */
   const a=stepAudio(step);if(VO.rec&&a){if(VO.on&&audio.src.endsWith(a.src))return audio.currentTime;return a.t[Math.min(VO.idx,a.t.length-1)]}
@@ -357,6 +361,12 @@ function speakFrom(i){
     if(audio.readyState>=1)startAt();else{audio.onloadedmetadata=()=>{audio.onloadedmetadata=null;if(tk===VO.token)startAt()}}
     audio.ontimeupdate=()=>{if(tk!==VO.token)return;const ct=audio.currentTime;let j=0;while(j+1<a.t.length-1&&a.t[j+1]<=ct+0.05)j++;
       if(j!==VO.idx){VO.idx=j;setSub(VO.sents[j]);sentFocus(j)}updProgress()};
+    {const pz=pzList(a.t);let pk=pz.findIndex(x=>x.t>(a.t[i]||0)+0.05);if(pk<0)pk=pz.length;PZH=null;
+     if(pz.length){const iv=setInterval(()=>{if(tk!==VO.token||!VO.on){clearInterval(iv);if(PZH&&PZH.tk===tk)PZH=null;return}
+       if(PZH){if(VO.paused){PZH=null;return}if(performance.now()>=PZH.until){PZH=null;audio.play().catch(()=>{})}return}
+       if(VO.paused||audio.paused)return;const ct=audio.currentTime;
+       while(pz[pk]&&ct>pz[pk].t+0.15)pk++;const x=pz[pk];
+       if(x&&ct>=x.t-0.04){audio.pause();PZH={tk,until:performance.now()+x.p*1000/VO.rate};pk++}},25)}}
     audio.onended=()=>{if(tk!==VO.token)return;VO.idx=VO.sents.length;stepDone(tk)};
     audio.onerror=()=>{if(tk===VO.token)recFail(tk)};
     setSub(VO.sents[i]);sentFocus(i);updProgress();setVBtn();return;
@@ -377,15 +387,18 @@ function recFail(tk){
   if(v){$("vmsg").textContent="Το αρχείο ήχου δεν φορτώθηκε· συνεχίζει η φωνή του browser.";VO.failNote=true;VO.rec=false;VO.voice=v;const sl=$("vvoice");const o=[...sl.options].find(o=>o.value!=="rec"&&pickVoice(o.value)===v);if(o)sl.value=o.value;speakFrom(VO.idx)}
   else{$("vmsg").textContent="Το αρχείο ήχου δεν φορτώθηκε και δεν υπάρχει ελληνική φωνή στον browser.";stopNarr()}
 }
-function stepDone(tk){
+function stepDone(tk,now){
   if(tk!==VO.token)return;
   setSub("");
+  if(!now&&PZ&&VO.rec&&VO.cont&&step<STEPS.length-1){VO.gap=true;setTimeout(()=>{if(tk!==VO.token||!VO.gap)return;if(VO.paused)return;VO.gap=false;stepDone(tk,true)},PZ_STEP*1000/VO.rate);return}
+  VO.gap=false;
   if(VO.cont&&step<STEPS.length-1){const nx=step+1;VO.auto=true;go(nx);VO.auto=false;
     if(tk===VO.token&&VO.on&&!VO.paused)startStep();}
   else{VO.on=false;setVBtn();if(step>=STEPS.length-1&&VO.doc)$("vmsg").textContent="Τέλος του επεισοδίου."}
 }
 function startStep(){VO.sents=stepSents(step);VO.on=true;if("mediaSession" in navigator&&typeof MediaMetadata!=="undefined"){try{navigator.mediaSession.metadata=new MediaMetadata({title:document.title,artist:VO.rec?"Νέστορας · αφήγηση":"Αφήγηση browser",album:VO.level==="long"?"Αναλυτική αφήγηση":"Συνοπτική αφήγηση"})}catch(e){}}if(!USER.touched)setViewAnimated(()=>{FOCUS=eventFocus(step);SPTS=[]});speakFrom(0)}
 function playNarr(){if(!VO.rec&&!VO.voice)return;stop();
+  if(VO.on&&VO.paused&&VO.gap){VO.paused=false;VO.gap=false;setVBtn();stepDone(VO.token,true);return}
   if(VO.on&&VO.paused){if(VO.rec&&stepAudio(step)&&audio.src&&audio.currentTime>0){VO.paused=false;const tk=VO.token;audio.play().catch(()=>recFail(tk));setVBtn();return}speakFrom(VO.idx);return}
   if(VO.on&&!VO.paused){pauseNarr();return}
   startStep()}
