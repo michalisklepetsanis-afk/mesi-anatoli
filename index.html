@@ -28,6 +28,15 @@ nav a:hover,nav a[aria-current]{color:var(--ink)}
 .meta{font-size:14px;color:var(--mute);margin-bottom:22px!important}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .hero .hint{font-size:13.5px;color:var(--mute);margin:14px 0 0!important;min-height:1em}
+.hero .bg{transition:opacity .6s}.hero .bg.fade{opacity:0}
+.hero .bg img.cov{width:100%;height:100%;object-fit:cover;display:block;filter:sepia(.25) brightness(.8)}
+.hero .bg .pf{position:absolute;inset:0}.hero .bg .pf .blur{position:absolute;inset:-30px;width:calc(100% + 60px);height:calc(100% + 60px);object-fit:cover;filter:blur(26px) brightness(.45)}
+.hero .bg .pf .pos{position:absolute;right:7vw;top:50%;transform:translateY(-50%);height:84%;aspect-ratio:2/3;object-fit:cover;border-radius:6px;box-shadow:0 18px 50px #000c}
+.hnav{position:absolute;z-index:3;right:4vw;bottom:15%;display:flex;align-items:center;gap:10px}
+.hnav button{background:#0d1117b3;color:#fff;border:1px solid #ffffff33;border-radius:50%;width:38px;height:38px;font-size:18px;cursor:pointer}
+.hnav button:hover,.hnav button:focus-visible{border-color:var(--gold);outline:none}
+.hnav .bar{width:90px;height:3px;background:#ffffff26;border-radius:2px;overflow:hidden}.hnav .bar i{display:block;height:100%;width:0;background:var(--gold)}
+@media (max-width:760px){.hero .bg .pf .pos{right:50%;transform:translate(50%,-62%);height:58%}.hnav{bottom:auto;top:64px}}
 .pst.sel{outline:3px solid var(--gold);outline-offset:3px;transform:scale(1.06)}
 .btn{display:inline-flex;align-items:center;gap:10px;min-height:48px;padding:0 24px;border-radius:8px;font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer}
 .btn.pri{background:var(--ink);color:#111}
@@ -110,7 +119,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
   <a class="logo" href="./">Μέση <span>Ανατολή</span></a>
   <nav aria-label="Κύριο μενού"><a href="#ep" aria-current="page">Επεισόδια</a><a href="#reg">Περιοχές</a><a href="#tag">Θέματα</a><a href="#dyn">Δυναστείες</a><a href="#about">Πηγές</a><a href="#afr">Ταινίες–Ντοκιμαντέρ</a></nav>
 </header>
-<section class="hero" aria-label="Προτεινόμενο επεισόδιο">
+<section class="hero" aria-label="Προτεινόμενα επεισόδια και ταινίες">
   <div class="bg" id="herobg"></div>
   <div class="in" id="heroin" aria-live="polite">
     <div class="kick" id="hkick"></div>
@@ -120,6 +129,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
     <div class="btns" id="hbtns"></div>
     <p class="hint" id="hhint"></p>
   </div>
+  <div class="hnav" id="hnav"><button type="button" id="hprev" aria-label="Προηγούμενο">‹</button><span class="bar" aria-hidden="true"><i id="hbar"></i></span><button type="button" id="hpause" aria-label="Παύση εναλλαγής">❚❚</button><button type="button" id="hnext" aria-label="Επόμενο">›</button></div>
 </section>
 <main>
   <div id="ep"></div>
@@ -246,7 +256,48 @@ document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{con
  if(SEL===n&&p.classList.contains("sel")&&e.ok)return; /* δεύτερο κλικ: μπαίνει στο επεισόδιο */
  ev.preventDefault();showHero(n,true);
  if($h("heroin").getBoundingClientRect().top<0||$h("heroin").getBoundingClientRect().bottom<120)window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}));
-showHero(1,false);
+/* Εναλλασσόμενη προβολή: επεισόδια, ταινίες-ντοκιμαντέρ και ταινίες περιοχών, ανακατεμένα, κάθε 12″ */
+const HDUR=12000,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+const HI=[];
+EPS.filter(e=>e.ok).forEach(e=>HI.push({k:"ep",n:e.n}));
+document.querySelectorAll("a.film").forEach(a=>{const sp=a.querySelector("span"),sm=sp.querySelector("small");
+  HI.push({k:"doc",url:a.getAttribute("href"),img:a.querySelector("img").getAttribute("src"),alt:a.querySelector("img").alt,t:sp.childNodes[1]?sp.childNodes[1].textContent.trim():"",s:sm?sm.textContent:""})});
+FILMS.reg.forEach(([c,l,sh,k,img,cap])=>HI.push({k:"reg",c,l,sh,img,cap,two:0}));
+FILMS.reg2.forEach(([c,l,sh,k,img,cap])=>HI.push({k:"reg",c,l,sh,img,cap,two:1}));
+for(let i=HI.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[HI[i],HI[j]]=[HI[j],HI[i]]}
+let HP=0,HT=null,HT0=0,HSTOP=RM,HHOV=false,HRAF=0;
+function showItem(it){
+  if(it.k==="ep"){showHero(it.n,false);return}
+  SEL=0;document.querySelectorAll(".pst").forEach(p=>{p.classList.remove("sel");p.setAttribute("aria-pressed","false")});
+  $h("hkick").style.color="";
+  if(it.k==="doc"){
+    $h("herobg").innerHTML=`<div class="pf"><img class="blur" src="${it.img}" alt=""><img class="pos" src="${it.img}" alt="${it.alt}"></div>`;
+    $h("hkick").textContent="Ταινία-ντοκιμαντέρ";$h("htitle").textContent=it.t;$h("htag").textContent=it.s;$h("hmeta").textContent="Αφήγηση, εικόνες εποχής, αρχειακά φιλμ και μουσική";
+    $h("hbtns").innerHTML=`<a class="btn pri" href="${it.url}">▶ Δες την ταινία</a>`;
+  }else{
+    const n=(REG.find(r=>r[0]===it.c)||[it.c,it.c])[1];
+    $h("herobg").innerHTML=`<img class="cov" src="tainies/${it.img}" alt="${it.cap}"${FPOS[it.img]?` style="object-position:${FPOS[it.img]}"`:""}>`;
+    $h("hkick").textContent="Ταινία περιοχής"+(it.two?" · δεύτερο μέρος":"");$h("htitle").textContent=n+(it.two?" ΙΙ":"");$h("htag").textContent=it.cap;
+    $h("hmeta").textContent=`${it.two?"1958–2014 · ":""}αναλυτική ≈${it.l}′ · συνοπτική ≈${it.sh}′`;
+    $h("hbtns").innerHTML=`<a class="btn pri" href="tainies/perioxes/${it.c}${it.two?"2":""}/">▶ Δες την ταινία</a>`;
+  }
+  $h("hhint").textContent="";
+}
+function hGo(i,user){HP=(i+HI.length)%HI.length;const bg=$h("herobg");
+  if(RM||user){showItem(HI[HP])}else{bg.classList.add("fade");setTimeout(()=>{showItem(HI[HP]);bg.classList.remove("fade")},600)}
+  HT0=performance.now()}
+function hTick(now){HRAF=requestAnimationFrame(hTick);const run=!HSTOP&&!HHOV&&!document.hidden;
+  if(!run){HT0+=now-(hTick.last||now)}hTick.last=now;const f=Math.min(1,(now-HT0)/HDUR);$h("hbar").style.width=(HSTOP?0:f*100)+"%";
+  if(run&&f>=1)hGo(HP+1,false)}
+function hStop(){HSTOP=true;$h("hpause").textContent="▶";$h("hpause").setAttribute("aria-label","Συνέχεια εναλλαγής");$h("heroin").setAttribute("aria-live","polite")}
+$h("heroin").setAttribute("aria-live","off");
+$h("hprev").onclick=()=>{hStop();hGo(HP-1,true)};$h("hnext").onclick=()=>{hStop();hGo(HP+1,true)};
+$h("hpause").onclick=()=>{if(HSTOP){HSTOP=false;HT0=performance.now();$h("hpause").textContent="❚❚";$h("hpause").setAttribute("aria-label","Παύση εναλλαγής");$h("heroin").setAttribute("aria-live","off")}else hStop()};
+const HERO=document.querySelector(".hero");HERO.addEventListener("mouseenter",()=>HHOV=true);HERO.addEventListener("mouseleave",()=>HHOV=false);
+HERO.addEventListener("focusin",()=>HHOV=true);HERO.addEventListener("focusout",()=>HHOV=false);
+document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",hStop));
+if(RM)hStop();
+hGo(0,true);HRAF=requestAnimationFrame(hTick);
 </script>
 <script>
 /* Αφίσες: το πρώτο πάτημα μεγεθύνει την αφίσα στο κέντρο· το δεύτερο ανοίγει την ταινία. */
