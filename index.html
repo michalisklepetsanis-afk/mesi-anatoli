@@ -73,7 +73,7 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .fc span{position:absolute;z-index:2;left:12px;right:12px;bottom:9px;font:700 17px "Noto Serif",serif}
 .fc span small{display:block;font:600 12px "Noto Sans",sans-serif;color:var(--gold);margin-top:2px}
 .fc .kk{position:absolute;z-index:2;top:8px;left:10px;font-size:10.5px;font-weight:700;letter-spacing:1px;padding:3px 6px;border-radius:4px;background:#000a;color:#e8dcc4}
-.btn.film{background:var(--gold);color:#111}.btn.film:hover{background:#e0bd72}
+.btn.fbtn{background:var(--gold);color:#111;gap:8px}.btn.fbtn:hover{background:#e0bd72}.btn.fbtn small{font-weight:600;font-size:13px;opacity:.8}
 .pst .fb{position:absolute;z-index:2;top:36px;right:10px;font-size:10.5px;font-weight:700;letter-spacing:1px;padding:3px 6px;border-radius:4px;background:var(--gold);color:#111}
 .chip.soon{opacity:.55}
 .chip:not(.soon):hover{border-color:var(--gold)}
@@ -220,7 +220,7 @@ function showHero(n,user){const e=EPS.find(x=>x.n===n);if(!e)return;SEL=n;const 
  $h("htitle").textContent=e.t;
  $h("htag").textContent=e.tag||`${er.t}, ${er.r}.`;
  $h("hmeta").textContent=e.ok?`${e.y} · ${e.meta}`:`${e.y} · σε προετοιμασία`;
- $h("hbtns").innerHTML=e.ok?`<a class="btn pri" href="${e.url}?a=long">▶ Αναλυτική</a><a class="btn sec" href="${e.url}?a=short">Συνοπτική</a>`+(FILMS.ep[e.n]?`<a class="btn film" href="${FILMS.ep[e.n].url}" title="Ταινία: συνοπτική ≈${FILMS.ep[e.n].short}′ ή αναλυτική ≈${FILMS.ep[e.n].long}′">Ταινία <small style="font-weight:600;opacity:.75">${FILMS.ep[e.n].short}′ / ${FILMS.ep[e.n].long}′</small></a>`:""):"";
+ $h("hbtns").innerHTML=e.ok?`<a class="btn pri" href="${e.url}?a=long">▶ Αναλυτική</a><a class="btn sec" href="${e.url}?a=short">Συνοπτική</a>`+(FILMS.ep[e.n]?`<a class="btn fbtn" href="${FILMS.ep[e.n].url}" title="Ταινία: συνοπτική ≈${FILMS.ep[e.n].short}′ ή αναλυτική ≈${FILMS.ep[e.n].long}′">Ταινία <small>${FILMS.ep[e.n].short}′ / ${FILMS.ep[e.n].long}′</small></a>`:""):"";
  $h("hhint").textContent=user?(e.ok?"Πάτησε ξανά την αφίσα ή το «▶ Αναλυτική» για να μπεις στο επεισόδιο.":"Το επεισόδιο δεν είναι ακόμη έτοιμο."):"Πάτησε μια αφίσα για να τη δεις εδώ.";
  document.querySelectorAll(".pst").forEach(p=>{const on=+p.dataset.n===n;p.classList.toggle("sel",on&&user);p.setAttribute("aria-pressed",on&&user?"true":"false")});
 }
