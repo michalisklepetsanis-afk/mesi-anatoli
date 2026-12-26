@@ -104,6 +104,7 @@ main{position:relative;z-index:3;margin-top:-90px;padding-bottom:40px}
 .film b{display:block;font-size:10.5px;letter-spacing:1.5px;color:#c9a45c;margin-bottom:2px}
 .film{position:relative}.film i.nb{position:absolute;top:8px;right:8px;z-index:2;font-style:normal;font-size:11px;font-weight:700;letter-spacing:1px;padding:4px 7px;border-radius:4px;background:var(--gold);color:#111;pointer-events:none}
 .film small{display:block;color:#8b98a8;font-size:12.5px;margin-top:3px}
+.film.soon{cursor:default}.film.soon img{filter:saturate(.9) brightness(.92)}.film.soon:hover img{transform:none;box-shadow:0 8px 24px rgba(0,0,0,.5);border-color:#2b3442}.film i.nb.soon{background:#1c2430;color:#c9a45c;border:1px solid #c9a45c}
 .chips{display:flex;flex-wrap:wrap;gap:10px;padding:10px 4vw 0}
 .chip{display:inline-block;padding:10px 16px;border-radius:999px;background:var(--bg2);border:1px solid #2b3442;font-size:14.5px;text-decoration:none;color:#dfe3e8}
 .chip b{display:block;font-size:11px;letter-spacing:1px;color:var(--mute);font-weight:700;text-transform:uppercase}
@@ -153,13 +154,14 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
     <a class="film" href="levante/" aria-label="Ταινία-ντοκιμαντέρ: Λεβάντε"><img src="levante/poster.jpg" alt="Αφίσα της ταινίας «Λεβάντε»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Λεβάντε<small>Συρία, Λίβανος, Ιορδανία, 1516 – σήμερα</small></span></a>
     <a class="film" href="palaistini/" aria-label="Ταινία-ντοκιμαντέρ: Παλαιστίνη και Ισραήλ"><img src="palaistini/poster.jpg" alt="Αφίσα της ταινίας «Παλαιστίνη και Ισραήλ»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Παλαιστίνη και Ισραήλ<small>Μια γη, δύο λαοί, 1881 – σήμερα</small></span></a>
     <a class="film" href="politiko_islam/" aria-label="Ταινία-ντοκιμαντέρ: Πολιτικό Ισλάμ"><img src="politiko_islam/poster.jpg" alt="Αφίσα της ταινίας «Πολιτικό Ισλάμ»" loading="lazy"><span><b>ΤΑΙΝΙΑ</b>Πολιτικό Ισλάμ<small>Πίστη και εξουσία, 622 – σήμερα</small></span></a>
+    <div class="film soon" role="img" aria-label="Προσεχώς: ταινία-ντοκιμαντέρ «Σουφισμός»"><i class="nb soon">ΠΡΟΣΕΧΩΣ</i><img src="https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/soufismos/poster.jpg" alt="Αφίσα της ταινίας «Σουφισμός»: δερβίσης πάνω από το μαυσωλείο του Ρουμί στο Ικόνιο" loading="lazy"><span><b>ΠΡΟΣΕΧΩΣ</b>Σουφισμός<small>Νόμος, θεολογία και μυστικισμός στο Ισλάμ</small></span></div>
     </div></section>
 <div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Αφίσα ταινίας" hidden><figure><img id="lbImg" alt=""><figcaption><a class="go" id="lbGo" href="#">▶ Δες την ταινία</a><button class="x" id="lbX" type="button">✕ Πίσω</button><span class="hint">Πατήστε ξανά την αφίσα για να μπείτε · Esc ή κλικ έξω για επιστροφή</span></figcaption></figure></div>
 </main>
 <footer id="about">
   <b>Πηγές της σειράς:</b> Susser &amp; Atlas (2017) · Goldschmidt &amp; Davidson (2010) · Hourani (2010) · «From Tribes to Empires» (Tel Aviv University) · Χουρχούλης (Κάλλιπος) · Σταματόπουλος, <i>Έθνος και Αυτοκρατορία</i> (Κάλλιπος).<br>
   Οι χάρτες των αφισών είναι σχηματικοί. Οι φωτογραφίες στις αφίσες των ταινιών είναι από το Wikimedia Commons (κοινό κτήμα), εκτός από την αφίσα «Ιράν»: Περσέπολη, Laurens R. Krol, CC BY 4.0· πορτρέτο του Ρουχολάχ Χομεϊνί, 1964, κοινό κτήμα.<br>
-  Φωτογραφίες στις κάρτες των ταινιών «δεύτερο μέρος» (Wikimedia Commons): Αίγυπτος ΙΙ, Mona, CC BY 2.0 · Λεβάντε ΙΙ, Elie Ghobeira, CC BY-SA 3.0 · Βόρεια Αφρική ΙΙ, Mbi3000, CC BY-SA 3.0 · Κεντρική Ασία ΙΙ, A. Solomonov, CC BY-SA 3.0 · Ανατολία / Τουρκία ΙΙ, Bertilvidet, CC BY 2.5· οι υπόλοιπες κοινό κτήμα. Προσωπικό εκπαιδευτικό έργο.
+  Φωτογραφίες στις κάρτες των ταινιών «δεύτερο μέρος» (Wikimedia Commons): Αίγυπτος ΙΙ, Mona, CC BY 2.0 · Λεβάντε ΙΙ, Elie Ghobeira, CC BY-SA 3.0 · Βόρεια Αφρική ΙΙ, Mbi3000, CC BY-SA 3.0 · Κεντρική Ασία ΙΙ, A. Solomonov, CC BY-SA 3.0 · Ανατολία / Τουρκία ΙΙ, Bertilvidet, CC BY 2.5· οι υπόλοιπες κοινό κτήμα. Αφίσα «Σουφισμός»: φωτογραφία Bernard Gagnon, CC BY-SA 3.0· δερβίσης από λιθογραφία της Σμύρνης (π. 1830–1860, Βρετανικό Μουσείο, κοινό κτήμα)· με επεξεργασία. Προσωπικό εκπαιδευτικό έργο.
 </footer>
 <script src="engine/geo.js"></script>
 <script src="views.js" onerror="window.VIDX=null"></script>
