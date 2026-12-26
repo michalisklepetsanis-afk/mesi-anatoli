@@ -82,7 +82,7 @@ body.idle,body.idle #bar{cursor:none}
 body.idle #bar{opacity:0}
 #bar button{background:none;border:1px solid rgba(255,255,255,.35);color:var(--ink);border-radius:4px;padding:6px 11px;font-size:14px;cursor:pointer}
 #bar button:hover,#bar button[aria-pressed="true"]{border-color:var(--gold);color:var(--gold)}
-#prog{flex:1;position:relative;height:22px;cursor:pointer;min-width:120px}
+#prog{flex:1;position:relative;height:22px;cursor:pointer;min-width:120px}#bBack,#bRep,#bFwd{padding:6px 7px!important}#bar{flex-wrap:wrap;row-gap:6px}#prog{flex-basis:100%;order:-1}body:not(.idle) #subs{bottom:max(11vh,150px)}#subs{transition:bottom .4s}
 #prog .track{position:absolute;left:0;right:0;top:9px;height:4px;background:rgba(255,255,255,.2);border-radius:2px}
 #prog .fill{position:absolute;left:0;top:9px;height:4px;background:var(--gold);border-radius:2px;width:0}
 #prog .mk{position:absolute;top:3px;width:2px;height:16px;background:rgba(255,255,255,.65)}
@@ -122,7 +122,7 @@ body.idle #bar{opacity:0}
 <div id="bar" hidden>
   <a id="homeb" href="../" title="Επιστροφή στην αρχική σελίδα">← Αρχική</a>
   <button id="bPlay" title="Αναπαραγωγή / παύση (κενό)">❚❚</button>
-  <button id="bPrev" title="Προηγούμενη σκηνή (←)">⏮</button>
+  <button id="bPrev" title="Προηγούμενη σκηνή (←)">⏮</button><button id="bBack" title="10 δευτερόλεπτα πίσω (Shift+←)" aria-label="10 δευτερόλεπτα πίσω">−10″</button><button id="bRep" title="Ξανά από την αρχή της ενότητας (R)" aria-label="Επανάληψη ενότητας">↺</button><button id="bFwd" title="10 δευτερόλεπτα μπροστά (Shift+→)" aria-label="10 δευτερόλεπτα μπροστά">+10″</button>
   <button id="bNext" title="Επόμενη σκηνή (→)">⏭</button>
   <div id="prog"><div class="track"></div><div class="fill"></div></div>
   <span id="time">0:00 / 0:00</span>
@@ -562,7 +562,7 @@ function tick(){
     const s=SC[cur];holdTick(s);musTick(s);const t=sceneTime(s);
     const sub=s.k==="card"?subsAt(s,t):"";
     if(sub!==lastSub){lastSub=sub;$("subs").innerHTML=sub?`<span>${esc(sub)}</span>`:""}
-    const g=s.e0+Math.min(s.au||s.k==="card"?t/RATE+pzBefore(s,t-0.05)+(HOLD?holdEl()-HOLD.p:0):t,s.ed);
+    const g=s.e0+Math.min(s.au||s.k==="card"?t/RATE+pzBefore(s,t-0.05)+(HOLD?holdEl()-HOLD.p:0):t,s.ed);GNOW=g;
     $("prog").querySelector(".fill").style.width=(100*g/total())+"%";$("time").textContent=fmt(g)+" / "+fmt(total());
     if(s.k==="card"&&s.shots){let k=0;for(let j=0;j<s.shots.length;j++)if(t>=s.shots[j].t0)k=j;if(k!==s.shotK)showShot(s,k,t);
       const sh=s.shots[s.shotK];if(sh&&sh.type==="map"&&s.c.map&&s.c.map.k==="anim"){const m=s.c.map,e=Math.max(0,Math.min(1,(t-1.5)/Math.max(1,sh.t1-sh.t0-3)));YEAR=Math.round(m.y0+(m.y1-m.y0)*e);$("year").textContent=YEAR}}
@@ -606,13 +606,14 @@ document.querySelectorAll("#start button").forEach(b=>b.onclick=()=>start(b.data
 $("sreg").onchange=e=>setFilter(e.target.value);$("vreg").onchange=e=>setFilter(e.target.value);
 $("vrate").onchange=e=>{const s=SC[cur];const t=s?sceneTime(s):0;RATE=+e.target.value;audio.playbackRate=RATE;if(SC.length){retime();marks();if(s&&s.k==="card"){if(!s.au){sceneT0=performance.now()-t*1000/RATE}s.shots=planShots(s);s.shotK=-1}}};
 $("vch").onchange=e=>{go(+e.target.value);e.target.blur()};
-$("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;$("bPrev").onclick=prev;
+$("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;let GNOW=0;const skip=d=>{const T=total();seekFrac(Math.max(0,Math.min(T-0.5,GNOW+d))/T)};
+$("bPrev").onclick=prev;$("bBack").onclick=()=>skip(-10);$("bFwd").onclick=()=>skip(10);$("bRep").onclick=()=>go(cur,0);
 $("bSubs").onclick=()=>{subsOn=!subsOn;$("subs").classList.toggle("off",!subsOn);$("bSubs").setAttribute("aria-pressed",subsOn)};
 $("bMus").onclick=()=>{MUSERON=!MUSERON;if(MMASTER)MMASTER.gain.setTargetAtTime(MUSERON?1:0,ACX.currentTime,0.2);$("bMus").setAttribute("aria-pressed",MUSERON)};
 $("bFull").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
 $("prog").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)};
 document.addEventListener("keydown",e=>{if(!SC.length||e.target.tagName==="SELECT")return;
-  if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();
+  if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.shiftKey&&e.key==="ArrowRight")skip(10);else if(e.shiftKey&&e.key==="ArrowLeft")skip(-10);else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();else if("rRρΡ".includes(e.key)&&!e.ctrlKey&&!e.metaKey)go(cur,0);
   else if(e.key==="f"||e.key==="F")$("bFull").click();else if("yYυΥ".includes(e.key))$("bSubs").click();else if("mMμΜ".includes(e.key))$("bMus").click()});
 let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
 {const q=Q.get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
