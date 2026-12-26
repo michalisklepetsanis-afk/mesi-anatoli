@@ -129,7 +129,7 @@ footer{padding:28px 4vw 40px;border-top:1px solid #222a35;color:var(--mute);font
     <div class="btns" id="hbtns"></div>
     <p class="hint" id="hhint"></p>
   </div>
-  <div class="hnav" id="hnav"><button type="button" id="hprev" aria-label="Προηγούμενο">‹</button><span class="bar" aria-hidden="true"><i id="hbar"></i></span><button type="button" id="hpause" aria-label="Παύση εναλλαγής">❚❚</button><button type="button" id="hnext" aria-label="Επόμενο">›</button></div>
+  <div class="hnav" id="hnav"><button type="button" id="hprev" aria-label="Προηγούμενο">‹</button><span class="bar" aria-hidden="true"><i id="hbar"></i></span><button type="button" id="hnext" aria-label="Επόμενο">›</button></div>
 </section>
 <main>
   <div id="ep"></div>
@@ -256,8 +256,8 @@ document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",ev=>{con
  if(SEL===n&&p.classList.contains("sel")&&e.ok)return; /* δεύτερο κλικ: μπαίνει στο επεισόδιο */
  ev.preventDefault();showHero(n,true);
  if($h("heroin").getBoundingClientRect().top<0||$h("heroin").getBoundingClientRect().bottom<120)window.scrollTo({top:0,behavior:matchMedia("(prefers-reduced-motion: reduce)").matches?"auto":"smooth"})}));
-/* Εναλλασσόμενη προβολή: επεισόδια, ταινίες-ντοκιμαντέρ και ταινίες περιοχών, ανακατεμένα, κάθε 12″ */
-const HDUR=12000,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+/* Εναλλασσόμενη προβολή: επεισόδια, ταινίες-ντοκιμαντέρ και ταινίες περιοχών, ανακατεμένα, κάθε 8″ */
+const HDUR=8000,RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 const HI=[];
 EPS.filter(e=>e.ok).forEach(e=>HI.push({k:"ep",n:e.n}));
 document.querySelectorAll("a.film").forEach(a=>{const sp=a.querySelector("span"),sm=sp.querySelector("small");
@@ -289,12 +289,12 @@ function hGo(i,user){HP=(i+HI.length)%HI.length;const bg=$h("herobg");
 function hTick(now){HRAF=requestAnimationFrame(hTick);const run=!HSTOP&&!HHOV&&!document.hidden;
   if(!run){HT0+=now-(hTick.last||now)}hTick.last=now;const f=Math.min(1,(now-HT0)/HDUR);$h("hbar").style.width=(HSTOP?0:f*100)+"%";
   if(run&&f>=1)hGo(HP+1,false)}
-function hStop(){HSTOP=true;$h("hpause").textContent="▶";$h("hpause").setAttribute("aria-label","Συνέχεια εναλλαγής");$h("heroin").setAttribute("aria-live","polite")}
+function hStop(){HSTOP=true;$h("heroin").setAttribute("aria-live","polite")}
 $h("heroin").setAttribute("aria-live","off");
-$h("hprev").onclick=()=>{hStop();hGo(HP-1,true)};$h("hnext").onclick=()=>{hStop();hGo(HP+1,true)};
-$h("hpause").onclick=()=>{if(HSTOP){HSTOP=false;HT0=performance.now();$h("hpause").textContent="❚❚";$h("hpause").setAttribute("aria-label","Παύση εναλλαγής");$h("heroin").setAttribute("aria-live","off")}else hStop()};
-const HERO=document.querySelector(".hero");HERO.addEventListener("mouseenter",()=>HHOV=true);HERO.addEventListener("mouseleave",()=>HHOV=false);
-HERO.addEventListener("focusin",()=>HHOV=true);HERO.addEventListener("focusout",()=>HHOV=false);
+/* τα βέλη αλλάζουν αμέσως και η εναλλαγή συνεχίζει από εκεί */
+$h("hprev").onclick=()=>hGo(HP-1,true);$h("hnext").onclick=()=>hGo(HP+1,true);
+const HERO=document.querySelector(".hero"); /* δεν σταματά με το ποντίκι· μόνο όταν μπαίνει εκεί η εστίαση του πληκτρολογίου */
+HERO.addEventListener("focusin",e=>{try{HHOV=e.target.matches(":focus-visible")}catch(x){HHOV=false}});HERO.addEventListener("focusout",()=>HHOV=false);
 document.querySelectorAll(".pst").forEach(p=>p.addEventListener("click",hStop));
 if(RM)hStop();
 hGo(0,true);HRAF=requestAnimationFrame(hTick);
