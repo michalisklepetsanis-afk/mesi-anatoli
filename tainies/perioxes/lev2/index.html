@@ -89,6 +89,7 @@ body.idle #bar{opacity:0}
   <label title="Ταχύτητα αφήγησης" style="font-size:13px;color:var(--dim)">Ταχύτητα <select id="vrate" aria-label="Ταχύτητα αφήγησης"><option value="0.75">0,75×</option><option value="0.8">0,8×</option><option value="0.85">0,85×</option><option value="0.9">0,9×</option><option value="0.95">0,95×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option></select></label>
   <select id="vch" aria-label="Ενότητα" title="Μετάβαση σε ενότητα"></select>
   <select id="vreg" aria-label="Άλλη περιοχή" title="Άλλη περιοχή" hidden></select>
+  <button id="bMus" aria-pressed="true" title="Μουσική (Μ)" hidden>♪ Μουσική</button>
   <button id="bSubs" aria-pressed="true" title="Υπότιτλοι (Υ)">Υπότιτλοι</button>
   <button id="bFull" title="Πλήρης οθόνη (F)">⛶</button>
 </div>
@@ -303,10 +304,50 @@ function creditsHTML(){
   if(ax.length)h+=`<h3>Αρχειακά φιλμ (Wikimedia Commons)</h3>`+ax.map(x=>`<p>${esc(x.caption)}<br><span class="s">${jn(x.creator,x.license)}</span></p>`).join("");
   h+=`<h3>Κινούμενα πλάνα ΤΝ</h3><p>Τα κινούμενα πλάνα με την ένδειξη ΤΝ είναι αναπαραστάσεις με τεχνητή νοημοσύνη (Gemini, Google Veo) από τις φωτογραφίες εποχής· δεν είναι αρχειακό φιλμ.</p>`;
   if(MAPON())h+=`<h3>Χάρτης</h3><p>Δεδομένα Natural Earth (κοινό κτήμα), μέσω world-atlas · σημερινά σύνορα</p>`;
+  h+=musCredits();
   h+=`<h3>Αφήγηση</h3><p>Συνθετική φωνή «Νέστορας» (el-GR)</p><p class="s" style="margin-top:8vh">Το διαδραστικό επεισόδιο, με χάρτη και γραμμή χρόνου, βρίσκεται στον ιστότοπο${M.label?"":" (Επεισόδιο "+M.ep+")"}.</p>`;
   return h;
 }
 
+/* ---------- μουσική ---------- */
+const MROOT=location.pathname.slice(0,location.pathname.indexOf("/tainies/")+1)+"mousiki/";
+const MKEY=(()=>{const m=location.pathname.match(/\/tainies\/(?:perioxes\/([a-z]+?)2?|(e\d\d))\//);return m?(m[1]||m[2]):""})();
+const MUSON=new URLSearchParams(location.search).get("m")!=="0",MUS_VOICE=0.22,MUS_GAP=0.45,MUS_CARD=0.7,MUS_FADE=2.5;
+let MUSJ=null,MSET=null,ACX=null,MDUCK=null,MMASTER=null,MEL=[],MACT=-1,MSRC=null,MLVL=-1,MUSERON=true;
+async function musLoad(){try{MUSJ=await fetch(MROOT+"mousiki.json").then(r=>r.json());const k=MUSJ.map[MKEY];MSET=k?MUSJ.sets[k]:null}catch(e){MSET=null}}
+function musQuiet(c){if(!MUSJ||!c)return false;const q=MUSJ.quiet||{},m=/^(e\d\d)-(.+)$/.exec(c.id);return m?(q[m[1]]||[]).includes(m[2]):(q[MKEY]||[]).includes(c.id)}
+function musInit(){
+  if(ACX||!MUSON||!MSET)return;
+  try{
+    ACX=new (window.AudioContext||window.webkitAudioContext)();
+    MMASTER=ACX.createGain();MMASTER.connect(ACX.destination);MDUCK=ACX.createGain();MDUCK.gain.value=0;MDUCK.connect(MMASTER);
+    for(let k=0;k<2;k++){const a=new Audio();a.preload="auto";const g=ACX.createGain();g.gain.value=0;ACX.createMediaElementSource(a).connect(g);g.connect(MDUCK);
+      const e={a,g,looped:false};MEL.push(e);
+      a.addEventListener("timeupdate",()=>{if(k===MACT&&playing&&!e.looped&&a.duration&&a.duration-a.currentTime<MUS_FADE+0.5){e.looped=true;musPlay(MSRC,true)}})}
+  }catch(err){ACX=null}
+}
+function musFor(s){if(!MSET||!s)return null;const n=MSET.length;
+  if(s.k==="card")return MSET[s.c.ch%n];
+  if(s.k==="chapter")return MSET[Math.max(0,M.chapters.indexOf(s.ch))%n];
+  if(s.k==="quote")return MSRC||MSET[0];
+  return MSET[0]}
+function musPlay(src,again){
+  if(!ACX||!src||(!again&&src===MSRC))return;MSRC=src;
+  const t=ACX.currentTime,o=MEL[MACT],nx=(MACT+1)%2,n=MEL[nx];
+  if(o){o.g.gain.cancelScheduledValues(t);o.g.gain.setValueAtTime(o.g.gain.value,t);o.g.gain.linearRampToValueAtTime(0,t+MUS_FADE);
+    setTimeout(()=>{if(MEL[MACT]!==o)o.a.pause()},MUS_FADE*1000+200)}
+  n.looped=false;n.a.src=MROOT+src+".mp3";n.a.currentTime=0;
+  n.g.gain.cancelScheduledValues(t);n.g.gain.setValueAtTime(0,t);n.g.gain.linearRampToValueAtTime(1,t+MUS_FADE);
+  if(playing)n.a.play().catch(()=>{});MACT=nx;
+}
+function musPause(p){if(!ACX)return;if(p){ACX.resume&&ACX.resume();const e=MEL[MACT];if(e)e.a.play().catch(()=>{})}else MEL.forEach(e=>e.a.pause())}
+function musTick(s){
+  if(!ACX||!s)return;let L=MUS_CARD;
+  if(s.k==="card"||s.k==="intro")L=(s.k==="card"&&musQuiet(s.c))?0:(s.au&&!audio.paused)?MUS_VOICE:MUS_GAP;
+  if(L!==MLVL){MLVL=L;MDUCK.gain.setTargetAtTime(L,ACX.currentTime,L<MUS_GAP?0.25:0.7)}
+}
+function musCredits(){if(!MSET)return"";const by={};for(const f of new Set(MSET)){const[a,n]=f.split("_");const nm=a==="ikoliks"?"ikoliks_aj":a;(by[nm]=by[nm]||[]).push(n)}
+  const names=Object.keys(by);return`<h3>Μουσική</h3><p>${esc(names.join(", ").replace(/, ([^,]*)$/," και $1"))}, μέσω Pixabay · Άδεια Περιεχομένου Pixabay</p><p class="s">Κομμάτια αρ. ${esc(names.map(k=>by[k].join(", ")+" ("+k+")").join(" · "))}</p>`}
 /* ---------- playback ---------- */
 function subsAt(s,t){
   if(!s.sent||!s.tim)return "";
@@ -323,7 +364,7 @@ function holdTick(s){
 const holdEl=()=>HOLD?Math.min(HOLD.p,((playing?performance.now():HOLD.frozen)-HOLD.t0)/1000):0;
 function tick(){
   if(cur>=0){
-  const s=SC[cur];holdTick(s);const t=s.au?Math.max(0,audio.currentTime-(s.off||0)):(playing?(performance.now()-sceneT0)/1000:pausedAt);
+  const s=SC[cur];holdTick(s);musTick(s);const t=s.au?Math.max(0,audio.currentTime-(s.off||0)):(playing?(performance.now()-sceneT0)/1000:pausedAt);
   const sub=s.au?subsAt(s,t):"";
   if(sub!==lastSub){lastSub=sub;$("subs").innerHTML=sub?`<span>${esc(sub)}</span>`:""}
   const g=s.e0+Math.min(s.au?t/RATE+pzBefore(s,t-0.05)+(HOLD?holdEl()-HOLD.p:0):t,s.ed);
@@ -336,7 +377,7 @@ function tick(){
 }
 function go(i,offset=0){
   if(i<0)i=0;if(i>=SC.length){stop();return}
-  cur=i;const s=SC[i];audio.pause();HOLD=null;if(s.pz){s.pk=s.pz.findIndex(x=>x.t>offset+0.05);if(s.pk<0)s.pk=s.pz.length}render(i);lastSub="\u0000";
+  cur=i;const s=SC[i];audio.pause();HOLD=null;if(s.pz){s.pk=s.pz.findIndex(x=>x.t>offset+0.05);if(s.pk<0)s.pk=s.pz.length}render(i);musPlay(musFor(s));lastSub="\u0000";
   {let c=-1;for(let j=0;j<=i;j++)if(SC[j].k==="card")c=j;if(c<0)for(let j=i;j<SC.length;j++)if(SC[j].k==="card"){c=j;break}if(c>=0)$("vch").value=String(c)}
   if(s.au){audio.src=s.au;audio.currentTime=(s.off||0)+offset;{const w=(s.off||0)+offset;if(w>0)audio.addEventListener("loadedmetadata",()=>{if(Math.abs(audio.currentTime-w)>0.5)audio.currentTime=w},{once:true})}audio.playbackRate=RATE;if(playing)audio.play().catch(()=>{})}
   sceneT0=performance.now()-offset*1000;pausedAt=offset;
@@ -350,6 +391,7 @@ function setPlaying(p){
   const s=SC[cur];if(!s)return;
   if(s.au){if(HOLD){if(p){const left=HOLD.until-HOLD.frozen;HOLD.t0+=performance.now()-HOLD.frozen;HOLD.until=performance.now()+left}else HOLD.frozen=performance.now()}else p?audio.play().catch(()=>{}):audio.pause()}
   else{if(p)sceneT0=performance.now()-pausedAt*1000;else pausedAt=(performance.now()-sceneT0)/1000}
+  musPause(p);
   document.querySelectorAll("#stage video").forEach(v=>p?v.play().catch(()=>{}):v.pause());
   document.getAnimations().forEach(a=>p?a.play():a.pause());
 }
@@ -364,6 +406,7 @@ function start(l){
   {let h="",open=false;SC.forEach((s,j)=>{if(s.k==="chapter"){if(open)h+="</optgroup>";h+=`<optgroup label="${esc((/^Ε/.test(s.ch.n)?"":"Κεφ. ")+s.ch.n+" · "+s.ch.t)}">`;open=true}else if(s.k==="card"&&!s.c.intro)h+=`<option value="${j}">${esc(s.c.d)} · ${esc(s.c.t)}</option>`;else if(s.k==="card")h+=`<option value="${j}">▸ ${esc(s.c.t)}</option>`});if(open)h+="</optgroup>";$("vch").innerHTML=h}
   if(M.regions&&M.regions.length){$("vreg").hidden=false;$("vreg").innerHTML=M.regions.map(([c,n])=>`<option value="${c}"${c===M.code?" selected":""}>${esc(n)}</option>`).join("")}
   try{document.documentElement.requestFullscreen&&document.documentElement.requestFullscreen().catch(()=>{})}catch(e){}
+  musInit();if(ACX){$("bMus").hidden=false}
   playing=true;go(0);
 }
 document.querySelectorAll("#start button").forEach(b=>b.onclick=()=>start(b.dataset.lvl));
@@ -372,15 +415,16 @@ $("vch").onchange=e=>{go(+e.target.value);e.target.blur()};
 $("vreg").onchange=e=>{location.href=(M.regbase||"../Ntokimanter_Perioxi_")+e.target.value+(M.regsuf||"/index.html")};
 $("bPlay").onclick=()=>setPlaying(!playing);$("bNext").onclick=next;$("bPrev").onclick=prev;
 $("bSubs").onclick=()=>{subsOn=!subsOn;$("subs").classList.toggle("off",!subsOn);$("bSubs").setAttribute("aria-pressed",subsOn)};
+$("bMus").onclick=()=>{MUSERON=!MUSERON;if(MMASTER)MMASTER.gain.setTargetAtTime(MUSERON?1:0,ACX.currentTime,0.2);$("bMus").setAttribute("aria-pressed",MUSERON)};
 $("bFull").onclick=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen().catch(()=>{})};
 $("prog").onclick=e=>{const r=e.currentTarget.getBoundingClientRect();seekFrac((e.clientX-r.left)/r.width)};
 document.addEventListener("keydown",e=>{if(!SC.length)return;
   if(e.key===" "){e.preventDefault();setPlaying(!playing)}else if(e.key==="ArrowRight")next();else if(e.key==="ArrowLeft")prev();
-  else if(e.key==="f"||e.key==="F")$("bFull").click();else if(e.key==="y"||e.key==="Y"||e.key==="υ"||e.key==="Υ")$("bSubs").click()});
+  else if(e.key==="f"||e.key==="F")$("bFull").click();else if(e.key==="y"||e.key==="Y"||e.key==="υ"||e.key==="Υ")$("bSubs").click();else if("mMμΜ".includes(e.key))$("bMus").click()});
 let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
 {const q=new URLSearchParams(location.search).get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
 requestAnimationFrame(tick);
-load().then(initMap).catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα του επεισοδίου ("+e.message+").";});
+load().then(()=>{musLoad();return initMap()}).catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα του επεισοδίου ("+e.message+").";});
 </script>
 </body>
 </html>
