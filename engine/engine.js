@@ -401,7 +401,11 @@ function startStep(){VO.sents=stepSents(step);VO.on=true;if("mediaSession" in na
 const MUSON=(()=>{try{return new URLSearchParams(location.search).get("m")!=="0"}catch(e){return true}})(),MUS_VOICE=0.22,MUS_GAP=0.45,MUS_FADE=2.5;
 const MKEY=(location.pathname.match(/\/(e\d\d)\//)||[])[1]||"";
 let MUSJ=null,MSET=null,ACX=null,MDUCK=null,MMASTER=null,MEL=[],MACT=-1,MSRC=null,MLVL=-1,MUSERON=true,MPLAY=false;
-if(MUSON)fetch("../mousiki/mousiki.json").then(r=>r.json()).then(j=>{MUSJ=j;const k=j.map[MKEY];MSET=k?j.sets[k]:null;if(MSET)musBtn()}).catch(()=>{});
+const MROOT=(D.ROOT||"../")+"mousiki/",MREGC=D.AGG&&/^perioxes-/.test(D.id||"")?D.id.slice(9):"";
+/* set για ένα βήμα: επεισόδιο → εποχή του· σελίδα περιοχής → set της περιοχής (αν υπάρχει) */
+function musSetFor(i){if(!MUSJ)return null;const m=MUSJ.map,S=MUSJ.sets;if(!D.AGG){const k=m[MKEY];return k?S[k]:null}
+  if(MREGC&&m[MREGC])return S[m[MREGC]];const s=STEPS[i]&&STEPS[i].k==="in"?STEPS[i+1]:STEPS[i];const ep=s&&(s.ep||(/^(e\d\d)-/.exec(s.id||"")||[])[1]);return ep&&m[ep]?S[m[ep]]:null}
+if(MUSON)fetch(MROOT+"mousiki.json").then(r=>r.json()).then(j=>{MUSJ=j;MSET=musSetFor(0)||(D.AGG?[].concat(...Object.values(j.sets)):null);if(MSET)musBtn()}).catch(()=>{});
 function musBtn(){if($("vmus"))return;const b=document.createElement("button");b.className="cbtn";b.id="vmus";b.setAttribute("aria-pressed","true");
   b.title="Μουσική (Μ) · "+[...new Set(MSET.map(f=>{const[a,n]=f.split("_");return(a==="ikoliks"?"ikoliks_aj":a)}))].join(", ")+", μέσω Pixabay";b.textContent="♪";b.setAttribute("aria-label","Μουσική");
   b.onclick=()=>{MUSERON=!MUSERON;b.setAttribute("aria-pressed",MUSERON);b.style.opacity=MUSERON?"":".45";if(MMASTER)MMASTER.gain.setTargetAtTime(MUSERON?1:0,ACX.currentTime,0.2)};
@@ -421,7 +425,7 @@ function musPlay(src,again){
   if(!ACX||!src||(!again&&src===MSRC))return;MSRC=src;
   const t=ACX.currentTime,o=MEL[MACT],nx=(MACT+1)%2,n=MEL[nx];
   if(o){o.g.gain.cancelScheduledValues(t);o.g.gain.setValueAtTime(o.g.gain.value,t);o.g.gain.linearRampToValueAtTime(0,t+MUS_FADE);setTimeout(()=>{if(MEL[MACT]!==o)o.a.pause()},MUS_FADE*1000+200)}
-  n.looped=false;n.a.src="../mousiki/"+src+".mp3";n.a.currentTime=0;
+  n.looped=false;n.a.src=MROOT+src+".mp3";n.a.currentTime=0;
   n.g.gain.cancelScheduledValues(t);n.g.gain.setValueAtTime(0,t);n.g.gain.linearRampToValueAtTime(1,t+MUS_FADE);
   if(MPLAY)n.a.play().catch(()=>{});MACT=nx;
 }
@@ -429,8 +433,8 @@ function musTick(){
   if(!ACX)return;const on=VO.on&&!VO.paused;
   if(on!==MPLAY){MPLAY=on;if(on){ACX.resume&&ACX.resume();const e=MEL[MACT];if(e)e.a.play().catch(()=>{})}else MEL.forEach(e=>e.a.pause())}
   if(!on)return;
-  const n=MSET.length;musPlay(MSET[((STEPS[step]&&STEPS[step].ci)||0)%n]);
-  const id=stepKey(step),q=((MUSJ.quiet||{})[MKEY]||[]).includes(id);
+  const set=musSetFor(step);if(set)musPlay(set[((STEPS[step]&&STEPS[step].ci)||0)%set.length]);
+  const id=stepKey(step),qm=/^(e\d\d)-(.+)$/.exec(id),q=qm?((MUSJ.quiet||{})[qm[1]]||[]).includes(qm[2]):((MUSJ.quiet||{})[MKEY]||[]).includes(id);
   const L=q?0:((VO.rec&&!audio.paused)||(!VO.rec&&synth&&synth.speaking))?MUS_VOICE:MUS_GAP;
   if(L!==MLVL){MLVL=L;MDUCK.gain.setTargetAtTime(L,ACX.currentTime,L<MUS_GAP?0.25:0.7)}
 }
