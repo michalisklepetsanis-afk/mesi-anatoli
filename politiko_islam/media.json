@@ -1461,7 +1461,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Alger)_Rue_arabe_LCCN2004674277.jpg"
     }
    ],
-   "clips": [],
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b24_1.mp4",
+     "caption": "Το Μεγάλο Τέμενος του Αλγερίου, 19ος αι.",
+     "creator": "Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ],
    "view": [
     [
      "Αλγέρι",
@@ -1604,7 +1613,16 @@
      "url": "https://commons.wikimedia.org/wiki/File:Alger_LCCN2004674275.jpg"
     }
    ],
-   "clips": [],
+   "clips": [
+    {
+     "file": "../tainies/e09/video/e09_b17_1.mp4",
+     "caption": "Το λιμάνι του Αλγερίου, 19ος αι.",
+     "creator": "Library of Congress",
+     "license": "Κοινό κτήμα",
+     "note": "Κινούμενη αναπαράσταση με ΤΝ (Google Veo) από φωτογραφία του 19ου αι. · όχι αρχειακό φιλμ",
+     "dur": 8.0
+    }
+   ],
    "view": [
     [
      "Αλγέρι",
