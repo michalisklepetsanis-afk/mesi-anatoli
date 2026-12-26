@@ -397,7 +397,44 @@ function stepDone(tk,now){
   else{VO.on=false;setVBtn();if(step>=STEPS.length-1&&VO.doc)$("vmsg").textContent="Τέλος του επεισοδίου."}
 }
 function startStep(){VO.sents=stepSents(step);VO.on=true;if("mediaSession" in navigator&&typeof MediaMetadata!=="undefined"){try{navigator.mediaSession.metadata=new MediaMetadata({title:document.title,artist:VO.rec?"Νέστορας · αφήγηση":"Αφήγηση browser",album:VO.level==="long"?"Αναλυτική αφήγηση":"Συνοπτική αφήγηση"})}catch(e){}}if(!USER.touched)setViewAnimated(()=>{FOCUS=eventFocus(step);SPTS=[]});speakFrom(0)}
-function playNarr(){if(!VO.rec&&!VO.voice)return;stop();
+/* ---------- μουσική (mousiki/mousiki.json · ?m=0 χωρίς) ---------- */
+const MUSON=(()=>{try{return new URLSearchParams(location.search).get("m")!=="0"}catch(e){return true}})(),MUS_VOICE=0.22,MUS_GAP=0.45,MUS_FADE=2.5;
+const MKEY=(location.pathname.match(/\/(e\d\d)\//)||[])[1]||"";
+let MUSJ=null,MSET=null,ACX=null,MDUCK=null,MMASTER=null,MEL=[],MACT=-1,MSRC=null,MLVL=-1,MUSERON=true,MPLAY=false;
+if(MUSON)fetch("../mousiki/mousiki.json").then(r=>r.json()).then(j=>{MUSJ=j;const k=j.map[MKEY];MSET=k?j.sets[k]:null;if(MSET)musBtn()}).catch(()=>{});
+function musBtn(){if($("vmus"))return;const b=document.createElement("button");b.className="cbtn";b.id="vmus";b.setAttribute("aria-pressed","true");
+  b.title="Μουσική (Μ) · "+[...new Set(MSET.map(f=>{const[a,n]=f.split("_");return(a==="ikoliks"?"ikoliks_aj":a)}))].join(", ")+", μέσω Pixabay";b.textContent="♪";b.setAttribute("aria-label","Μουσική");
+  b.onclick=()=>{MUSERON=!MUSERON;b.setAttribute("aria-pressed",MUSERON);b.style.opacity=MUSERON?"":".45";if(MMASTER)MMASTER.gain.setTargetAtTime(MUSERON?1:0,ACX.currentTime,0.2)};
+  const v=$("vreplay");v.parentNode.insertBefore(b,v.nextSibling);
+  document.addEventListener("keydown",e=>{if(e.target&&/INPUT|SELECT|TEXTAREA/.test(e.target.tagName))return;if("mMμΜ".includes(e.key)&&!e.ctrlKey&&!e.metaKey&&!e.altKey)b.click()})}
+function musInit(){
+  if(ACX||!MSET)return;
+  try{ACX=new (window.AudioContext||window.webkitAudioContext)();
+    MMASTER=ACX.createGain();MMASTER.connect(ACX.destination);MDUCK=ACX.createGain();MDUCK.gain.value=0;MDUCK.connect(MMASTER);
+    for(let k=0;k<2;k++){const a=new Audio();a.preload="auto";const g=ACX.createGain();g.gain.value=0;ACX.createMediaElementSource(a).connect(g);g.connect(MDUCK);
+      const e={a,g,looped:false};MEL.push(e);
+      a.addEventListener("timeupdate",()=>{if(k===MACT&&MPLAY&&!e.looped&&a.duration&&a.duration-a.currentTime<MUS_FADE+0.5){e.looped=true;musPlay(MSRC,true)}})}
+    setInterval(musTick,200);
+  }catch(err){ACX=null}
+}
+function musPlay(src,again){
+  if(!ACX||!src||(!again&&src===MSRC))return;MSRC=src;
+  const t=ACX.currentTime,o=MEL[MACT],nx=(MACT+1)%2,n=MEL[nx];
+  if(o){o.g.gain.cancelScheduledValues(t);o.g.gain.setValueAtTime(o.g.gain.value,t);o.g.gain.linearRampToValueAtTime(0,t+MUS_FADE);setTimeout(()=>{if(MEL[MACT]!==o)o.a.pause()},MUS_FADE*1000+200)}
+  n.looped=false;n.a.src="../mousiki/"+src+".mp3";n.a.currentTime=0;
+  n.g.gain.cancelScheduledValues(t);n.g.gain.setValueAtTime(0,t);n.g.gain.linearRampToValueAtTime(1,t+MUS_FADE);
+  if(MPLAY)n.a.play().catch(()=>{});MACT=nx;
+}
+function musTick(){
+  if(!ACX)return;const on=VO.on&&!VO.paused;
+  if(on!==MPLAY){MPLAY=on;if(on){ACX.resume&&ACX.resume();const e=MEL[MACT];if(e)e.a.play().catch(()=>{})}else MEL.forEach(e=>e.a.pause())}
+  if(!on)return;
+  const n=MSET.length;musPlay(MSET[((STEPS[step]&&STEPS[step].ci)||0)%n]);
+  const id=stepKey(step),q=((MUSJ.quiet||{})[MKEY]||[]).includes(id);
+  const L=q?0:((VO.rec&&!audio.paused)||(!VO.rec&&synth&&synth.speaking))?MUS_VOICE:MUS_GAP;
+  if(L!==MLVL){MLVL=L;MDUCK.gain.setTargetAtTime(L,ACX.currentTime,L<MUS_GAP?0.25:0.7)}
+}
+function playNarr(){musInit();if(!VO.rec&&!VO.voice)return;stop();
   if(VO.on&&VO.paused&&VO.gap){VO.paused=false;VO.gap=false;setVBtn();stepDone(VO.token,true);return}
   if(VO.on&&VO.paused){if(VO.rec&&stepAudio(step)&&audio.src&&audio.currentTime>0){VO.paused=false;const tk=VO.token;audio.play().catch(()=>recFail(tk));setVBtn();return}speakFrom(VO.idx);return}
   if(VO.on&&!VO.paused){pauseNarr();return}
@@ -462,5 +499,5 @@ function fromHash(){const h=decodeURIComponent(location.hash.slice(1));if(!h)ret
 window.addEventListener("hashchange",fromHash);
 year=STEPS[0].y;VO.sents=stepSents(0);updProgress();setVBtn();
 if(!fromHash())render();
-window.__mea={get STEPS(){return STEPS},E,VO,stepSents,go,setFilter,get FILTER(){return FILTER},CITIES,G,get year(){return year},placesIn,USER,END,START,get step(){return step},get lastB(){return lastB},get FOCUS(){return FOCUS},get SPTS(){return SPTS},audio,AT};
+window.__mea={get STEPS(){return STEPS},E,VO,stepSents,go,setFilter,get FILTER(){return FILTER},CITIES,G,get year(){return year},placesIn,USER,END,START,get step(){return step},get lastB(){return lastB},get FOCUS(){return FOCUS},get SPTS(){return SPTS},audio,AT,get MUS(){return[MSRC,MLVL,MPLAY]}};
 }
