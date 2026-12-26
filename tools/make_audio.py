@@ -25,6 +25,19 @@ RATE = "+0%"          # ταχύτητα σύνθεσης· η σελίδα έχ
 PARALLEL = 2          # πόσες προτάσεις ζητούνται ταυτόχρονα (λίγες, για να μη μας κόβει η υπηρεσία)
 RETRIES = 8
 
+# ---------- λεξικό προφοράς (tools/profora.json) ----------
+# Αλλάζει μόνο το κείμενο που διαβάζει ο Νέστορας· οι υπότιτλοι (narration.json) μένουν ίδιοι.
+import re
+_PROF = []
+_pp = os.path.join(os.path.dirname(os.path.abspath(__file__)), "profora.json")
+if os.path.exists(_pp):
+    _PROF = [(re.compile(a), b) for a, b in json.load(open(_pp, encoding="utf-8"))["rules"]]
+
+def speak(s: str) -> str:
+    for rx, rep in _PROF:
+        s = rx.sub(rep, s)
+    return s
+
 try:
     import edge_tts
 except ImportError:
@@ -86,7 +99,7 @@ async def tts(text: str) -> bytes:
 async def build_step(sem, sents):
     async def one(s):
         async with sem:
-            return await tts(s)
+            return await tts(speak(s))
     parts = await asyncio.gather(*(one(s) for s in sents))
     starts, t = [], 0.0
     for p in parts:
@@ -96,7 +109,8 @@ async def build_step(sem, sents):
     return b"".join(parts), starts
 
 def h(sents):
-    return hashlib.sha1(("\n".join(sents) + VOICE + RATE).encode("utf-8")).hexdigest()[:16]
+    # hash από το κείμενο ομιλίας: όταν το λεξικό δεν αλλάζει μια ενότητα, το hash μένει ίδιο και δεν ξαναγράφεται
+    return hashlib.sha1(("\n".join(speak(x) for x in sents) + VOICE + RATE).encode("utf-8")).hexdigest()[:16]
 
 async def main(ep_dir):
     nj = os.path.join(ep_dir, "narration.json")
