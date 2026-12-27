@@ -1006,7 +1006,19 @@
    "reg": [
     "ana",
     "lev"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_konstantinoupoli_krini_1890.mp4",
+      "caption": "Δρόμος με κρήνη στην Κωνσταντινούπολη, 1890–1900",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
+     }
+    ]
+   }
   },
   {
    "id": "b25",
