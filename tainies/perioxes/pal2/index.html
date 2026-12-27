@@ -424,6 +424,8 @@ document.addEventListener("keydown",e=>{if(!SC.length)return;
   else if(e.key==="f"||e.key==="F")$("bFull").click();else if(e.key==="y"||e.key==="Y"||e.key==="υ"||e.key==="Υ")$("bSubs").click();else if("mMμΜ".includes(e.key))$("bMus").click()});
 let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
 {const q=new URLSearchParams(location.search).get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
+/* παρασκήνιο: όταν η καρτέλα είναι κρυφή, το requestAnimationFrame σταματά· οι παύσεις της αφήγησης και η αλλαγή σκηνής συνεχίζουν με χρονόμετρο */
+setInterval(()=>{if(!document.hidden||cur<0||!playing)return;try{const s=SC[cur];holdTick(s);musTick(s);if(!s.au){const t=typeof sceneTime==="function"?sceneTime(s):(performance.now()-sceneT0)/1000;if(t>=s.dur)next()}}catch(e){}},200);
 requestAnimationFrame(tick);
 load().then(()=>{musLoad();return initMap()}).catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα του επεισοδίου ("+e.message+").";});
 </script>

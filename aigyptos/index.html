@@ -617,6 +617,8 @@ document.addEventListener("keydown",e=>{if(!SC.length||e.target.tagName==="SELEC
   else if(e.key==="f"||e.key==="F")$("bFull").click();else if("yYυΥ".includes(e.key))$("bSubs").click();else if("mMμΜ".includes(e.key))$("bMus").click()});
 let idleT;document.addEventListener("mousemove",()=>{document.body.classList.remove("idle");clearTimeout(idleT);idleT=setTimeout(()=>document.body.classList.add("idle"),2500)});
 {const q=Q.get("a");if(q==="short"||q==="long")document.querySelectorAll("#start button[data-lvl]").forEach(b=>{if(b.dataset.lvl!==q)b.remove()})}
+/* παρασκήνιο: όταν η καρτέλα είναι κρυφή, το requestAnimationFrame σταματά· οι παύσεις της αφήγησης και η αλλαγή σκηνής συνεχίζουν με χρονόμετρο */
+setInterval(()=>{if(!document.hidden||cur<0||!playing)return;try{const s=SC[cur];holdTick(s);musTick(s);if(!s.au){const t=typeof sceneTime==="function"?sceneTime(s):(performance.now()-sceneT0)/1000;if(t>=s.dur)next()}}catch(e){}},200);
 requestAnimationFrame(tick);
 load().catch(e=>{$("err").style.display="flex";$("err").textContent="Δεν φόρτωσαν τα δεδομένα της ταινίας ("+e.message+").";});
 </script>
