@@ -99,7 +99,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:Mudanya_Armistice_House_in_August_2026.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/galatas_1922.mp4",
+     "caption": "Η γέφυρα του Γαλατά, Νοέμβριος 1922",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s02",
@@ -275,7 +285,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:A_refugee_city_that_was_built_by_Greek_Americans-A_model_of_cleanliness_and_order_LCCN2002709155.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/thraki1922_prosfyges.mp4",
+     "caption": "Πρόσφυγες με τα υπάρχοντά τους στην Ανατολική Θράκη, Νοέμβριος 1922",
+     "creator": "Camille Sauvageot · Archives de la Planète, Musée Albert-Kahn",
+     "license": "CC BY-SA 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s05",
@@ -419,7 +439,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:Portrait_photograph_of_Mustafa_Kemal_in_military_uniform_1930.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/ataturk_agroktima_1930.mp4",
+     "caption": "Το Αγρόκτημα του Δάσους στην Άγκυρα, 1930",
+     "creator": "Fox Film Corporation",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 11.0
+    }
+   ]
   },
   {
    "id": "s08",
@@ -1947,7 +1977,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:European_Council_of_Helsinki%2C_10-11.12.1999_%28P-005080_00-1H%29.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/anitkabir_1999.mp4",
+     "caption": "Τελετή στο Ανίτκαμπιρ στην επίσκεψη Κλίντον στην Τουρκία, 15/11/1999",
+     "creator": "Clinton Presidential Library",
+     "license": "Κοινό κτήμα",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 16.0
+    }
+   ]
   },
   {
    "id": "s38",
@@ -2076,7 +2116,17 @@
      "url": "https://commons.wikimedia.org/wiki/File:Prodi_Erdogan_2004.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/syntagma_ee_2004.mp4",
+     "caption": "Η υπογραφή της Συνταγματικής Συνθήκης της ΕΕ στη Ρώμη, 29/10/2004",
+     "creator": "European Communities",
+     "license": "CC BY 4.0",
+     "note": "Αρχειακό φιλμ εποχής",
+     "arx": 1,
+     "dur": 8.0
+    }
+   ]
   },
   {
    "id": "s41",
@@ -2440,7 +2490,26 @@
      "url": "https://commons.wikimedia.org/wiki/File:Varosha_2016_1.jpg"
     }
    ],
-   "clips": []
+   "clips": [
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/varosia_2022.mp4",
+     "caption": "Τα Βαρώσια της Αμμοχώστου από ψηλά, 2022",
+     "creator": "The Track Record",
+     "license": "CC BY 3.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 16.0
+    },
+    {
+     "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/video/pyla_2022.mp4",
+     "caption": "Η Πύλα, κοντά στη Δεκέλεια, 2022",
+     "creator": "The Track Record",
+     "license": "CC BY 3.0",
+     "note": "Βίντεο από το Wikimedia Commons",
+     "arx": 1,
+     "dur": 14.0
+    }
+   ]
   },
   {
    "id": "s48",

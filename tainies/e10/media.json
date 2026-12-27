@@ -64,6 +64,14 @@
       "license": "Κοινό κτήμα",
       "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από φωτογραφία του 1899 · όχι αρχειακό φιλμ",
       "dur": 10.0
+     },
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_pyli_giafas_1890.mp4",
+      "caption": "Η Πύλη της Γιάφας στην Ιερουσαλήμ, 1890–1900",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
    },
@@ -498,6 +506,14 @@
       "license": "Κοινό κτήμα",
       "note": "Κινούμενη αναπαράσταση με ΤΝ (Gemini) από photochrom της δεκαετίας 1890 · όχι αρχειακό φιλμ",
       "dur": 10.0
+     },
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_eutheia_odos_1890.mp4",
+      "caption": "Η «Ευθεία Οδός» στη Δαμασκό, 1890–1900",
+      "creator": "Photoglob Co. · Library of Congress",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
      }
     ]
    },
@@ -769,7 +785,19 @@
    "tr": 1,
    "reg": [
     "irn"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_tehrani_1910.mp4",
+      "caption": "Η οδός Τσεράγκ Μπαργκ στην Τεχεράνη, περ. 1910",
+      "creator": "Φωτογραφία εποχής",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
+     }
+    ]
+   }
   },
   {
    "id": "b20",
@@ -868,7 +896,19 @@
    "reg": [
     "bal",
     "ara"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_hetzaz_1908.mp4",
+      "caption": "Μέσα σε βαγόνι του σιδηροδρόμου της Χετζάζ, 1908",
+      "creator": "Φωτογραφία εποχής",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
+     }
+    ]
+   }
   },
   {
    "id": "b23",

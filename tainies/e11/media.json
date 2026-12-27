@@ -94,7 +94,19 @@
    "reg": [
     "egy",
     "irq"
-   ]
+   ],
+   "video": {
+    "clips": [
+     {
+      "file": "https://michalisklepetsanis-afk.github.io/mesi-anatoli-2/arxeio/tn/tn_vasora_1915.mp4",
+      "caption": "Η Βασόρα από τον Σατ αλ-Αράμπ, 1915",
+      "creator": "Έντυπο εποχής",
+      "license": "Κοινό κτήμα",
+      "note": "Κινούμενη αναπαράσταση με ΤΝ από φωτογραφία της εποχής · όχι αρχειακό φιλμ",
+      "dur": 8.0
+     }
+    ]
+   }
   },
   {
    "id": "b03",
